@@ -1,0 +1,61 @@
+{
+  "policy": "Compare feasible actions using information available at decision time; outcome is supporting evidence, not sole criterion.",
+  "labels": {
+    "Brilliant": "Exceptional, well-supported tactical value with justified risk or difficult resource conversion.",
+    "Great": "Major tactical advantage or strong forced reaction at reasonable cost.",
+    "Best": "Strong evidence this was among the optimal feasible choices.",
+    "Excellent": "Clearly advantageous and well executed.",
+    "Good": "Reasonable choice with acceptable tradeoffs.",
+    "Inaccuracy": "Small avoidable loss with a credible better alternative.",
+    "Mistake": "Material avoidable loss with a credible better alternative.",
+    "Blunder": "Severe avoidable loss or decisive exposure with a credible better alternative.",
+    "Unrated": "Insufficient evidence, no decision, unknown perspective or unresolved context."
+  },
+  "dimensions": [
+    "survival",
+    "damage trade",
+    "resource trade",
+    "position",
+    "tempo",
+    "future options"
+  ],
+  "forced_reactions": [
+    {
+      "event": "totem_pop",
+      "require": "Confirmed activation and plausible attribution to local damage",
+      "counter": "Compare own pops, damage and exposure."
+    },
+    {
+      "event": "turtle_master",
+      "require": "Confirmed potion identity and evidence of local pressure",
+      "counter": "May be planned or favorable; assess follow-up and mobility."
+    },
+    {
+      "event": "healing",
+      "require": "Confirmed consumption following pressure",
+      "counter": "Healing may be routine or cheap."
+    },
+    {
+      "event": "retreat",
+      "require": "Movement away linked to pressure",
+      "counter": "Retreat may be strategically favorable."
+    },
+    {
+      "event": "missed_attack",
+      "require": "Evidence local movement or bait caused failed attack",
+      "counter": "Do not infer from animation alone."
+    },
+    {
+      "event": "pearl_use",
+      "require": "Confirmed use and pressure link",
+      "counter": "May improve opponent position."
+    }
+  ],
+  "attribution": [
+    "confirmed",
+    "probable",
+    "uncertain",
+    "unrelated"
+  ],
+  "deduplication": "One event ID per observed reaction; credit once across overlapping windows."
+}
