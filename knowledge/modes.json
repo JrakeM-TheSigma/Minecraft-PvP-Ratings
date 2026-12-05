@@ -1,0 +1,100 @@
+{
+  "profiles": [
+    {
+      "id": "sword",
+      "focus": [
+        "spacing",
+        "cooldown",
+        "sprint resets",
+        "critical opportunities",
+        "trade quality"
+      ]
+    },
+    {
+      "id": "axe_shield",
+      "focus": [
+        "shield pressure",
+        "disable timing",
+        "weapon swaps",
+        "punish windows"
+      ]
+    },
+    {
+      "id": "crystal",
+      "focus": [
+        "explosion exposure",
+        "placement",
+        "self damage",
+        "totem pressure",
+        "recovery",
+        "terrain"
+      ]
+    },
+    {
+      "id": "anchor",
+      "focus": [
+        "dimension rules",
+        "charge and detonation",
+        "cover",
+        "self damage",
+        "resource trades"
+      ]
+    },
+    {
+      "id": "mace",
+      "focus": [
+        "fall setup",
+        "landing reliability",
+        "mobility cost",
+        "miss recovery"
+      ]
+    },
+    {
+      "id": "netherite_pot",
+      "focus": [
+        "armor durability",
+        "healing efficiency",
+        "buff uptime",
+        "spacing",
+        "resource trades"
+      ]
+    },
+    {
+      "id": "uhc",
+      "focus": [
+        "limited healing",
+        "terrain",
+        "ranged pressure",
+        "lava and water",
+        "disengagement"
+      ]
+    },
+    {
+      "id": "smp",
+      "focus": [
+        "mixed weapons",
+        "third parties",
+        "escape routes",
+        "kit-specific resource value"
+      ]
+    },
+    {
+      "id": "legacy_1_8",
+      "focus": [
+        "hit timing",
+        "spacing",
+        "sprint resets",
+        "rod and projectile pressure"
+      ],
+      "warning": "Do not apply modern melee cooldown or shield rules."
+    },
+    {
+      "id": "unknown",
+      "focus": [
+        "confirmed actions",
+        "observable consequences"
+      ],
+      "warning": "Avoid kit-specific judgments until identified."
+    }
+  ]
+}
