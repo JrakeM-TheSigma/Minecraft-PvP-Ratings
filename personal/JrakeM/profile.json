@@ -1,6 +1,6 @@
 {
   "profile_id": "JrakeM",
-  "preferred_mode": "mace",
+  "preferred_mode": "diamond_smp",
   "camera": {
     "mode": "custom_third_person",
     "local_character_appearance": "Nearly transparent or barely visible due to a custom third-person mod.",
@@ -14,20 +14,26 @@
   },
   "evaluation": {
     "priorities": [
-      "mace smash setup and execution",
-      "fall timing",
-      "wind charge mobility when available",
-      "landing and recovery",
-      "opponent totem pops and defensive resource use",
-      "net resource advantage"
+      "Diamond SMP: mixed combat, survival, positioning and net resource advantage",
+      "Axe: shield pressure and punish timing",
+      "Sword: spacing, cooldown and combos",
+      "SpearMace: spear and mace transitions, mobility and smash setup when applicable",
+      "Opponent forced defensive resource use"
     ],
     "rules": [
       "Do not assume a mace smash connected from a fall or swing alone.",
       "Evaluate deliberate repositioning and setup over a tactical window.",
       "Credit forced defensive reactions only when supported by evidence.",
-      "Do not penalize camera changes or character fading."
+      "Do not penalize camera changes or character fading.",
+      "Preference order is not a substitute for identifying the actual kit. Do not assume diamond SMP or SpearMace server rules; use supplied rules."
     ]
   },
   "version": null,
-  "server_rules": null
+  "server_rules": null,
+  "preferred_modes": [
+    "diamond_smp",
+    "axe",
+    "sword",
+    "spearmace"
+  ]
 }
