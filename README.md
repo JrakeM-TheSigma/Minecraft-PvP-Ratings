@@ -1,2 +1,25 @@
-# Minecraft-PvP-Ratings
-Another Ai coded thing. but this time its a minecraft mod! runs a local ai that gives you chess ratings based on your pvp skills.
+# Minecraft PvP Ratings
+
+A work-in-progress Minecraft PvP review project inspired by chess game review. The goal is to use a local AI to evaluate player decisions, explain tactical advantages and identify opportunities for improvement.
+
+## Features of the knowledge base
+
+- Chess-style ratings from Brilliant to Blunder, plus Unrated when evidence is insufficient.
+- Local-player perspective and opponent reaction analysis.
+- Resource pressure, including forced totem pops, defensive potions and retreats.
+- Combat-mode-specific guidance and optional personal profiles for custom camera mods.
+
+## Explore the repository
+
+| Section | Description |
+| --- | --- |
+| [Knowledge](knowledge/) | Combat mechanics, modes, rating criteria, examples and visual interpretation |
+| [Default instructions](default-instructions.md) | Core AI reviewer behavior |
+| [Personal profiles](personal/) | Optional player-specific preferences and visual modifications |
+| [Resource packs](resourcepacks/) | Rating icon resource packs |
+| [Integration](INTEGRATION.md) | Technical reference for mod developers |
+| [Manifest](manifest.json) | Knowledge base index and version |
+
+## Project status
+
+The repository currently provides a starter knowledge base, not trained model weights or a complete downloadable mod. Ratings are experimental and mechanics require version-specific validation. Screenshot-only analysis has limitations; game telemetry can improve reliability.
