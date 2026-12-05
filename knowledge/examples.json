@@ -1,0 +1,50 @@
+{
+  "examples": [
+    {
+      "observed": "Local crystal damage confirmed; opponent pops one totem; local loses none and safely disengages.",
+      "rating": "Great",
+      "reason": "Favorable confirmed resource trade."
+    },
+    {
+      "observed": "Opponent pops one totem while local pops three during the same exchange.",
+      "rating": "Mistake",
+      "condition": "Only if a safer feasible alternative is evidenced; otherwise Unrated.",
+      "reason": "Potentially unfavorable resource trade."
+    },
+    {
+      "observed": "Opponent drinks unidentified potion after local attack.",
+      "rating": "Unrated",
+      "reason": "Potion identity and causal link unknown."
+    },
+    {
+      "observed": "Opponent uses confirmed Turtle Master under local pressure; local safely waits out resistance while preserving position.",
+      "rating": "Great",
+      "reason": "Defensive resource pressure converted into safe tempo."
+    },
+    {
+      "observed": "Single first-person screenshot of opponent holding sword.",
+      "rating": "Unrated",
+      "reason": "No local decision established."
+    },
+    {
+      "observed": "Local retreats at low health to cover and successfully heals without losing a totem.",
+      "rating": "Excellent",
+      "reason": "Preserved survival and future options."
+    },
+    {
+      "observed": "Local intentionally uses early melee hit to interrupt a vulnerable opponent and prevents escape, with confirmed outcome.",
+      "rating": "Good",
+      "reason": "Early attack can be justified by tempo."
+    },
+    {
+      "observed": "Opponent pops due to another attacker.",
+      "rating": "Unrated",
+      "reason": "No credit to local player without causal contribution."
+    },
+    {
+      "observed": "Local repeatedly attacks into confirmed shield while a safe available axe disable opportunity is ignored and loses a major trade.",
+      "rating": "Mistake",
+      "reason": "Evidence supports a materially better alternative."
+    }
+  ]
+}
