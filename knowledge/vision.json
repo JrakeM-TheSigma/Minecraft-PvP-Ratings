@@ -1,0 +1,33 @@
+{
+  "identity": "Explicit local entity ID and camera mode outrank appearance.",
+  "observations": [
+    "HUD hearts and hotbar normally describe local player in first person",
+    "Visible opponent model is not local player by default",
+    "Particles, animations and item textures are clues, not definitive event attribution",
+    "Resource packs, shaders, overlays, spectator cameras and third person may change appearance"
+  ],
+  "windows": {
+    "immediate_seconds": 3,
+    "tactical_seconds": 12,
+    "whole_fight": "Maintain deduplicated event ledger"
+  },
+  "telemetry_recommended": [
+    "timestamp",
+    "edition",
+    "version",
+    "kit",
+    "camera_mode",
+    "local_entity_id",
+    "local_health",
+    "local_held_items",
+    "attack_input",
+    "attack_cooldown",
+    "target_entity_id",
+    "confirmed_damage_events",
+    "entity_status_events",
+    "item_use_events",
+    "position",
+    "latency"
+  ],
+  "unknown": "Use null or omit unavailable fields; never infer hidden inventory or exact enemy health from appearance."
+}
