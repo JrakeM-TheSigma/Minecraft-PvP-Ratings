@@ -1,3 +1,7 @@
 # Resource packs
 
-Upload the Minecraft 1.21.11 rating icon resource pack ZIP here. Install by placing the ZIP in your Minecraft resourcepacks folder and enabling it in-game. The Chess.com icons are third-party assets; verify redistribution permissions before publishing.
+This directory is intended for optional Minecraft resource packs that customize the PvP reviewer's rating icons.
+
+The planned Minecraft 1.21.11 pack uses chess-style rating symbols for combat feedback. Resource packs change the appearance of ratings, not the AI's evaluation logic.
+
+Availability depends on the ZIP files published in this directory. Third-party icons remain the property of their respective rights holders; redistribution permissions should be verified before publication.
