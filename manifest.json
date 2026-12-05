@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "status": "starter",
+  "default_instructions": "default-instructions.md",
+  "output_schema": "output-schema.json",
+  "knowledge": [
+    "knowledge/mechanics.json",
+    "knowledge/modes.json",
+    "knowledge/ratings.json",
+    "knowledge/examples.json",
+    "knowledge/vision.json"
+  ],
+  "integration": "INTEGRATION.md",
+  "default_edition": "java",
+  "version_policy": "Require actual version for version-specific judgments"
+}
