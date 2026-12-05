@@ -1,0 +1,33 @@
+{
+  "profile_id": "JrakeM",
+  "preferred_mode": "mace",
+  "camera": {
+    "mode": "custom_third_person",
+    "local_character_appearance": "Nearly transparent or barely visible due to a custom third-person mod.",
+    "rules": [
+      "The faint character near the camera may be the local player, not an opponent.",
+      "Do not assume the most visible player is the local player.",
+      "Use local entity ID, camera metadata and HUD to establish identity; transparency alone is not proof.",
+      "Do not interpret fading as invisibility, a potion effect, damage or a tactical mistake.",
+      "If identity cannot be established, return Unrated."
+    ]
+  },
+  "evaluation": {
+    "priorities": [
+      "mace smash setup and execution",
+      "fall timing",
+      "wind charge mobility when available",
+      "landing and recovery",
+      "opponent totem pops and defensive resource use",
+      "net resource advantage"
+    ],
+    "rules": [
+      "Do not assume a mace smash connected from a fall or swing alone.",
+      "Evaluate deliberate repositioning and setup over a tactical window.",
+      "Credit forced defensive reactions only when supported by evidence.",
+      "Do not penalize camera changes or character fading."
+    ]
+  },
+  "version": null,
+  "server_rules": null
+}
