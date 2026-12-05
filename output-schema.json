@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "decision_id",
+    "subject",
+    "rating",
+    "confidence",
+    "explanation",
+    "evidence",
+    "opponent_reactions",
+    "unknowns"
+  ],
+  "properties": {
+    "decision_id": {
+      "type": "string"
+    },
+    "subject": {
+      "const": "local_player"
+    },
+    "rating": {
+      "enum": [
+        "Brilliant",
+        "Great",
+        "Best",
+        "Excellent",
+        "Good",
+        "Inaccuracy",
+        "Mistake",
+        "Blunder",
+        "Unrated"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "opponent_reactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "event_id",
+          "type",
+          "attribution"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "attribution": {
+            "enum": [
+              "confirmed",
+              "probable",
+              "uncertain",
+              "unrelated"
+            ]
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
