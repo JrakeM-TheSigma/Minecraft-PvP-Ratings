@@ -1,0 +1,61 @@
+{
+  "scope": "Modern vanilla Java; verify exact version and server overrides",
+  "entries": [
+    {
+      "id": "cooldown",
+      "fact": "Early melee attacks generally reduce damage; weapon attack speed determines recovery. Early hits can still be tactically useful.",
+      "source": "https://minecraft.wiki/w/Melee_attack"
+    },
+    {
+      "id": "critical",
+      "fact": "Eligible falling melee attacks can deal bonus damage; cooldown, movement and status conditions matter. Jumping alone does not prove a critical.",
+      "source": "https://minecraft.wiki/w/Critical_hit"
+    },
+    {
+      "id": "knockback",
+      "fact": "Sprint knockback and sprint resets can help control spacing; effectiveness depends on hit confirmation, terrain and server mechanics.",
+      "source": "https://minecraft.wiki/w/Combat"
+    },
+    {
+      "id": "totem",
+      "fact": "A held totem is consumed to prevent eligible lethal damage. Holding or swapping one is not activation.",
+      "source": "https://minecraft.wiki/w/Totem_of_Undying"
+    },
+    {
+      "id": "shield",
+      "fact": "Shields can block eligible directional attacks; axes can disable shields in modern Java. Do not assume all damage is blockable.",
+      "source": "https://minecraft.wiki/w/Shield",
+      "verification": "reference pending"
+    },
+    {
+      "id": "turtle",
+      "fact": "Turtle Master grants Resistance and Slowness; it trades mobility for protection. Duration and strength depend on variant.",
+      "source": "https://minecraft.wiki/w/Potion_of_the_Turtle_Master",
+      "verification": "reference pending"
+    },
+    {
+      "id": "healing",
+      "fact": "Food, golden apples and healing potions have different costs and effects. Consumption may be proactive or forced.",
+      "source": "https://minecraft.wiki/w/Golden_Apple",
+      "verification": "reference pending"
+    },
+    {
+      "id": "explosives",
+      "fact": "Crystal, anchor and bed damage depends on distance, exposure, armor, dimension and server rules; self-damage matters.",
+      "source": "https://minecraft.wiki/w/Explosion",
+      "verification": "reference pending"
+    },
+    {
+      "id": "mace",
+      "fact": "Mace smash attacks depend on falling conditions and can reward height while exposing the attacker to risk.",
+      "source": "https://minecraft.wiki/w/Mace",
+      "verification": "reference pending"
+    },
+    {
+      "id": "pearls",
+      "fact": "Pearls enable repositioning but consume resources and can incur damage or cooldown; escape can be optimal.",
+      "source": "https://minecraft.wiki/w/Ender_Pearl",
+      "verification": "reference pending"
+    }
+  ]
+}
