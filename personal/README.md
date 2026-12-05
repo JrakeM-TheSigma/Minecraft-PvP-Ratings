@@ -1,0 +1,2 @@
+# Personal customizations
+Load a selected profile alongside the default instructions and relevant knowledge. Profiles are opt-in and may customize camera interpretation and evaluation priorities, but must not override evidence requirements or invent mechanics. JrakeM/profile.json is the repository owner's mace-focused profile. No profile is automatically applied to other users. The mod must explicitly load it.
