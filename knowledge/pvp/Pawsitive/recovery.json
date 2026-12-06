@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_recovery",
+      "tags": [
+        "recovery",
+        "pawsitive"
+      ],
+      "concept": "Disengaging and healing safely can restore combat control.",
+      "evaluation": "Require feasible escape and observed recovery."
+    }
+  ]
+}
