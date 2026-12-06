@@ -1,0 +1,78 @@
+{
+  "scope": "Vanilla Java Edition; target 1.21.11; server overrides take precedence",
+  "verification": "Draft facts from general knowledge; reference links for subsequent version-specific verification",
+  "entries": [
+    {
+      "id": "resistance",
+      "tags": [
+        "effects",
+        "resistance"
+      ],
+      "fact": "Resistance reduces eligible damage; it is not immunity to every damage source.",
+      "source": "https://minecraft.wiki/w/Resistance"
+    },
+    {
+      "id": "slowness",
+      "tags": [
+        "effects",
+        "slowness"
+      ],
+      "fact": "Slowness reduces movement speed.",
+      "source": "https://minecraft.wiki/w/Slowness"
+    },
+    {
+      "id": "turtle",
+      "tags": [
+        "effects",
+        "turtle"
+      ],
+      "fact": "Turtle Master combines Resistance and Slowness; exact strength and duration depend on potion variant.",
+      "source": "https://minecraft.wiki/w/Potion_of_the_Turtle_Master"
+    },
+    {
+      "id": "strength",
+      "tags": [
+        "effects",
+        "strength"
+      ],
+      "fact": "Strength modifies melee damage under applicable rules; effect presence does not prove a hit.",
+      "source": "https://minecraft.wiki/w/Strength"
+    },
+    {
+      "id": "regeneration",
+      "tags": [
+        "effects",
+        "regeneration"
+      ],
+      "fact": "Regeneration restores health over time; healing can have multiple sources.",
+      "source": "https://minecraft.wiki/w/Regeneration"
+    },
+    {
+      "id": "absorption",
+      "tags": [
+        "effects",
+        "absorption"
+      ],
+      "fact": "Absorption provides separate temporary hearts, not ordinary health.",
+      "source": "https://minecraft.wiki/w/Absorption"
+    },
+    {
+      "id": "instant_health",
+      "tags": [
+        "effects",
+        "instant_health"
+      ],
+      "fact": "Instant Health can restore living player health; use and successful effect are distinct observations.",
+      "source": "https://minecraft.wiki/w/Instant_Health"
+    },
+    {
+      "id": "enchantments",
+      "tags": [
+        "effects",
+        "enchantments"
+      ],
+      "fact": "Sharpness, Protection, Density, Breach and Wind Burst have distinct effects and compatibility; require actual equipment evidence.",
+      "source": "https://minecraft.wiki/w/Enchanting"
+    }
+  ]
+}
