@@ -228,11 +228,21 @@ public final class CombatTelemetry {
                 b.append(String.format(Locale.ROOT,"Local health %.1f; absorption %.1f; hunger %d; saturation %.1f; active effects: %s",p.getHealth(),p.getAbsorptionAmount(),hunger,saturation,effects.isBlank()?"none":effects));
                 if(lowTotem) b.append("\nLow health pressure: target totem popped after recent local attack; attribution uncertain.\n"); lowTotem=false;
                 String observation=String.format(Locale.ROOT,"Window: attempts %d, probable hits %d, longest combo %d, possible falling crit chain %d, local damage received %.1f, starting HP %.1f, ending HP %.1f. Incoming health loss events %d. Outgoing damage unknown.\n",attacks,hits,combo,crits,damage,startHealth,p.getHealth(),incoming)+"Opponent health bands (provisional, unknown if unreliable): "+(mixedTargets?"Unknown (multiple targets)":enemyStart+" -> "+enemyEnd)+".\n"+b;
-                reviews.addLast(new Candidate(observation,now,hits,combo,crits,attacks,damage,startHealth,p.getHealth(),mixedTargets?"Unknown":enemyStart,mixedTargets?"Unknown":enemyEnd,incoming)); while(reviews.size()>4) reviews.removeFirst(); lastReview=now; dirty=false; hits=combo=crits=attacks=0; damage=0; startHealth=p.getHealth(); incoming=0; focus=-1; mixedTargets=false; enemyStart=enemyEnd="Unknown";
+                reviews.addLast(new Candidate(observation,now,hits,combo,crits,attacks,damage,startHealth,p.getHealth(),mixedTargets?"Unknown":enemyStart,mixedTargets?"Unknown":enemyEnd,incoming)); while(reviews.size()>12) reviews.removeFirst(); lastReview=now; dirty=false; hits=combo=crits=attacks=0; damage=0; startHealth=p.getHealth(); incoming=0; focus=-1; mixedTargets=false; enemyStart=enemyEnd="Unknown";
             }
         });
     }
-    private static void add(String text) { events.addLast(new Event(System.currentTimeMillis(), text)); prune(System.currentTimeMillis()); }
+    private static void add(String text) {
+        // Independent action candidates are captured immediately, outside trade windows.
+        if(text.startsWith("Preparation:") || text.startsWith("Possible spear lunge:") || text.startsWith("Local health recovered:") || text.startsWith("Local food recovery:") || text.startsWith("Local active effects changed:") || text.startsWith("Local item use changed:") || text.startsWith("Local held item changed:")) {
+            var p=Minecraft.getInstance().player;
+            if(p!=null && lastHealth>=0) {
+                long now=System.currentTimeMillis();
+                reviews.addLast(new Candidate("Independent action: "+text+"\nLocal HP "+p.getHealth()+"; recent combat "+(now-lastCombat<10000),now,0,0,0,0,0,lastHealth,p.getHealth(),"Unknown","Unknown",0));
+                while(reviews.size()>12) reviews.removeFirst();
+            }
+        }
+        events.addLast(new Event(System.currentTimeMillis(), text)); prune(System.currentTimeMillis()); }
     private static void prune(long now) { while (!events.isEmpty() && (events.size() > 100 || now - events.peekFirst().time() > 15000)) events.removeFirst(); }
     static String snapshot() {
         long now = System.currentTimeMillis();
