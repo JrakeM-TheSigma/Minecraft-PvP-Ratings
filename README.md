@@ -1,33 +1,27 @@
 # Minecraft PvP Ratings
 
-A work-in-progress Minecraft PvP review project inspired by chess game review. The goal is to use a local AI to evaluate player decisions, explain tactical advantages and identify opportunities for improvement.
+An experimental Minecraft Java PvP decision reviewer inspired by chess game review. The companion Fabric mod uses local gameplay telemetry and a locally running Qwen2.5-0.5B-Instruct model rather than screenshots.
 
-## Features of the knowledge base
+## Review approach
 
-- Chess-style ratings from Brilliant to Blunder, plus Unrated when evidence is insufficient.
-- Local-player perspective and opponent reaction analysis.
-- Resource pressure, including forced totem pops, defensive potions and retreats.
-- Combat-mode-specific guidance and optional personal profiles for custom camera mods.
+- Evaluate only the local player's decisions using observed combat and player-state events.
+- Consider preparation, attack timing, combos, positioning, recovery, resource management and survival, not just damage trades.
+- Keep unknown opponent health and damage unknown. Do not expose exact opponent health.
+- Use ten ratings: Brilliant, Great, Best, Excellent, Good, Book, Inaccuracy, Mistake, Blunder and Miss. Abstain when evidence is insufficient.
+- Distinguish minor, significant and severe avoidable errors. Blunders can precede death or be survived.
+- Provide short English explanations. No rule-based rating fallback is intended.
 
-## Explore the repository
+## Repository guide
 
-| Section | Description |
+| Section | Purpose |
 | --- | --- |
-| [Knowledge](knowledge/) | Combat mechanics, modes, rating criteria, examples and visual interpretation |
-| [Default instructions](default-instructions.md) | Core AI reviewer behavior |
-| [Personal profiles](personal/) | Optional player-specific preferences and visual modifications |
-| [Resource packs](resourcepacks/) | Rating icon resource packs |
-| [Integration](INTEGRATION.md) | Technical reference for mod developers |
-| [Manifest](manifest.json) | Knowledge base index and version |
+| [Knowledge](knowledge/) | Minecraft mechanics, PvP tactics, examples and severity criteria |
+| [Default instructions](default-instructions.md) | Reviewer behavior |
+| [Optional profiles](personal/) | Mode preferences, custom rules and review preferences |
+| [Resource packs](resourcepacks/) | Rating icons |
+| [Integration](INTEGRATION.md) | Telemetry and knowledge integration guidance |
+| [Manifest](manifest.json) | Knowledge index and version |
 
-## Minecraft fundamentals
+## Status
 
-The [Minecraft knowledge modules](knowledge/minecraft/) cover game fundamentals, player state, items, combat and effects. Factual regression cases document expected interpretations. These are draft reference facts, not trained weights or executed tests.
-
-## PvP tactical knowledge
-
-The [PvP modules](knowledge/pvp/) cover combos, critical timing, attribute swapping, weapon-specific techniques, health and saturation management, aggression versus retreat, and contextual rating scenarios. Ratings depend on evidence and server rules rather than fixed action labels.
-
-## Project status
-
-The repository currently provides a starter knowledge base, not trained model weights or a complete downloadable mod. Ratings are experimental and mechanics require version-specific validation. Screenshot-only analysis has limitations; game telemetry can improve reliability.
+This repository supplies reference knowledge, not trained weights or a complete mod distribution. The companion mod targets Fabric 1.21.11. The rubric describes intended behavior; detection, retrieval and output validation remain experimental. Examples are illustrative, not replay-validated ground truth. Profiles are optional and current clients may not load them.
