@@ -74,3 +74,41 @@
 2026-12-06T21:59:45.751883400Z request options=2 budget_ms=2000
 2026-12-06T21:59:46.903500200Z reject invalid explanation length
 2026-12-06T21:59:46.903500200Z review rejected or failed
+2026-12-06T21:59:50.947188500Z request options=4 budget_ms=2000
+2026-12-06T21:59:52.099249800Z reject Japanese language mismatch
+2026-12-06T21:59:52.099249800Z review rejected or failed
+2026-12-06T21:59:56.099071500Z request options=3 budget_ms=2000
+2026-12-06T21:59:57.447980300Z reject invalid explanation length
+2026-12-06T21:59:57.447980300Z review rejected or failed
+2026-12-06T22:00:01.499086700Z request options=2 budget_ms=2000
+2026-12-06T22:00:02.753259700Z reject finish reason not stop
+2026-12-06T22:00:02.753259700Z review rejected or failed
+2026-12-06T22:00:06.802090Z candidate no eligible options
+2026-12-06T22:00:06.802090Z candidate no eligible options
+2026-12-06T22:00:06.802090Z request options=3 budget_ms=2000
+2026-12-06T22:00:07.900057700Z reject Japanese language mismatch
+2026-12-06T22:00:07.900057700Z review rejected or failed
+2026-12-06T22:00:11.946158500Z request options=4 budget_ms=2000
+2026-12-06T22:00:13.000291800Z reject Japanese language mismatch
+2026-12-06T22:00:13.000291800Z review rejected or failed
+2026-12-06T22:00:17.051269600Z request options=3 budget_ms=2000
+2026-12-06T22:00:18.048062300Z reject invalid explanation length
+2026-12-06T22:00:18.048062300Z review rejected or failed
+2026-12-06T22:00:22.049700900Z request options=3 budget_ms=2000
+2026-12-06T22:00:23.150017300Z reject Japanese language mismatch
+2026-12-06T22:00:23.150017300Z review rejected or failed
+2026-12-06T22:00:27.199870200Z request options=3 budget_ms=2000
+2026-12-06T22:00:28.197029Z reject invalid explanation length
+2026-12-06T22:00:28.197029Z review rejected or failed
+2026-12-06T22:00:32.198510700Z request options=3 budget_ms=2000
+2026-12-06T22:00:33.297464700Z reject Japanese language mismatch
+2026-12-06T22:00:33.297972700Z review rejected or failed
+2026-12-06T22:00:37.299819500Z request options=4 budget_ms=2000
+2026-12-06T22:00:38.449586Z reject Japanese language mismatch
+2026-12-06T22:00:38.449586Z review rejected or failed
+2026-12-06T22:00:42.497636400Z request options=4 budget_ms=2000
+2026-12-06T22:00:43.500088Z reject invalid explanation length
+2026-12-06T22:00:43.501089300Z review rejected or failed
+2026-12-06T22:00:47.550483700Z request options=3 budget_ms=2000
+2026-12-06T22:00:48.597453200Z reject Japanese language mismatch
+2026-12-06T22:00:48.597453200Z review rejected or failed
