@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "starter",
   "default_instructions": "default-instructions.md",
   "output_schema": "output-schema.json",
@@ -13,7 +13,11 @@
     "knowledge/minecraft/player.json",
     "knowledge/minecraft/items.json",
     "knowledge/minecraft/combat.json",
-    "knowledge/minecraft/effects.json"
+    "knowledge/minecraft/effects.json",
+    "knowledge/pvp/techniques.json",
+    "knowledge/pvp/weapons.json",
+    "knowledge/pvp/decisions.json",
+    "knowledge/pvp/scenarios.json"
   ],
   "integration": "INTEGRATION.md",
   "default_edition": "java",
