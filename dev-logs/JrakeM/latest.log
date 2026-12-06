@@ -19,3 +19,42 @@
 2026-12-06T22:06:01.845941200Z request options=4 budget_ms=2000
 2026-12-06T22:06:03.002452200Z reject English word count or character mismatch
 2026-12-06T22:06:03.002452200Z review rejected or failed
+2026-12-06T22:06:07.049070400Z request options=2 budget_ms=2000
+2026-12-06T22:06:08.099505100Z reject invalid explanation length
+2026-12-06T22:06:08.099505100Z review rejected or failed
+2026-12-06T22:06:12.099478400Z request options=3 budget_ms=2000
+2026-12-06T22:06:13.652004600Z reject finish reason not stop
+2026-12-06T22:06:13.652004600Z review rejected or failed
+2026-12-06T22:06:17.697100500Z request options=3 budget_ms=2000
+2026-12-06T22:06:19.103377800Z reject finish reason not stop
+2026-12-06T22:06:19.103377800Z review rejected or failed
+2026-12-06T22:06:23.104051800Z request options=3 budget_ms=2000
+2026-12-06T22:06:23.998405700Z reject invalid explanation length
+2026-12-06T22:06:23.998405700Z review rejected or failed
+2026-12-06T22:06:28.047702300Z request options=3 budget_ms=2000
+2026-12-06T22:06:29.397942900Z reject invalid explanation length
+2026-12-06T22:06:29.397942900Z review rejected or failed
+2026-12-06T22:06:33.400659700Z candidate no eligible options
+2026-12-06T22:06:33.400659700Z candidate no eligible options
+2026-12-06T22:06:33.400659700Z candidate no eligible options
+2026-12-06T22:06:33.400659700Z request options=3 budget_ms=2000
+2026-12-06T22:06:34.299434500Z reject invalid explanation length
+2026-12-06T22:06:34.299434500Z review rejected or failed
+2026-12-06T22:06:38.300438600Z request options=3 budget_ms=2000
+2026-12-06T22:06:39.249423600Z reject invalid explanation length
+2026-12-06T22:06:39.249423600Z review rejected or failed
+2026-12-06T22:06:43.296654200Z request options=3 budget_ms=2000
+2026-12-06T22:06:44.550374300Z reject invalid explanation length
+2026-12-06T22:06:44.550374300Z review rejected or failed
+2026-12-06T22:06:48.599024800Z request options=4 budget_ms=2000
+2026-12-06T22:06:49.699716100Z reject English word count or character mismatch
+2026-12-06T22:06:49.699716100Z review rejected or failed
+2026-12-06T22:06:53.751293700Z request options=3 budget_ms=2000
+2026-12-06T22:06:54.648310Z reject invalid explanation length
+2026-12-06T22:06:54.649310200Z review rejected or failed
+2026-12-06T22:06:58.695506200Z request options=3 budget_ms=2000
+2026-12-06T22:06:59.645704900Z reject English word count or character mismatch
+2026-12-06T22:06:59.645704900Z review rejected or failed
+2026-12-06T22:07:03.646969500Z request options=2 budget_ms=2000
+2026-12-06T22:07:04.747981100Z reject invalid explanation length
+2026-12-06T22:07:04.747981100Z review rejected or failed
