@@ -1,7 +1,7 @@
 # Resource packs
 
-This directory is intended for optional Minecraft resource packs that customize the PvP reviewer's rating icons.
+Optional Minecraft 1.21.11 rating icon packs customize the appearance of the ten chess-style ratings. They do not affect telemetry, model inference or rating criteria.
 
-The planned Minecraft 1.21.11 pack uses chess-style rating symbols for combat feedback. Resource packs change the appearance of ratings, not the AI's evaluation logic.
+The companion mod can bundle and enable a rating pack on first launch. Users can subsequently disable it in Minecraft's resource pack settings. Published ZIP files are listed in this directory; bundled versions may differ from repository downloads.
 
-Availability depends on the ZIP files published in this directory. Third-party icons remain the property of their respective rights holders; redistribution permissions should be verified before publication.
+Third-party icons remain the property of their respective rights holders; redistribution permissions should be verified.
