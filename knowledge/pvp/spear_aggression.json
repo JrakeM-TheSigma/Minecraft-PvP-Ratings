@@ -1,0 +1,156 @@
+{
+  "scope": "Modern Java PvP including Custom SMP; verify server rules",
+  "verification": "Illustrative tactical rubric, not replay validated",
+  "entries": [
+    {
+      "id": "lunge_chase",
+      "rating": "Good",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "good"
+      ],
+      "concept": "Lunge closes distance to a retreating opponent.",
+      "evaluation": "Reward useful pursuit even without damage; compare hunger and saturation cost."
+    },
+    {
+      "id": "lunge_pressure",
+      "rating": "Good",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "good"
+      ],
+      "concept": "Lunge maintains offensive pressure.",
+      "evaluation": "Assess sustained proximity and initiative independently of health trades."
+    },
+    {
+      "id": "lunge_combo",
+      "rating": "Excellent",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "excellent"
+      ],
+      "concept": "Lunge closes distance and enables a strong combo.",
+      "evaluation": "Require observed follow-up and substantial tactical benefit."
+    },
+    {
+      "id": "lunge_intercept",
+      "rating": "Excellent",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "excellent"
+      ],
+      "concept": "Lunge cuts off a retreat.",
+      "evaluation": "Require movement and interception evidence."
+    },
+    {
+      "id": "lunge_reversal",
+      "rating": "Great",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "great"
+      ],
+      "concept": "Lunge enables a fight-changing reversal.",
+      "evaluation": "Require supported major reversal."
+    },
+    {
+      "id": "lunge_hunger_waste",
+      "rating": "Inaccuracy",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "inaccuracy"
+      ],
+      "concept": "Unnecessary lunge wastes hunger.",
+      "evaluation": "Assess food and saturation expenditure relative to mobility benefit; do not use durability as the primary cost."
+    },
+    {
+      "id": "lunge_overextend",
+      "rating": "Mistake",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "mistake"
+      ],
+      "concept": "Pursuit creates significant avoidable exposure.",
+      "evaluation": "Require observed positioning and feasible alternative."
+    },
+    {
+      "id": "lunge_fatal",
+      "rating": "Blunder",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "blunder"
+      ],
+      "concept": "Reckless pursuit creates severe avoidable survival risk.",
+      "evaluation": "Death alone is insufficient."
+    },
+    {
+      "id": "aggression",
+      "rating": "Good",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "good"
+      ],
+      "concept": "Sustained aggression denies recovery or maintains initiative.",
+      "evaluation": "Assess actual movement, attack pressure and opponent response; no damage trade required."
+    },
+    {
+      "id": "aggression_restraint",
+      "rating": "Good",
+      "tags": [
+        "spear",
+        "lunge",
+        "aggression",
+        "chase",
+        "hunger",
+        "movement",
+        "good"
+      ],
+      "concept": "Disengaging when pressure is no longer worthwhile.",
+      "evaluation": "Consider hunger, saturation, recovery and positioning."
+    }
+  ]
+}
