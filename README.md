@@ -24,6 +24,10 @@ A work-in-progress Minecraft PvP review project inspired by chess game review. T
 
 The [Minecraft knowledge modules](knowledge/minecraft/) cover game fundamentals, player state, items, combat and effects. Factual regression cases document expected interpretations. These are draft reference facts, not trained weights or executed tests.
 
+## PvP tactical knowledge
+
+The [PvP modules](knowledge/pvp/) cover combos, critical timing, attribute swapping, weapon-specific techniques, health and saturation management, aggression versus retreat, and contextual rating scenarios. Ratings depend on evidence and server rules rather than fixed action labels.
+
 ## Project status
 
 The repository currently provides a starter knowledge base, not trained model weights or a complete downloadable mod. Ratings are experimental and mechanics require version-specific validation. Screenshot-only analysis has limitations; game telemetry can improve reliability.
