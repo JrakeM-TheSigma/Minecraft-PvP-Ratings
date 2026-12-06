@@ -1,0 +1,80 @@
+{
+  "scope": "Modern Java PvP",
+  "verification": "Draft evidence-based heuristics",
+  "entries": [
+    {
+      "id": "losing_trade",
+      "tags": [
+        "losing",
+        "trade"
+      ],
+      "concept": "Repeated attacks while losing local health without corroborated pressure",
+      "evaluation": "Consider Mistake when a feasible safer decision was available; damage alone is insufficient."
+    },
+    {
+      "id": "broken_combo",
+      "tags": [
+        "broken",
+        "combo"
+      ],
+      "concept": "Repeated retaliation interrupts attempted combo",
+      "evaluation": "Consider Inaccuracy or Mistake when avoidable spacing or timing errors are observed."
+    },
+    {
+      "id": "failed_crit_chain",
+      "tags": [
+        "failed",
+        "crit",
+        "chain"
+      ],
+      "concept": "Repeated falling attacks fail to produce probable hits",
+      "evaluation": "Assess timing and exposure; jumping alone is not a critical hit."
+    },
+    {
+      "id": "low_health_overcommit",
+      "tags": [
+        "low",
+        "health",
+        "overcommit"
+      ],
+      "concept": "Continued attacks at critical health while taking damage",
+      "evaluation": "Consider Blunder only for severe avoidable loss with a feasible alternative."
+    },
+    {
+      "id": "empty_swings",
+      "tags": [
+        "empty",
+        "swings"
+      ],
+      "concept": "Repeated swings without corroborated contact",
+      "evaluation": "Consider Inaccuracy if target and opportunity are established; unknown contact alone is insufficient."
+    },
+    {
+      "id": "charge_confusion",
+      "tags": [
+        "charge",
+        "confusion"
+      ],
+      "concept": "Attack charge is not damage",
+      "evaluation": "Never reward cooldown percentage as outgoing damage."
+    },
+    {
+      "id": "ordinary_hit",
+      "tags": [
+        "ordinary",
+        "hit"
+      ],
+      "concept": "Single ordinary probable hit",
+      "evaluation": "At most Good; never Excellent, Great or Brilliant without exceptional contextual evidence."
+    },
+    {
+      "id": "repeated_loss",
+      "tags": [
+        "repeated",
+        "loss"
+      ],
+      "concept": "Multiple unfavorable exchanges with no observed recovery",
+      "evaluation": "Assess cumulative damage, combo breaks and feasible disengagement together."
+    }
+  ]
+}
