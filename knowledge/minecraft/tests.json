@@ -1,0 +1,54 @@
+{
+  "tests": [
+    {
+      "id": "mc-1",
+      "input": "shield held; opponent hurt",
+      "expected": "Do not infer shield damage or local attribution"
+    },
+    {
+      "id": "mc-2",
+      "input": "local HP decreased",
+      "expected": "No rating without trade context"
+    },
+    {
+      "id": "mc-3",
+      "input": "local switches air to sword",
+      "expected": "No automatic Inaccuracy"
+    },
+    {
+      "id": "mc-4",
+      "input": "opponent attacks",
+      "expected": "Review local response only"
+    },
+    {
+      "id": "mc-5",
+      "input": "opponent totem activates",
+      "expected": "Totem consumed; not a kill; attribution uncertain"
+    },
+    {
+      "id": "mc-6",
+      "input": "opponent uses Turtle Master",
+      "expected": "Resistance and Slowness; no automatic positive rating"
+    },
+    {
+      "id": "mc-7",
+      "input": "local attack attempt at full cooldown",
+      "expected": "Hit not confirmed"
+    },
+    {
+      "id": "mc-8",
+      "input": "opponent health unavailable",
+      "expected": "Unknown; never invent damage or percentage"
+    },
+    {
+      "id": "mc-9",
+      "input": "camera rotates during FreeLook",
+      "expected": "Do not infer aim change"
+    },
+    {
+      "id": "mc-10",
+      "input": "local falls with mace equipped",
+      "expected": "Smash not confirmed"
+    }
+  ]
+}
