@@ -17,6 +17,7 @@ public class AiChessRatingsClient implements ClientModInitializer {
 		name.modid.client.combat.DevLogSync.initialize();
 		GameplayVisionWatcher.initialize();
         RatingPackSetup.initialize();
+        ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> dispatcher.register(ClientCommandManager.literal("refresh").then(ClientCommandManager.literal("Chess").executes(context -> { name.modid.client.combat.HybridReview.requestRefresh(); context.getSource().sendFeedback(Component.literal("Chess refresh queued.")); return 1; }))));
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
 				dispatcher.register(ClientCommandManager.literal("aichessfeedback")
 						.then(ClientCommandManager.argument("rating", StringArgumentType.word())
