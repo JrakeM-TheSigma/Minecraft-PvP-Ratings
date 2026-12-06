@@ -1,15 +1,13 @@
-# Personal profiles
+# Optional player profiles
 
-Personal profiles let the PvP reviewer account for individual combat preferences and visual modifications without changing the shared knowledge base. Profiles are optional and must be explicitly selected.
+Telemetry-based review does not require a personal profile. Camera appearance, shaders, resource packs, HUD layouts and character transparency are not needed.
 
-## Available profiles
+Profiles may describe preferred PvP modes, verified custom server rules and optional review preferences. They must not override observed gameplay or evidence requirements. Detect the actual kit from available telemetry rather than assuming a preferred mode.
 
-- [JrakeM](JrakeM/profile.json) — Diamond SMP, Axe, Sword and SpearMace preferences, with custom third-person visibility and FreeLook camera guidance.
+## Example
+
+[JrakeM](JrakeM/profile.json) — Diamond SMP, Axe, Sword and SpearMace preferences.
 
 ## Creating a profile
 
-Visitors can use an AI assistant to generate a profile from the existing example, or write their own JSON if familiar with the format. A useful profile describes preferred combat modes, Minecraft version, server rules, playstyle and any custom mods, shaders, HUD overlays or camera changes that affect screenshot interpretation.
-
-An AI-assisted profile should summarize the user's answers for confirmation before generating JSON. Unknown details should remain unspecified. Profiles do not override evidence requirements or shared combat mechanics.
-
-This is a public repository; avoid including private information or credentials in shared profiles.
+Use the example JSON as a starting point, or ask an AI assistant to help draft one. Leave unknown rules unspecified. Profiles are optional reference data; current clients may not automatically load them. Do not publish private information or credentials.
