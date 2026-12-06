@@ -130,3 +130,37 @@
 2026-12-06T22:09:08.449287Z request options=2 budget_ms=2000
 2026-12-06T22:09:09.398780700Z reject invalid explanation length
 2026-12-06T22:09:09.398780700Z review rejected or failed
+2026-12-06T22:09:13.399810900Z request options=3 budget_ms=2000
+2026-12-06T22:09:14.446845300Z reject English word count or character mismatch
+2026-12-06T22:09:14.446845300Z review rejected or failed
+2026-12-06T22:09:18.448290Z candidate no eligible options
+2026-12-06T22:09:18.448290Z candidate no eligible options
+2026-12-06T22:09:18.448290Z candidate no eligible options
+2026-12-06T22:09:18.448290Z request options=2 budget_ms=2000
+2026-12-06T22:09:19.400235800Z review rating=Mistake
+2026-12-06T22:09:24.495737100Z request options=3 budget_ms=2000
+2026-12-06T22:09:25.497605600Z reject English word count or character mismatch
+2026-12-06T22:09:25.497605600Z review rejected or failed
+2026-12-06T22:09:29.498207600Z request options=5 budget_ms=2000
+2026-12-06T22:09:30.947645500Z reject finish reason not stop
+2026-12-06T22:09:30.947645500Z review rejected or failed
+2026-12-06T22:09:34.949144400Z request options=2 budget_ms=2000
+2026-12-06T22:09:35.896157400Z reject invalid explanation length
+2026-12-06T22:09:35.896157400Z review rejected or failed
+2026-12-06T22:09:39.945942Z request options=3 budget_ms=2000
+2026-12-06T22:09:40.898841800Z reject invalid explanation length
+2026-12-06T22:09:40.898841800Z review rejected or failed
+2026-12-06T22:09:44.900120500Z request options=2 budget_ms=2000
+2026-12-06T22:09:45.746404800Z review rating=Mistake
+2026-12-06T22:09:50.946411Z request options=2 budget_ms=2000
+2026-12-06T22:09:51.897073300Z review rating=Good
+2026-12-06T22:09:56.947850Z request options=3 budget_ms=2000
+2026-12-06T22:09:58.046155600Z reject English word count or character mismatch
+2026-12-06T22:09:58.046155600Z review rejected or failed
+2026-12-06T22:10:02.049362200Z request options=2 budget_ms=2000
+2026-12-06T22:10:03.099751500Z reject invalid explanation length
+2026-12-06T22:10:03.099751500Z review rejected or failed
+2026-12-06T22:10:07.105121300Z request options=3 budget_ms=2000
+2026-12-06T22:10:08.197707Z reject invalid explanation length
+2026-12-06T22:10:08.197707Z review rejected or failed
+2026-12-06T22:10:12.198416500Z request options=3 budget_ms=2000
