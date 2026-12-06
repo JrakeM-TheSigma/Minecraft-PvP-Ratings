@@ -1,0 +1,134 @@
+{
+  "scope": "Custom Minecraft PvP rating rubric",
+  "verification": "Project-owner approved illustrative examples; not replay validated",
+  "entries": [
+    {
+      "id": "creative_sacrifice",
+      "tags": [
+        "brilliant",
+        "creative",
+        "sacrifice"
+      ],
+      "rating": "Brilliant",
+      "concept": "Deliberately sacrificing resources to execute an unexpected winning play.",
+      "evaluation": "Approved example rating: Brilliant. Require exceptional creativity, justified risk and supported winning benefit."
+    },
+    {
+      "id": "fight_turnaround",
+      "tags": [
+        "great",
+        "fight",
+        "turnaround"
+      ],
+      "rating": "Great",
+      "concept": "Turning a seemingly lost fight into a winning position.",
+      "evaluation": "Approved example rating: Great. Require a critical local decision with supported reversal."
+    },
+    {
+      "id": "optimal_response",
+      "tags": [
+        "best",
+        "optimal",
+        "response"
+      ],
+      "rating": "Best",
+      "concept": "Choosing the optimal response to a dangerous situation.",
+      "evaluation": "Approved example rating: Best. Require strong evidence of superiority among feasible choices."
+    },
+    {
+      "id": "totem_finish",
+      "tags": [
+        "excellent",
+        "totem",
+        "finish"
+      ],
+      "rating": "Excellent",
+      "concept": "Sacrificing a healing opportunity to break through a totem and secure the kill.",
+      "evaluation": "Approved example rating: Excellent. Require supported local attribution, justified risk and actual finish."
+    },
+    {
+      "id": "routine_timing",
+      "tags": [
+        "good",
+        "routine",
+        "timing"
+      ],
+      "rating": "Good",
+      "concept": "Timing potions correctly or maintaining a normal combo.",
+      "evaluation": "Approved example rating: Good. Competent beneficial execution, not exceptional tactics."
+    },
+    {
+      "id": "standard_preparation",
+      "tags": [
+        "book",
+        "standard",
+        "preparation"
+      ],
+      "rating": "Book",
+      "concept": "Pre-potting and eating golden apples before combat.",
+      "evaluation": "Approved example rating: Book. Standard appropriate preparation; full health does not make absorption or saturation wasteful."
+    },
+    {
+      "id": "skip_heal_combo",
+      "tags": [
+        "good",
+        "skip",
+        "heal",
+        "combo"
+      ],
+      "rating": "Good",
+      "concept": "Skipping healing secures a favorable combo.",
+      "evaluation": "Approved example rating: Good. Require supported favorable exchange."
+    },
+    {
+      "id": "skip_heal_totem_kill",
+      "tags": [
+        "excellent",
+        "skip",
+        "heal",
+        "totem",
+        "kill"
+      ],
+      "rating": "Excellent",
+      "concept": "Skipping healing breaks through a totem and secures a kill.",
+      "evaluation": "Approved example rating: Excellent. Require justified tactical sacrifice and supported finish."
+    },
+    {
+      "id": "skip_heal_turnaround",
+      "tags": [
+        "great",
+        "skip",
+        "heal",
+        "turnaround"
+      ],
+      "rating": "Great",
+      "concept": "Skipping healing reverses a seemingly lost fight.",
+      "evaluation": "Approved example rating: Great. Require decisive supported turnaround."
+    },
+    {
+      "id": "skip_heal_creative_win",
+      "tags": [
+        "brilliant",
+        "skip",
+        "heal",
+        "creative",
+        "win"
+      ],
+      "rating": "Brilliant",
+      "concept": "Skipping healing executes a creative, calculated winning strategy.",
+      "evaluation": "Approved example rating: Brilliant. Require rare creative gain and justified sacrifice."
+    },
+    {
+      "id": "instant_health_survival",
+      "tags": [
+        "best",
+        "instant",
+        "health",
+        "survival"
+      ],
+      "rating": "Best",
+      "concept": "Using an Instant Health potion to prevent imminent death.",
+      "evaluation": "Approved example rating: Best. Require observed healing and credible imminent lethal threat; strongest feasible survival choice. Routine healing is not automatically Best."
+    }
+  ]
+}
