@@ -96,6 +96,7 @@ final class KnowledgeIndex {
                 selected.add(f); b.append(f.text).append('\n'); break;
             }
         }
+        DevLogSync.detail("knowledge",selected.stream().map(Fact::id).toList().toString());
         DevLogSync.record("actions="+String.join(",",active.keySet())+" facts="+selected.size());
         AiChessRatings.LOGGER.info("Action retrieval {}: {} chars; selected {}",active.keySet(),b.length(),selected.stream().map(Fact::id).toList());
         return b.toString();
