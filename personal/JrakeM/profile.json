@@ -7,7 +7,7 @@
     "health_trades_are_context_not_default": true,
     "review_local_player_only": true,
     "opponent_health": "Retrospective qualitative bands only when reliable; otherwise unknown",
-    "explanation_language": "English",
+    "explanation_language": "Japanese",
     "explanation_words": "3–6",
     "rating_severity": "Use shared rubric; no forced rating quotas"
   }
