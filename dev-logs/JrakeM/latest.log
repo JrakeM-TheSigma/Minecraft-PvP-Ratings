@@ -87,3 +87,46 @@
 2026-12-06T22:30:01.029299500Z actions=item-use facts=1
 2026-12-06T22:30:02.297156300Z reject finish reason not stop
 2026-12-06T22:30:02.297156300Z review rejected or failed
+2026-12-06T22:30:06.298983700Z request options=11 budget_ms=2000
+2026-12-06T22:30:06.328645900Z actions=item-use facts=1
+2026-12-06T22:30:07.547228400Z reject finish reason not stop
+2026-12-06T22:30:07.547228400Z review rejected or failed
+2026-12-06T22:30:11.547556100Z request options=11 budget_ms=2000
+2026-12-06T22:30:11.574149300Z actions=item-use facts=1
+2026-12-06T22:30:12.696557700Z reject finish reason not stop
+2026-12-06T22:30:12.696557700Z review rejected or failed
+2026-12-06T22:30:16.744974900Z request options=11 budget_ms=2000
+2026-12-06T22:30:16.774089800Z actions=recovery facts=1
+2026-12-06T22:30:17.997845Z reject finish reason not stop
+2026-12-06T22:30:17.997845Z review rejected or failed
+2026-12-06T22:30:21.999585600Z request options=11 budget_ms=2000
+2026-12-06T22:30:22.134601700Z actions=recovery,food,item-use,effects,weapon-switch facts=5
+2026-12-06T22:30:24.046178Z review deadline exceeded
+2026-12-06T22:30:28.048640600Z request options=11 budget_ms=2000
+2026-12-06T22:30:28.070705100Z actions=effects facts=1
+2026-12-06T22:30:29.345125200Z reject finish reason not stop
+2026-12-06T22:30:29.345125200Z review rejected or failed
+2026-12-06T22:30:33.346697Z request options=11 budget_ms=2000
+2026-12-06T22:30:33.369296100Z actions=weapon-switch facts=1
+2026-12-06T22:30:34.700448700Z reject finish reason not stop
+2026-12-06T22:30:34.700448700Z review rejected or failed
+2026-12-06T22:30:38.700548600Z request options=11 budget_ms=2000
+2026-12-06T22:30:38.727130200Z actions=recovery facts=1
+2026-12-06T22:30:39.948207600Z reject finish reason not stop
+2026-12-06T22:30:39.948207600Z review rejected or failed
+2026-12-06T22:30:43.949104300Z request options=11 budget_ms=2000
+2026-12-06T22:30:43.976229500Z actions=item-use facts=1
+2026-12-06T22:30:45.246392Z reject finish reason not stop
+2026-12-06T22:30:45.246392Z review rejected or failed
+2026-12-06T22:30:49.299194800Z request options=11 budget_ms=2000
+2026-12-06T22:30:49.339311400Z actions=food,item-use facts=2
+2026-12-06T22:30:51.001505700Z reject finish reason not stop
+2026-12-06T22:30:51.001505700Z review rejected or failed
+2026-12-06T22:30:55.047321400Z request options=11 budget_ms=2000
+2026-12-06T22:30:55.079932300Z actions=item-use facts=1
+2026-12-06T22:30:56.201541500Z reject finish reason not stop
+2026-12-06T22:30:56.201541500Z review rejected or failed
+2026-12-06T22:31:00.248727Z request options=11 budget_ms=2000
+2026-12-06T22:31:00.266264400Z actions=weapon-switch facts=1
+2026-12-06T22:31:01.595767800Z reject finish reason not stop
+2026-12-06T22:31:01.596767500Z review rejected or failed
