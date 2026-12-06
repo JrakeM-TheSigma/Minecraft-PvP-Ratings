@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_weapon_mistakes",
+      "tags": [
+        "weapon_mistakes",
+        "negative"
+      ],
+      "concept": "A poorly timed weapon swap can sacrifice a usable attack or defense.",
+      "evaluation": "Require actual lost opportunity; swap alone is neutral."
+    }
+  ]
+}
