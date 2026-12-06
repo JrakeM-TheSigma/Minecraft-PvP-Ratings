@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_overcommitment",
+      "tags": [
+        "overcommitment",
+        "negative"
+      ],
+      "concept": "Continuing a losing exchange despite a feasible escape can be a mistake.",
+      "evaluation": "Require observed warning signs and alternative; death alone proves nothing."
+    }
+  ]
+}
