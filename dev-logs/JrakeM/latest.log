@@ -33,3 +33,44 @@
 2026-12-06T21:58:45.198705600Z request options=3 budget_ms=2000
 2026-12-06T21:58:46.198056500Z reject invalid explanation length
 2026-12-06T21:58:46.198056500Z review rejected or failed
+2026-12-06T21:58:50.199931400Z request options=2 budget_ms=2000
+2026-12-06T21:58:51.207467200Z reject Japanese language mismatch
+2026-12-06T21:58:51.207467200Z review rejected or failed
+2026-12-06T21:58:55.253940300Z request options=3 budget_ms=2000
+2026-12-06T21:58:56.349400900Z reject Japanese language mismatch
+2026-12-06T21:58:56.350403500Z review rejected or failed
+2026-12-06T21:59:00.353287Z request options=3 budget_ms=2000
+2026-12-06T21:59:01.498225400Z reject Japanese language mismatch
+2026-12-06T21:59:01.499225200Z review rejected or failed
+2026-12-06T21:59:05.499923100Z request options=4 budget_ms=2000
+2026-12-06T21:59:06.597170Z reject invalid explanation length
+2026-12-06T21:59:06.597170Z review rejected or failed
+2026-12-06T21:59:10.599083200Z request options=3 budget_ms=2000
+2026-12-06T21:59:11.900000800Z reject finish reason not stop
+2026-12-06T21:59:11.900999100Z review rejected or failed
+2026-12-06T21:59:15.901293800Z request options=2 budget_ms=2000
+2026-12-06T21:59:16.750706900Z reject Japanese language mismatch
+2026-12-06T21:59:16.750706900Z review rejected or failed
+2026-12-06T21:59:20.798747700Z candidate no eligible options
+2026-12-06T21:59:20.798747700Z candidate no eligible options
+2026-12-06T21:59:20.798747700Z candidate no eligible options
+2026-12-06T21:59:20.798747700Z request options=3 budget_ms=2000
+2026-12-06T21:59:21.750469900Z reject invalid explanation length
+2026-12-06T21:59:21.750469900Z review rejected or failed
+2026-12-06T21:59:25.750611500Z request options=2 budget_ms=2000
+2026-12-06T21:59:26.700847600Z reject invalid explanation length
+2026-12-06T21:59:26.700847600Z review rejected or failed
+2026-12-06T21:59:30.749557700Z request options=3 budget_ms=2000
+2026-12-06T21:59:31.746054200Z reject invalid explanation length
+2026-12-06T21:59:31.746054200Z review rejected or failed
+2026-12-06T21:59:35.747367300Z candidate no eligible options
+2026-12-06T21:59:35.747367300Z request options=3 budget_ms=2000
+2026-12-06T21:59:36.747328600Z reject invalid explanation length
+2026-12-06T21:59:36.747328600Z review rejected or failed
+2026-12-06T21:59:40.750334400Z candidate no eligible options
+2026-12-06T21:59:40.750334400Z request options=3 budget_ms=2000
+2026-12-06T21:59:41.749832800Z reject invalid explanation length
+2026-12-06T21:59:41.749832800Z review rejected or failed
+2026-12-06T21:59:45.751883400Z request options=2 budget_ms=2000
+2026-12-06T21:59:46.903500200Z reject invalid explanation length
+2026-12-06T21:59:46.903500200Z review rejected or failed
