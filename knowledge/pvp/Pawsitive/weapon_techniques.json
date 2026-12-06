@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_weapon_techniques",
+      "tags": [
+        "weapon_techniques",
+        "pawsitive"
+      ],
+      "concept": "Effective weapon swaps, shield disables and spear or mace setups depend on kit rules.",
+      "evaluation": "Require observed timing and benefit."
+    }
+  ]
+}
