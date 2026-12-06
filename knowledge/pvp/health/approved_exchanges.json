@@ -1,0 +1,134 @@
+{
+  "scope": "Retrospective Java PvP health exchanges",
+  "verification": "Project-owner approved illustrative examples; not replay validated",
+  "units": "hearts (1 heart = 2 HP)",
+  "policy": "Unknown opponent health remains unknown. Do not infer exact damage from cooldown or health changes alone. Examples are not automatic ratings.",
+  "entries": [
+    {
+      "id": "health_exchange_1",
+      "tags": [
+        "health",
+        "damage",
+        "trade",
+        "exchange",
+        "good"
+      ],
+      "rating": "Good",
+      "local_hearts": {
+        "before": 10,
+        "after": 9
+      },
+      "opponent_hearts": {
+        "before": 10,
+        "after": 6
+      },
+      "concept": "Local health 10 to 9 hearts; opponent 10 to 6 hearts.",
+      "evaluation": "Approved Good example when health is reliable and outcome attributable to local decisions. Consider context and feasible alternatives."
+    },
+    {
+      "id": "health_exchange_2",
+      "tags": [
+        "health",
+        "damage",
+        "trade",
+        "exchange",
+        "excellent"
+      ],
+      "rating": "Excellent",
+      "local_hearts": {
+        "before": 8,
+        "after": 8
+      },
+      "opponent_hearts": {
+        "before": 9,
+        "after": 3
+      },
+      "concept": "Local health 8 to 8 hearts; opponent 9 to 3 hearts.",
+      "evaluation": "Approved Excellent example when health is reliable and outcome attributable to local decisions. Consider context and feasible alternatives."
+    },
+    {
+      "id": "health_exchange_3",
+      "tags": [
+        "health",
+        "damage",
+        "trade",
+        "exchange",
+        "inaccuracy"
+      ],
+      "rating": "Inaccuracy",
+      "local_hearts": {
+        "before": 8,
+        "after": 6
+      },
+      "opponent_hearts": {
+        "before": 8,
+        "after": 7
+      },
+      "concept": "Local health 8 to 6 hearts; opponent 8 to 7 hearts.",
+      "evaluation": "Approved Inaccuracy example when health is reliable and outcome attributable to local decisions. Consider context and feasible alternatives."
+    },
+    {
+      "id": "health_exchange_4",
+      "tags": [
+        "health",
+        "damage",
+        "trade",
+        "exchange",
+        "mistake"
+      ],
+      "rating": "Mistake",
+      "local_hearts": {
+        "before": 8,
+        "after": 3
+      },
+      "opponent_hearts": {
+        "before": 8,
+        "after": 7
+      },
+      "concept": "Local health 8 to 3 hearts; opponent 8 to 7 hearts.",
+      "evaluation": "Approved Mistake example when health is reliable and outcome attributable to local decisions. Consider context and feasible alternatives."
+    },
+    {
+      "id": "health_exchange_5",
+      "tags": [
+        "health",
+        "damage",
+        "trade",
+        "exchange",
+        "blunder"
+      ],
+      "rating": "Blunder",
+      "local_hearts": {
+        "before": 4,
+        "after": 0
+      },
+      "opponent_hearts": {
+        "before": 9,
+        "after": 8
+      },
+      "concept": "Local health 4 to 0 hearts; opponent 9 to 8 hearts.",
+      "evaluation": "Approved Blunder example when health is reliable and outcome attributable to local decisions. Require evidence of avoidable severe loss."
+    },
+    {
+      "id": "health_exchange_6",
+      "tags": [
+        "health",
+        "damage",
+        "trade",
+        "exchange",
+        "brilliant"
+      ],
+      "rating": "Brilliant",
+      "local_hearts": {
+        "before": 2,
+        "after": 2
+      },
+      "opponent_hearts": {
+        "before": 8,
+        "after": 0
+      },
+      "concept": "Local health 2 to 2 hearts; opponent 8 to 0 hearts.",
+      "evaluation": "Approved Brilliant example when health is reliable and outcome attributable to local decisions. Overwhelming health disadvantage overcome without further damage; no additional creative sacrifice required."
+    }
+  ]
+}
