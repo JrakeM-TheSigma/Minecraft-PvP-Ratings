@@ -26,10 +26,12 @@
         "Best",
         "Excellent",
         "Good",
+        "Book",
         "Inaccuracy",
         "Mistake",
         "Blunder",
-        "Unrated"
+        "Miss",
+        "none"
       ]
     },
     "confidence": {
