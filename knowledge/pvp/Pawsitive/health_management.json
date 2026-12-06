@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_health_management",
+      "tags": [
+        "health_management",
+        "pawsitive"
+      ],
+      "concept": "Favorable exchanges preserve local resources while gaining pressure.",
+      "evaluation": "Use observed health, absorption and reliable outcomes."
+    }
+  ]
+}
