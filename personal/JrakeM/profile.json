@@ -1,47 +1,11 @@
 {
   "profile_id": "JrakeM",
-  "preferred_mode": "diamond_smp",
-  "camera": {
-    "mode": "custom_third_person",
-    "local_character_appearance": "Nearly transparent or barely visible due to a custom third-person mod.",
-    "rules": [
-      "The faint character near the camera may be the local player, not an opponent.",
-      "Do not assume the most visible player is the local player.",
-      "Use local entity ID, camera metadata and HUD to establish identity; transparency alone is not proof.",
-      "Do not interpret fading as invisibility, a potion effect, damage or a tactical mistake.",
-      "If identity cannot be established, return Unrated.",
-      "FreeLook may decouple rendered camera direction from actual player aim and movement direction. Do not infer aim, attack direction, target loss or movement input from camera rotation alone. Prefer actual player yaw/pitch, camera yaw/pitch, FreeLook active state and confirmed combat events when available. If unavailable, abstain from aim-dependent judgments."
-    ]
-  },
-  "evaluation": {
-    "priorities": [
-      "Diamond SMP: mixed combat, survival, positioning and net resource advantage",
-      "Axe: shield pressure and punish timing",
-      "Sword: spacing, cooldown and combos",
-      "SpearMace: spear and mace transitions, mobility and smash setup when applicable",
-      "Opponent forced defensive resource use"
-    ],
-    "rules": [
-      "Do not assume a mace smash connected from a fall or swing alone.",
-      "Evaluate deliberate repositioning and setup over a tactical window.",
-      "Credit forced defensive reactions only when supported by evidence.",
-      "Do not penalize camera changes or character fading.",
-      "Preference order is not a substitute for identifying the actual kit. Do not assume diamond SMP or SpearMace server rules; use supplied rules."
-    ]
-  },
-  "version": null,
-  "server_rules": null,
   "preferred_modes": [
     "diamond_smp",
     "axe",
     "sword",
     "spearmace"
   ],
-  "custom_mods": [
-    {
-      "name": "FreeLook",
-      "url": "https://modrinth.com/mod/freelook",
-      "purpose": "Independent camera viewing direction; exact configuration unknown."
-    }
-  ]
+  "server_rules": null,
+  "review_preferences": null
 }
