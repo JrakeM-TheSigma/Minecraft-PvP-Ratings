@@ -227,3 +227,18 @@
 2026-12-06T22:12:06.597806200Z candidate no eligible options
 2026-12-06T22:12:09.598603Z candidate no eligible options
 2026-12-06T22:12:12.652381200Z candidate no eligible options
+2026-12-06T22:12:15.697840700Z candidate no eligible options
+2026-12-06T22:12:18.699827500Z request options=2 budget_ms=2000
+2026-12-06T22:12:19.648643Z review rating=Mistake
+2026-12-06T22:12:24.751016900Z request options=3 budget_ms=2000
+2026-12-06T22:12:25.796468600Z reject English word count or character mismatch
+2026-12-06T22:12:25.796468600Z review rejected or failed
+2026-12-06T22:12:29.846830300Z request options=3 budget_ms=2000
+2026-12-06T22:12:31.897103900Z review deadline exceeded
+2026-12-06T22:12:35.945315700Z request options=3 budget_ms=2000
+2026-12-06T22:12:37.246691700Z reject invalid explanation length
+2026-12-06T22:12:37.246691700Z review rejected or failed
+2026-12-06T22:12:41.265956800Z request options=6 budget_ms=2000
+2026-12-06T22:12:42.448246200Z reject invalid explanation length
+2026-12-06T22:12:42.448246200Z review rejected or failed
+2026-12-06T22:12:46.456410800Z candidate no eligible options
