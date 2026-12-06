@@ -1,0 +1,51 @@
+{
+  "scope": "Vanilla Java Edition; target 1.21.11; server overrides take precedence",
+  "verification": "Draft facts from general knowledge; reference links for subsequent version-specific verification",
+  "entries": [
+    {
+      "id": "health",
+      "tags": [
+        "player",
+        "health"
+      ],
+      "fact": "Health measures remaining life; absorption is separate temporary protection. Health loss alone does not identify the attacker.",
+      "source": "https://minecraft.wiki/w/Health"
+    },
+    {
+      "id": "food",
+      "tags": [
+        "player",
+        "food"
+      ],
+      "fact": "Hunger and saturation are distinct; food restores them and natural regeneration depends on hunger and game rules.",
+      "source": "https://minecraft.wiki/w/Hunger"
+    },
+    {
+      "id": "movement",
+      "tags": [
+        "player",
+        "movement"
+      ],
+      "fact": "Sprinting, crouching, swimming and falling are distinct states; camera yaw is not necessarily attack aim.",
+      "source": "https://minecraft.wiki/w/Transportation"
+    },
+    {
+      "id": "damage",
+      "tags": [
+        "player",
+        "damage"
+      ],
+      "fact": "Damage may originate from players, mobs, fire, falls or other sources; hurt animation alone does not establish attribution.",
+      "source": "https://minecraft.wiki/w/Damage"
+    },
+    {
+      "id": "armor",
+      "tags": [
+        "player",
+        "armor"
+      ],
+      "fact": "Armor and toughness affect eligible incoming damage; enchantments and effects can modify mitigation.",
+      "source": "https://minecraft.wiki/w/Armor"
+    }
+  ]
+}
