@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "status": "starter",
   "default_instructions": "default-instructions.md",
   "output_schema": "output-schema.json",
@@ -39,7 +39,8 @@
     "knowledge/pvp/Negative/approved_rating_examples.json",
     "knowledge/pvp/Negative/exchange_analysis.json",
     "knowledge/pvp/health/approved_exchanges.json",
-    "knowledge/pvp/Negative/blunders.json"
+    "knowledge/pvp/Negative/blunders.json",
+    "knowledge/pvp/Negative/severity.json"
   ],
   "integration": "INTEGRATION.md",
   "default_edition": "java",
