@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "id": "attacked_target",
+      "tags": [
+        "health",
+        "opponent",
+        "evidence"
+      ],
+      "fact": "Use only the attacked player's health history; never substitute nearby players. Mixed targets make aggregate comparisons unknown."
+    },
+    {
+      "id": "health_scoreboard",
+      "tags": [
+        "health",
+        "opponent",
+        "evidence"
+      ],
+      "fact": "Below-name health or heart-rendered scores are provisional evidence, not guaranteed true health. Reject conflicting readings and arbitrary numeric objectives."
+    },
+    {
+      "id": "static_health",
+      "tags": [
+        "health",
+        "opponent",
+        "evidence"
+      ],
+      "fact": "Repeated hurt animations without health changes can indicate unreliable data, absorption, healing or synchronization. Static 20 HP and NaN are not proof of spoofing."
+    },
+    {
+      "id": "health_bands",
+      "tags": [
+        "health",
+        "opponent",
+        "evidence"
+      ],
+      "fact": "Use provisional qualitative bands only. Unknown means insufficient evidence. Never infer exact damage, kill or attack attribution from health bands."
+    },
+    {
+      "id": "independent_actions",
+      "tags": [
+        "health",
+        "opponent",
+        "evidence"
+      ],
+      "fact": "When opponent health is unknown, evaluate observed mobility, pursuit, preparation, recovery and attack timing independently. Do not invent a trade."
+    }
+  ]
+}
