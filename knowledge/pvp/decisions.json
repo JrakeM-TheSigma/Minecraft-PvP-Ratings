@@ -1,0 +1,96 @@
+{
+  "scope": "Modern Java PvP, target 1.21.11; verify server and kit rules",
+  "verification": "Draft tactical heuristics; not validated against replay datasets",
+  "entries": [
+    {
+      "id": "low_health_aggression",
+      "tags": [
+        "decisions",
+        "low_health_aggression"
+      ],
+      "concept": "Low health increases risk but does not automatically make aggression wrong.",
+      "evaluation": "Compare own health and absorption, opponent health band if reliable, combo control, retaliation risk, healing availability, terrain and actual outcome. Reward justified pressure; penalize avoidable exposure only with evidence."
+    },
+    {
+      "id": "low_health_retreat",
+      "tags": [
+        "decisions",
+        "low_health_retreat"
+      ],
+      "concept": "Disengaging can preserve life and create a healing window.",
+      "evaluation": "Consider whether retreat is feasible, opponent pursuit, cover, mobility and opportunity cost."
+    },
+    {
+      "id": "health_trade",
+      "tags": [
+        "decisions",
+        "health_trade"
+      ],
+      "concept": "Compare local health and absorption changes with attributable opponent damage and resource consumption.",
+      "evaluation": "Never invent exact opponent health or damage; unknown opponent health remains unknown."
+    },
+    {
+      "id": "saturation",
+      "tags": [
+        "decisions",
+        "saturation"
+      ],
+      "concept": "Saturation supports hunger management and can fuel rapid natural healing under applicable Java rules.",
+      "evaluation": "Use actual local hunger, saturation, regeneration conditions and game rules; high saturation does not guarantee survival."
+    },
+    {
+      "id": "healing_window",
+      "tags": [
+        "decisions",
+        "healing_window"
+      ],
+      "concept": "Healing can be optimal before or during disengagement.",
+      "evaluation": "Compare use duration, interruption risk, available food or potions and pressure surrendered."
+    },
+    {
+      "id": "resource_pressure",
+      "tags": [
+        "decisions",
+        "resource_pressure"
+      ],
+      "concept": "Forcing healing, totem activation or defensive potions can be valuable even without a kill.",
+      "evaluation": "Require attribution and net benefit; account for own resources and vulnerability."
+    },
+    {
+      "id": "risk_reward",
+      "tags": [
+        "decisions",
+        "risk_reward"
+      ],
+      "concept": "Judge decisions using information available at the time, not merely the eventual outcome.",
+      "evaluation": "Compare feasible alternatives, likely retaliation and resource costs; a win does not prove every move was good."
+    },
+    {
+      "id": "overcommit",
+      "tags": [
+        "decisions",
+        "overcommit"
+      ],
+      "concept": "Continuing pressure can become harmful when control is lost or escape closes.",
+      "evaluation": "Require observed warning signs and a feasible safer alternative; low health alone is insufficient."
+    },
+    {
+      "id": "tempo",
+      "tags": [
+        "decisions",
+        "tempo"
+      ],
+      "concept": "Pressure and recovery windows determine who can act effectively.",
+      "evaluation": "Consider cooldown, movement, shield use, healing and confirmed hit sequences together."
+    },
+    {
+      "id": "unknown",
+      "tags": [
+        "decisions",
+        "unknown"
+      ],
+      "concept": "Missing evidence is not evidence of poor play.",
+      "evaluation": "Return none or Unrated when key facts or causal attribution are missing."
+    }
+  ]
+}
