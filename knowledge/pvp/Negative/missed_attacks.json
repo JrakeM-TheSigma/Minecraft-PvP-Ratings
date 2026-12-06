@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_missed_attacks",
+      "tags": [
+        "missed_attacks",
+        "negative"
+      ],
+      "concept": "Repeated swings outside effective range may waste attack opportunities.",
+      "evaluation": "Require actual swing and range evidence; absent hurt animation alone is insufficient."
+    }
+  ]
+}
