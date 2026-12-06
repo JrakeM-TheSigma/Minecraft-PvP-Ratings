@@ -21,7 +21,9 @@ jobs:
       - name: Extract source
         run: |
           mkdir extracted
-          unzip -q 'ai-chess-ratings-1.0.32-source (1).zip' -d extracted
+          archive=$(find . -maxdepth 1 -name 'ai-chess-ratings-*-source*.zip' | sort -V | tail -1)
+          test -n "$archive"
+          unzip -q "$archive" -d extracted
           wrapper=$(find extracted -name gradlew -type f -print -quit)
           test -n "$wrapper"
           echo "MOD_DIR=$(dirname "$wrapper")" >> "$GITHUB_ENV"
