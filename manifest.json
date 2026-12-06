@@ -1,5 +1,5 @@
 {
-  "version": "0.8.1",
+  "version": "0.9.0",
   "status": "starter",
   "default_instructions": "default-instructions.md",
   "output_schema": "output-schema.json",
@@ -8,7 +8,7 @@
     "knowledge/modes.json",
     "knowledge/ratings.json",
     "knowledge/examples.json",
-    "knowledge/vision.json",
+    "knowledge/telemetry.json",
     "knowledge/minecraft/fundamentals.json",
     "knowledge/minecraft/player.json",
     "knowledge/minecraft/items.json",
