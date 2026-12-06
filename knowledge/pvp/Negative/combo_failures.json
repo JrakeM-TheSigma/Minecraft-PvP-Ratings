@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_combo_failures",
+      "tags": [
+        "combo_failures",
+        "negative"
+      ],
+      "concept": "Repeated incoming hits after a failed reset may indicate lost control.",
+      "evaluation": "Penalize only a supported avoidable local decision; incoming damage alone is insufficient."
+    }
+  ]
+}
