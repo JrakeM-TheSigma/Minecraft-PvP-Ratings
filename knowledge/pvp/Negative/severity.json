@@ -1,0 +1,41 @@
+{
+  "scope": "Retrospective local-player PvP decision severity",
+  "verification": "Project-owner approved severity rubric",
+  "entries": [
+    {
+      "id": "severity_inaccuracy",
+      "tags": [
+        "inaccuracy",
+        "severity",
+        "minor"
+      ],
+      "rating": "Inaccuracy",
+      "concept": "Minor avoidable disadvantage.",
+      "evaluation": "Small loss of timing, positioning or resources without major consequences."
+    },
+    {
+      "id": "severity_mistake",
+      "tags": [
+        "mistake",
+        "severity",
+        "significant"
+      ],
+      "rating": "Mistake",
+      "concept": "Significant avoidable disadvantage.",
+      "evaluation": "Meaningful loss of health, resources, positioning or initiative caused by an avoidable decision."
+    },
+    {
+      "id": "severity_blunder",
+      "tags": [
+        "blunder",
+        "severity",
+        "severe",
+        "death"
+      ],
+      "rating": "Blunder",
+      "concept": "Severe, potentially match-losing error.",
+      "evaluation": "Severe avoidable harm or survival risk; can occur before death, without attacking, or be survived. Death alone is insufficient."
+    }
+  ],
+  "policy": "Evaluate decision and feasible alternatives, not damage alone. Do not force rating quotas or invent evidence."
+}
