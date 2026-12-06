@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "starter",
   "default_instructions": "default-instructions.md",
   "output_schema": "output-schema.json",
@@ -8,9 +8,17 @@
     "knowledge/modes.json",
     "knowledge/ratings.json",
     "knowledge/examples.json",
-    "knowledge/vision.json"
+    "knowledge/vision.json",
+    "knowledge/minecraft/fundamentals.json",
+    "knowledge/minecraft/player.json",
+    "knowledge/minecraft/items.json",
+    "knowledge/minecraft/combat.json",
+    "knowledge/minecraft/effects.json"
   ],
   "integration": "INTEGRATION.md",
   "default_edition": "java",
-  "version_policy": "Require actual version for version-specific judgments"
+  "version_policy": "Require actual version for version-specific judgments",
+  "tests": [
+    "knowledge/minecraft/tests.json"
+  ]
 }
