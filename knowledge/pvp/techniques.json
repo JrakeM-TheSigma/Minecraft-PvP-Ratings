@@ -1,0 +1,78 @@
+{
+  "scope": "Modern Java PvP, target 1.21.11; verify server and kit rules",
+  "verification": "Draft tactical heuristics; not validated against replay datasets",
+  "entries": [
+    {
+      "id": "combo",
+      "tags": [
+        "techniques",
+        "combo"
+      ],
+      "concept": "Repeated attributable hits that restrict retaliation through spacing, knockback and timing.",
+      "evaluation": "Look for consecutive confirmed hits, opponent retaliation, distance and escape opportunities; repeated swings alone are not a combo."
+    },
+    {
+      "id": "combo_reset",
+      "tags": [
+        "techniques",
+        "combo_reset"
+      ],
+      "concept": "Sprint resets can help maintain knockback control.",
+      "evaluation": "W-tapping, S-tapping and other resets are techniques, not automatic evidence of success."
+    },
+    {
+      "id": "crit",
+      "tags": [
+        "techniques",
+        "crit"
+      ],
+      "concept": "Eligible falling melee attack with sufficient cooldown and other required conditions.",
+      "evaluation": "Check actual attack state and hit evidence; jumping alone is not a critical."
+    },
+    {
+      "id": "spam_crits",
+      "tags": [
+        "techniques",
+        "spam_crits"
+      ],
+      "concept": "Repeated attempts to land critical hits with short recovery intervals.",
+      "evaluation": "Distinguish repeated fully eligible criticals from early weak swings; compare damage trade, exposure and rhythm. Never assume every jump hit is a crit."
+    },
+    {
+      "id": "attribute_swap",
+      "tags": [
+        "techniques",
+        "attribute_swap"
+      ],
+      "concept": "Timed equipment changes may affect attack attributes or weapon-specific mechanics.",
+      "evaluation": "Record held item at attack, swap timing, cooldown and server-confirmed outcome. Do not assume an attribute transfer works in every version or server."
+    },
+    {
+      "id": "spacing",
+      "tags": [
+        "techniques",
+        "spacing"
+      ],
+      "concept": "Maintain effective distance while limiting opponent retaliation.",
+      "evaluation": "Use actual position, relative velocity, line of sight and confirmed outcomes; camera direction alone is insufficient."
+    },
+    {
+      "id": "punish",
+      "tags": [
+        "techniques",
+        "punish"
+      ],
+      "concept": "Exploit an observed recovery, shield disable, missed attack or healing window.",
+      "evaluation": "Require a feasible opportunity and observed local action; do not invent opponent intent."
+    },
+    {
+      "id": "disengage",
+      "tags": [
+        "techniques",
+        "disengage"
+      ],
+      "concept": "Break contact to recover, reposition or reset an unfavorable trade.",
+      "evaluation": "Retreat can be optimal; evaluate escape success and resources rather than aggression alone."
+    }
+  ]
+}
