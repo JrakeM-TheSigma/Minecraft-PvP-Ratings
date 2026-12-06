@@ -1,0 +1,69 @@
+{
+  "scope": "Modern Java PvP, target 1.21.11; verify server and kit rules",
+  "verification": "Draft tactical heuristics; not validated against replay datasets",
+  "entries": [
+    {
+      "id": "sword",
+      "tags": [
+        "weapons",
+        "sword"
+      ],
+      "concept": "Sword pressure relies on cooldown, spacing, sprint resets, criticals and sustained hit control.",
+      "evaluation": "Compare effective hits and retaliation; do not reward swing count alone."
+    },
+    {
+      "id": "axe",
+      "tags": [
+        "weapons",
+        "axe"
+      ],
+      "concept": "Axe play emphasizes timed heavy hits, shield pressure and punish windows.",
+      "evaluation": "Account for slower recovery and actual shield disable; swapping to sword may exploit a window."
+    },
+    {
+      "id": "spear",
+      "tags": [
+        "weapons",
+        "spear"
+      ],
+      "concept": "Spear jab and charge are distinct in supported Java versions.",
+      "evaluation": "Evaluate actual attack type, relative motion, distance and hit evidence; verify version-specific range and damage rules."
+    },
+    {
+      "id": "lunge",
+      "tags": [
+        "weapons",
+        "lunge"
+      ],
+      "concept": "Lunge is a spear enchantment with version-specific activation, movement and hunger costs.",
+      "evaluation": "Require enchantment and activation evidence; compare mobility benefit, hunger cost, exposure and follow-up. Do not equate lunge with arbitrary extended reach."
+    },
+    {
+      "id": "reach",
+      "tags": [
+        "weapons",
+        "reach"
+      ],
+      "concept": "Effective attack range depends on applicable interaction attributes, weapon mechanics, geometry and server validation.",
+      "evaluation": "Do not assume universal reach, infer cheating from distance alone or treat camera distance as exact hit range."
+    },
+    {
+      "id": "mace",
+      "tags": [
+        "weapons",
+        "mace"
+      ],
+      "concept": "Smash attacks trade setup and fall risk for potential damage.",
+      "evaluation": "Require falling and hit evidence; evaluate wind charge or spear setup, failed landing risk and recovery."
+    },
+    {
+      "id": "weapon_swap",
+      "tags": [
+        "weapons",
+        "weapon_swap"
+      ],
+      "concept": "Axe-to-sword, spear-to-mace and other transitions can serve different tactical goals.",
+      "evaluation": "Assess the actual sequence, attributes, cooldown and outcome; a swap alone is neutral."
+    }
+  ]
+}
