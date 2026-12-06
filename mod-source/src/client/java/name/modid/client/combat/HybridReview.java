@@ -11,7 +11,7 @@ import net.fabricmc.loader.api.FabricLoader;
 import name.modid.AiChessRatings;
 
 /** One bounded AI request; abstain at deadline, never display stale AI results. */
-final class HybridReview {
+public final class HybridReview {
     private static final HttpClient HTTP = HttpClient.newBuilder().connectTimeout(Duration.ofMillis(500)).build();
     private static final long MAX_AGE = 20_000_000_000L;
     private static final String DEFAULT = "Rate local player only. Attack attempts and hurt animations do not prove attribution. Credit forced resource use only with evidence. No live advice or exact enemy health. Unknown is not a mistake.";
@@ -19,7 +19,8 @@ final class HybridReview {
     private static volatile String language = "English";
     private static volatile String profile = "{}";
     private static String loadedPlayer = "";
-    private static long refreshAt;
+    private static volatile long refreshAt;
+    public static void requestRefresh() { refreshAt=0; }
     private static CompletableFuture<?> refresh;
     private static void refreshProfile(String player) {
         try {
@@ -27,7 +28,7 @@ final class HybridReview {
             var prefs = p.has("review_preferences") ? p.getAsJsonObject("review_preferences") : new JsonObject();
             String lang = prefs.has("explanation_language") ? prefs.get("explanation_language").getAsString() : "English";
             if (!lang.matches("[\\p{L} _-]{1,40}")) lang="English";
-            language=lang; profile=p.toString();
+            language=lang; profile=p.toString(); DevLogSync.record("profile refreshed language="+lang);
             AiChessRatings.LOGGER.info("GitHub profile applied: {} language={}",player,language);
         } catch(Exception e) { AiChessRatings.LOGGER.info("GitHub profile unavailable: {}",player); }
     }
@@ -73,7 +74,7 @@ final class HybridReview {
             if(name.matches("[A-Za-z0-9_]{1,16}") && (!name.equals(loadedPlayer) || now>=refreshAt) && (refresh==null || refresh.isDone())) {
                 if(!name.equals(loadedPlayer)) { language="English"; profile="{}"; }
                 loadedPlayer=name; refreshAt=now+300_000_000_000L;
-                refresh=CompletableFuture.runAsync(()->{ refreshProfile(name); refreshInstructions(); KnowledgeIndex.load(); });
+                refresh=CompletableFuture.runAsync(()->{ refreshProfile(name); refreshInstructions(); KnowledgeIndex.load(); DevLogSync.record("refresh completed"); });
             }
         }
         if (!ManagedAi.ready()) return;
@@ -107,7 +108,7 @@ final class HybridReview {
             DevLogSync.record("request options="+options.size()+" budget_ms="+ManagedAi.budgetMs());
             final var selectedOptions=options; final var review=next;
             pending = CompletableFuture.supplyAsync(() -> {
-            JsonObject body = new JsonObject(); body.addProperty("model", "local"); body.addProperty("temperature", 0); body.addProperty("max_tokens", 80); body.addProperty("cache_prompt", true);
+            JsonObject body = new JsonObject(); body.addProperty("model", "local"); body.addProperty("temperature", 0); body.addProperty("max_tokens", 48); body.addProperty("cache_prompt", true);
             JsonArray messages = new JsonArray(); JsonObject msg = new JsonObject(); msg.addProperty("role", "system");
             msg.addProperty("content", "Review only the local player's observed action. Select one option ID and generate a concise explanation of the selected action and its consequence. Options describe evidence, not proven tactical quality. Choose none if no decision is supported. A phrase is evidence, not proof of quality; do not select a severe or exceptional rating without evidence of avoidability or exceptional outcome. Good is routine, Excellent strong, Best superior feasible choice, Great reversal, Brilliant exceptional comeback or sacrifice. Inaccuracy minor, Mistake substantial, Blunder severe avoidable error, Miss clear unused opportunity, Book standard preparation. Death or damage alone is not an error. Probable hits and possible lunges are uncertain. Reference knowledge is not an event. Never assume opponent damage or unused resources.\nGitHub review guidance:\n"+knowledge+"\nPersonal preferences:\n"+profile+"\nWrite explanation in "+language+" only. Use 3–6 words in spaced languages or a similarly short phrase in Japanese. Return empty explanation for none. Do not copy unrelated examples.");
             messages.add(msg); JsonObject event = new JsonObject(); event.addProperty("role", "user");
@@ -117,7 +118,10 @@ final class HybridReview {
             JsonObject format=JsonParser.parseString("""
                 {"type":"json_schema","json_schema":{"name":"pvp_choice","strict":true,"schema":{"type":"object","properties":{"choice":{"type":"string"},"explanation":{"type":"string"}},"required":["choice","explanation"],"additionalProperties":false}}}
                 """).getAsJsonObject();
-            format.getAsJsonObject("json_schema").getAsJsonObject("schema").getAsJsonObject("properties").getAsJsonObject("choice").add("enum",ids); body.add("response_format",format);
+            format.getAsJsonObject("json_schema").getAsJsonObject("schema").getAsJsonObject("properties").getAsJsonObject("choice").add("enum",ids); var explanationSchema=format.getAsJsonObject("json_schema").getAsJsonObject("schema").getAsJsonObject("properties").getAsJsonObject("explanation");
+            if(language.equalsIgnoreCase("English")) explanationSchema.addProperty("pattern","^(|[A-Za-z0-9'-]+( [A-Za-z0-9'-]+){2,5})$");
+            else explanationSchema.addProperty("maxLength",60);
+            body.add("response_format",format);
             AiChessRatings.LOGGER.info("AI evidence options: {}",menu.toString().replace('\n',';'));
             try { return HTTP.send(HttpRequest.newBuilder(ENDPOINT).timeout(Duration.ofMillis(ManagedAi.budgetMs())).header("Content-Type", "application/json").POST(HttpRequest.BodyPublishers.ofString(body.toString())).build(), HttpResponse.BodyHandlers.ofString()); }
             catch (Exception e) { throw new CompletionException(e); }
@@ -144,35 +148,8 @@ final class HybridReview {
     }
     private static java.util.Map<String,String[]> choices(CombatTelemetry.Candidate c) {
         var out=new java.util.LinkedHashMap<String,String[]>(); out.put("none",new String[]{"none","Insufficient evidence"});
-        boolean alive=c.endHealth()>0;
-        String t=c.telemetry();
-        if(alive && t.contains("Preparation: golden apple")) out.put("c"+out.size(),new String[]{"Book","Golden apple before combat"});
-        if(alive && t.contains("Preparation: potion")) out.put("c"+out.size(),new String[]{"Book","Standard pre-fight potion preparation"});
-        if(alive && t.contains("Low health pressure: target totem")) {
-            out.put("c"+out.size(),new String[]{"Excellent","Totem popped during low-health pressure"});
-            if(c.startHealth()<=8 && c.hits()>=3 && c.damage()<=2) out.put("c"+out.size(),new String[]{"Great","Low-health pressure, sustained probable hits"});
-        }
-        if(alive && c.hits()>0) addOptions(out,c,"Probable hits with limited health loss","Good");
-        if(alive && c.combo()>=3 && c.hits()>=3) {
-            addOptions(out,c,"Sustained combo without recorded damage","Excellent");
-            if(c.incoming()==0) addOptions(out,c,"Combo without observed health losses","Best");
-            addOptions(out,c,"Low-health combo limited incoming damage","Great");
-            // No comeback outcome is established by a combo alone.
-        }
-        if(alive && c.crits()>=3 && c.hits()>=3) addOptions(out,c,"Possible crit chain without damage","Excellent");
-        if(alive && t.contains("Possible spear lunge")) addOptions(out,c,"Possible spear lunge closed distance","Good");
-        if(alive && c.endHealth()>c.startHealth() && (c.attacks()>0 || c.incoming()>0)) {
-            addOptions(out,c,"Recovered health during combat window","Good");
-            if(c.startHealth()<=6 && c.endHealth()-c.startHealth()>=4) addOptions(out,c,"Recovered substantially from low health","Best");
-        }
-        if(c.attacks()>=2 && c.hits()==0) addOptions(out,c,"Repeated swings without confirmed hits","Inaccuracy");
-        if(c.damage()>0 && c.attacks()>0) {
-            if(c.damage()<3) addOptions(out,c,"Minor health loss during attacks","Inaccuracy");
-            addOptions(out,c,"Substantial health loss during attacks","Mistake");
-            if(c.endHealth()<=4 && c.damage()>=4) addOptions(out,c,"Attack window ended critically low","Blunder");
-        }
-        if(c.incoming()>=2 && c.damage()>=3) addOptions(out,c,"Repeated damage depleted health","Mistake");
-        if(!alive && c.damage()>0 && c.attacks()>0) addOptions(out,c,"Fatal damage during attack window","Blunder");
+        for(String rating:java.util.List.of("Book","Good","Excellent","Best","Great","Brilliant","Inaccuracy","Mistake","Blunder","Miss"))
+            out.put("c"+out.size(),new String[]{rating,"Evaluate observed action only"});
         return out;
     }
     private static void addOptions(java.util.Map<String,String[]> out, CombatTelemetry.Candidate c,String phrase,String... ratings) {
