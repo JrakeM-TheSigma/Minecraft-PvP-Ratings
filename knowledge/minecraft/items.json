@@ -1,0 +1,96 @@
+{
+  "scope": "Vanilla Java Edition; target 1.21.11; server overrides take precedence",
+  "verification": "Draft facts from general knowledge; reference links for subsequent version-specific verification",
+  "entries": [
+    {
+      "id": "shield",
+      "tags": [
+        "items",
+        "shield"
+      ],
+      "fact": "A shield blocks eligible directional attacks when used. Vanilla Java has no damaging shield bash mechanic; holding a shield does not prove blocking.",
+      "source": "https://minecraft.wiki/w/Shield"
+    },
+    {
+      "id": "totem",
+      "tags": [
+        "items",
+        "totem"
+      ],
+      "fact": "A totem held in either hand can prevent eligible lethal damage and is consumed on activation; it does not block ordinary attacks.",
+      "source": "https://minecraft.wiki/w/Totem_of_Undying"
+    },
+    {
+      "id": "sword",
+      "tags": [
+        "items",
+        "sword"
+      ],
+      "fact": "Swords are melee weapons; attack cooldown and hit evidence matter. Holding or swapping a sword is not a hit.",
+      "source": "https://minecraft.wiki/w/Sword"
+    },
+    {
+      "id": "axe",
+      "tags": [
+        "items",
+        "axe"
+      ],
+      "fact": "Axes are tools and melee weapons; they can disable shields under applicable Java combat rules.",
+      "source": "https://minecraft.wiki/w/Axe"
+    },
+    {
+      "id": "mace",
+      "tags": [
+        "items",
+        "mace"
+      ],
+      "fact": "Mace smash damage depends on falling conditions and a successful attack; merely jumping or holding a mace is insufficient.",
+      "source": "https://minecraft.wiki/w/Mace"
+    },
+    {
+      "id": "spear",
+      "tags": [
+        "items",
+        "spear"
+      ],
+      "fact": "Spear mechanics are version-dependent; distinguish jab and charge where supported and require actual action evidence.",
+      "source": "https://minecraft.wiki/w/Spear"
+    },
+    {
+      "id": "pearl",
+      "tags": [
+        "items",
+        "pearl"
+      ],
+      "fact": "Ender pearls teleport the thrower on impact and can incur damage; throwing one does not prove successful escape.",
+      "source": "https://minecraft.wiki/w/Ender_Pearl"
+    },
+    {
+      "id": "food",
+      "tags": [
+        "items",
+        "food"
+      ],
+      "fact": "Eating food and golden apples takes use time; starting use does not prove consumption.",
+      "source": "https://minecraft.wiki/w/Golden_Apple"
+    },
+    {
+      "id": "bow",
+      "tags": [
+        "items",
+        "bow"
+      ],
+      "fact": "Bows fire projectiles after drawing; a shot is not proof of a hit.",
+      "source": "https://minecraft.wiki/w/Bow"
+    },
+    {
+      "id": "crossbow",
+      "tags": [
+        "items",
+        "crossbow"
+      ],
+      "fact": "Crossbows load and fire separately; holding a loaded crossbow does not prove firing.",
+      "source": "https://minecraft.wiki/w/Crossbow"
+    }
+  ]
+}
