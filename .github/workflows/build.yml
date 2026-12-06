@@ -3,39 +3,45 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - '**source*.zip'
+      - 'mod-source/**'
       - '.github/workflows/build.yml'
 permissions:
   contents: read
 jobs:
   build:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Migrate existing source once
+        run: |
+          if test -f mod-source/gradlew; then exit 0; fi
+          tmp=$(mktemp -d)
+          unzip -q ai-chess-ratings-1.0.33-source.zip -d "$tmp"
+          wrapper=$(find "$tmp" -name gradlew -type f -print -quit)
+          test -n "$wrapper"
+          mkdir -p mod-source
+          rsync -a --exclude='.git' --exclude='.gradle' --exclude='build' --exclude='run' --exclude='.idea' --exclude='*.log' --exclude='dev-log-sync.properties' "$(dirname "$wrapper")/" mod-source/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mod-source
+          git commit -m "Migrate v1.0.33 to editable mod-source"
+          git push origin HEAD:main
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '25'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Extract source
-        run: |
-          mkdir extracted
-          archive=$(find . -maxdepth 1 -name 'ai-chess-ratings-*-source*.zip' | sort -V | tail -1)
-          test -n "$archive"
-          unzip -q "$archive" -d extracted
-          wrapper=$(find extracted -name gradlew -type f -print -quit)
-          test -n "$wrapper"
-          echo "MOD_DIR=$(dirname "$wrapper")" >> "$GITHUB_ENV"
       - name: Build
-        run: |
-          cd "$MOD_DIR"
-          bash gradlew --no-daemon build
+        working-directory: mod-source
+        run: bash gradlew --no-daemon build
       - uses: actions/upload-artifact@v4
         with:
           name: Minecraft-PvP-Ratings
           path: |
-            extracted/**/build/libs/*.jar
-            !extracted/**/build/libs/*-sources.jar
-            !extracted/**/build/libs/*-dev.jar
+            mod-source/build/libs/*.jar
+            !mod-source/build/libs/*-sources.jar
+            !mod-source/build/libs/*-dev.jar
           if-no-files-found: error
