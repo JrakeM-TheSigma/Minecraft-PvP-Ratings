@@ -1,5 +1,5 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "status": "starter",
   "default_instructions": "default-instructions.md",
   "output_schema": "output-schema.json",
@@ -42,7 +42,8 @@
     "knowledge/pvp/Negative/blunders.json",
     "knowledge/pvp/Negative/severity.json",
     "knowledge/pvp/spear_aggression.json",
-    "knowledge/pvp/health/target_evidence.json"
+    "knowledge/pvp/health/target_evidence.json",
+    "knowledge/pvp/Pawsitive/preparation_examples.json"
   ],
   "integration": "INTEGRATION.md",
   "default_edition": "java",
