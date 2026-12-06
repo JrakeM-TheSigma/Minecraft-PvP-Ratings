@@ -1,0 +1,75 @@
+{
+  "scope": "Custom Minecraft PvP rating rubric",
+  "verification": "Project-owner approved illustrative examples; not replay validated",
+  "entries": [
+    {
+      "id": "potion_duration_waste",
+      "tags": [
+        "inaccuracy",
+        "potion",
+        "duration",
+        "waste"
+      ],
+      "rating": "Inaccuracy",
+      "concept": "Wasting some potion duration unnecessarily.",
+      "evaluation": "Approved example rating: Inaccuracy. Require avoidable minor loss."
+    },
+    {
+      "id": "poor_timing",
+      "tags": [
+        "mistake",
+        "poor",
+        "timing"
+      ],
+      "rating": "Mistake",
+      "concept": "Giving up a favorable position through poor timing.",
+      "evaluation": "Approved example rating: Mistake. Require significant avoidable loss."
+    },
+    {
+      "id": "unjustified_aggression",
+      "tags": [
+        "blunder",
+        "unjustified",
+        "aggression"
+      ],
+      "rating": "Blunder",
+      "concept": "Sacrificing survival for aggression without a reasonable benefit.",
+      "evaluation": "Approved example rating: Blunder. Require severe avoidable risk or loss, not simply losing."
+    },
+    {
+      "id": "missed_finish",
+      "tags": [
+        "miss",
+        "missed",
+        "finish"
+      ],
+      "rating": "Miss",
+      "concept": "Failing to capitalize on a clear finishing opportunity.",
+      "evaluation": "Approved example rating: Miss. Require a feasible major opportunity and no superior competing action."
+    },
+    {
+      "id": "skip_heal_damage",
+      "tags": [
+        "mistake",
+        "skip",
+        "heal",
+        "damage"
+      ],
+      "rating": "Mistake",
+      "concept": "Skipping healing causes unnecessary damage.",
+      "evaluation": "Approved example rating: Mistake. Require meaningful avoidable harm and feasible healing alternative."
+    },
+    {
+      "id": "skip_heal_death",
+      "tags": [
+        "blunder",
+        "skip",
+        "heal",
+        "death"
+      ],
+      "rating": "Blunder",
+      "concept": "Skipping healing causes an avoidable death.",
+      "evaluation": "Approved example rating: Blunder. Require evidence of feasible survival alternative and causal link."
+    }
+  ]
+}
