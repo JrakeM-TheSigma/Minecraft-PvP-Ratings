@@ -17,6 +17,14 @@ public class AiChessRatingsClient implements ClientModInitializer {
 		name.modid.client.combat.DevLogSync.initialize();
 		GameplayVisionWatcher.initialize();
         RatingPackSetup.initialize();
+        net.fabricmc.fabric.api.client.screen.v1.ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
+            if(screen instanceof net.minecraft.client.gui.screens.TitleScreen) {
+                net.fabricmc.fabric.api.client.screen.v1.ScreenEvents.afterRender(screen).register((current, graphics, mouseX, mouseY, tickDelta) -> {
+                    String version=net.fabricmc.loader.api.FabricLoader.getInstance().getModContainer("ai-chess-ratings").map(c->c.getMetadata().getVersion().getFriendlyString()).orElse("unknown");
+                    graphics.drawString(client.font,"Ai Chess Ratings "+version,4,4,0xFFFFFFFF,true);
+                });
+            }
+        });
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> dispatcher.register(ClientCommandManager.literal("refresh").then(ClientCommandManager.literal("Chess").executes(context -> { name.modid.client.combat.HybridReview.requestRefresh(); context.getSource().sendFeedback(Component.literal("Chess refresh queued.")); return 1; }))));
 		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
 				dispatcher.register(ClientCommandManager.literal("aichessfeedback")
