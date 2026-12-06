@@ -29,5 +29,7 @@
     "position",
     "latency"
   ],
-  "unknown": "Use null or omit unavailable fields; never infer hidden inventory or exact enemy health from appearance."
+  "unknown": "Use null or omit unavailable fields; never infer hidden inventory or exact enemy health from appearance.",
+  "status": "Legacy visual reference; not used by telemetry-based review",
+  "replacement": "knowledge/telemetry.json"
 }
