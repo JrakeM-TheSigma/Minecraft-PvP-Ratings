@@ -1,11 +1,18 @@
 {
   "profile_id": "JrakeM",
   "preferred_modes": [
+    "custom_smp",
     "diamond_smp",
     "axe",
     "sword",
     "spearmace"
   ],
   "server_rules": null,
-  "review_preferences": null
+  "review_preferences": {
+    "frequent_techniques": [
+      "spear_lunge_pursuit",
+      "spear_lunge_aggression"
+    ],
+    "evaluate_mobility_independently": true
+  }
 }
