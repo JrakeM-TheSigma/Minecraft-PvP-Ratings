@@ -1,1 +1,21 @@
 2026-12-06T22:04:07.363916900Z benchmark_ms=1208
+2026-12-06T22:05:18.386548500Z benchmark_ms=722
+2026-12-06T22:05:23.510019200Z candidate no eligible options
+2026-12-06T22:05:26.552964100Z candidate no eligible options
+2026-12-06T22:05:29.557640900Z request options=2 budget_ms=2000
+2026-12-06T22:05:30.553309Z reject invalid explanation length
+2026-12-06T22:05:30.553309Z review rejected or failed
+2026-12-06T22:05:34.604119600Z candidate no eligible options
+2026-12-06T22:05:35.600679600Z candidate no eligible options
+2026-12-06T22:05:38.605573500Z candidate no eligible options
+2026-12-06T22:05:41.655944800Z candidate no eligible options
+2026-12-06T22:05:44.703930900Z request options=2 budget_ms=2000
+2026-12-06T22:05:45.749794500Z reject invalid explanation length
+2026-12-06T22:05:45.749794500Z review rejected or failed
+2026-12-06T22:05:49.750237600Z request options=2 budget_ms=2000
+2026-12-06T22:05:50.602816600Z review rating=Mistake
+2026-12-06T22:05:55.802137600Z request options=3 budget_ms=2000
+2026-12-06T22:05:56.998598200Z review rating=Good
+2026-12-06T22:06:01.845941200Z request options=4 budget_ms=2000
+2026-12-06T22:06:03.002452200Z reject English word count or character mismatch
+2026-12-06T22:06:03.002452200Z review rejected or failed
