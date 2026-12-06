@@ -1,0 +1,51 @@
+{
+  "scope": "Vanilla Java Edition; target 1.21.11; server overrides take precedence",
+  "verification": "Draft facts from general knowledge; reference links for subsequent version-specific verification",
+  "entries": [
+    {
+      "id": "ticks",
+      "tags": [
+        "fundamentals",
+        "ticks"
+      ],
+      "fact": "Game ticks normally run at 20 per second; lag can change elapsed real time.",
+      "source": "https://minecraft.wiki/w/Tick"
+    },
+    {
+      "id": "entities",
+      "tags": [
+        "fundamentals",
+        "entities"
+      ],
+      "fact": "Players, mobs, projectiles and dropped items are distinct entities; entity IDs are scoped to a world/session.",
+      "source": "https://minecraft.wiki/w/Entity"
+    },
+    {
+      "id": "inventory",
+      "tags": [
+        "fundamentals",
+        "inventory"
+      ],
+      "fact": "Main hand, offhand, armor and inventory are distinct slots; holding an item does not prove using it.",
+      "source": "https://minecraft.wiki/w/Inventory"
+    },
+    {
+      "id": "dimensions",
+      "tags": [
+        "fundamentals",
+        "dimensions"
+      ],
+      "fact": "Overworld, Nether and End have different environmental rules; beds and respawn anchors depend on dimension.",
+      "source": "https://minecraft.wiki/w/Dimension"
+    },
+    {
+      "id": "blocks",
+      "tags": [
+        "fundamentals",
+        "blocks"
+      ],
+      "fact": "Collision, fluids and terrain affect movement and exposure; camera visibility is not collision evidence.",
+      "source": "https://minecraft.wiki/w/Block"
+    }
+  ]
+}
