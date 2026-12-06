@@ -1,0 +1,53 @@
+{
+  "verification": "Project-owner approved illustrative examples",
+  "entries": [
+    {
+      "id": "prepot_book",
+      "rating": "Book",
+      "concept": "Standard pre-fight potion preparation",
+      "evaluation": "Completed appropriate potion use before combat; no attack or health trade required.",
+      "tags": [
+        "preparation",
+        "potion",
+        "healing",
+        "golden apple"
+      ]
+    },
+    {
+      "id": "pregap_book",
+      "rating": "Book",
+      "concept": "Golden apple before combat",
+      "evaluation": "Completed golden apple consumption before combat for useful absorption or saturation.",
+      "tags": [
+        "preparation",
+        "potion",
+        "healing",
+        "golden apple"
+      ]
+    },
+    {
+      "id": "potion_timing_good",
+      "rating": "Good",
+      "concept": "Efficient potion effect timing",
+      "evaluation": "Observed useful effect timing that avoids unnecessary duration waste; not merely holding a potion.",
+      "tags": [
+        "preparation",
+        "potion",
+        "healing",
+        "golden apple"
+      ]
+    },
+    {
+      "id": "lifesaving_heal_best",
+      "rating": "Best",
+      "concept": "Healing prevented imminent death",
+      "evaluation": "Observed completed healing and credible imminent lethal danger; strongest feasible response supported by evidence.",
+      "tags": [
+        "preparation",
+        "potion",
+        "healing",
+        "golden apple"
+      ]
+    }
+  ]
+}
