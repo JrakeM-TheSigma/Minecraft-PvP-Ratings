@@ -1,1 +1,35 @@
 2026-12-06T21:56:48.223150500Z benchmark_ms=455
+2026-12-06T21:57:48.768694600Z benchmark_ms=523
+2026-12-06T21:57:51.297082100Z candidate no eligible options
+2026-12-06T21:57:54.303598700Z candidate no eligible options
+2026-12-06T21:57:57.305109800Z request options=2 budget_ms=2000
+2026-12-06T21:57:58.185378800Z reject invalid explanation length
+2026-12-06T21:57:58.185378800Z review rejected or failed
+2026-12-06T21:58:02.197270300Z candidate no eligible options
+2026-12-06T21:58:03.405793800Z candidate no eligible options
+2026-12-06T21:58:06.456636300Z candidate no eligible options
+2026-12-06T21:58:09.458195200Z request options=2 budget_ms=2000
+2026-12-06T21:58:10.552821700Z reject invalid explanation length
+2026-12-06T21:58:10.552821700Z review rejected or failed
+2026-12-06T21:58:14.601192100Z request options=3 budget_ms=2000
+2026-12-06T21:58:15.503067700Z reject invalid explanation length
+2026-12-06T21:58:15.503067700Z review rejected or failed
+2026-12-06T21:58:19.503524800Z request options=3 budget_ms=2000
+2026-12-06T21:58:20.650862300Z reject invalid explanation length
+2026-12-06T21:58:20.650862300Z review rejected or failed
+2026-12-06T21:58:24.698845600Z request options=3 budget_ms=2000
+2026-12-06T21:58:25.700319400Z reject Japanese language mismatch
+2026-12-06T21:58:25.701319700Z review rejected or failed
+2026-12-06T21:58:29.699311200Z request options=3 budget_ms=2000
+2026-12-06T21:58:31.150857200Z reject finish reason not stop
+2026-12-06T21:58:31.150857200Z review rejected or failed
+2026-12-06T21:58:35.199053500Z candidate no eligible options
+2026-12-06T21:58:35.199053500Z request options=2 budget_ms=2000
+2026-12-06T21:58:36.096604100Z reject invalid explanation length
+2026-12-06T21:58:36.096604100Z review rejected or failed
+2026-12-06T21:58:40.102189200Z request options=3 budget_ms=2000
+2026-12-06T21:58:41.153160600Z reject Japanese language mismatch
+2026-12-06T21:58:41.153160600Z review rejected or failed
+2026-12-06T21:58:45.198705600Z request options=3 budget_ms=2000
+2026-12-06T21:58:46.198056500Z reject invalid explanation length
+2026-12-06T21:58:46.198056500Z review rejected or failed
