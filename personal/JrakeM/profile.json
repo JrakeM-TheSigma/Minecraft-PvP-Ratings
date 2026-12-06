@@ -1,18 +1,14 @@
 {
   "profile_id": "JrakeM",
-  "preferred_modes": [
-    "custom_smp",
-    "diamond_smp",
-    "axe",
-    "sword",
-    "spearmace"
-  ],
+  "custom_server_mechanics": null,
   "server_rules": null,
   "review_preferences": {
-    "frequent_techniques": [
-      "spear_lunge_pursuit",
-      "spear_lunge_aggression"
-    ],
-    "evaluate_mobility_independently": true
+    "evaluate_actions_independently": true,
+    "health_trades_are_context_not_default": true,
+    "review_local_player_only": true,
+    "opponent_health": "Retrospective qualitative bands only when reliable; otherwise unknown",
+    "explanation_language": "English",
+    "explanation_words": "3–6",
+    "rating_severity": "Use shared rubric; no forced rating quotas"
   }
 }
