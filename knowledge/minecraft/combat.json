@@ -1,0 +1,78 @@
+{
+  "scope": "Vanilla Java Edition; target 1.21.11; server overrides take precedence",
+  "verification": "Draft facts from general knowledge; reference links for subsequent version-specific verification",
+  "entries": [
+    {
+      "id": "cooldown",
+      "tags": [
+        "combat",
+        "cooldown"
+      ],
+      "fact": "Modern Java melee damage depends on attack recovery; a charged attempt is not a confirmed hit.",
+      "source": "https://minecraft.wiki/w/Melee_attack"
+    },
+    {
+      "id": "critical",
+      "tags": [
+        "combat",
+        "critical"
+      ],
+      "fact": "Critical hits require eligible attack and movement conditions; airborne alone is insufficient.",
+      "source": "https://minecraft.wiki/w/Critical_hit"
+    },
+    {
+      "id": "knockback",
+      "tags": [
+        "combat",
+        "knockback"
+      ],
+      "fact": "Knockback can create spacing or combos; movement alone does not establish a hit or attacker.",
+      "source": "https://minecraft.wiki/w/Knockback"
+    },
+    {
+      "id": "hurt",
+      "tags": [
+        "combat",
+        "hurt"
+      ],
+      "fact": "Hurt animation and health changes are observations, not proof of local damage; multiple possible sources must remain uncertain.",
+      "source": "https://minecraft.wiki/w/Damage"
+    },
+    {
+      "id": "swap",
+      "tags": [
+        "combat",
+        "swap"
+      ],
+      "fact": "Weapon switching is neutral without context; attribute changes and timing can make swaps useful or harmful.",
+      "source": "https://minecraft.wiki/w/Attribute"
+    },
+    {
+      "id": "explosion",
+      "tags": [
+        "combat",
+        "explosion"
+      ],
+      "fact": "Explosion damage depends on exposure, distance and mitigation; self-damage and resource cost matter.",
+      "source": "https://minecraft.wiki/w/Explosion"
+    },
+    {
+      "id": "shield_disable",
+      "tags": [
+        "combat",
+        "shield_disable"
+      ],
+      "fact": "An axe attack can disable a shield under applicable conditions; do not infer disable from an axe being held.",
+      "source": "https://minecraft.wiki/w/Shield"
+    },
+    {
+      "id": "trade",
+      "tags": [
+        "combat",
+        "trade"
+      ],
+      "fact": "Evaluate damage taken, confirmed damage dealt, resources, position and survival together; no single metric determines quality.",
+      "source": "https://minecraft.wiki/w/Combat"
+    }
+  ]
+}
