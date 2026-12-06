@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_missed_opportunities",
+      "tags": [
+        "missed_opportunities",
+        "negative"
+      ],
+      "concept": "Failing to act during a clear feasible punish window may be Miss.",
+      "evaluation": "Require evidence of opportunity, readiness and no better competing action."
+    }
+  ]
+}
