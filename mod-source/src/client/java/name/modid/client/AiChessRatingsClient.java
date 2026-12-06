@@ -1,0 +1,51 @@
+package name.modid.client;
+
+import java.io.IOException;
+import java.nio.file.Path;
+
+import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.command.v2.ClientCommandManager;
+import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
+import net.minecraft.network.chat.Component;
+import com.mojang.brigadier.arguments.StringArgumentType;
+import name.modid.AiChessRatings;
+import name.modid.client.combat.GameplayVisionWatcher;
+
+public class AiChessRatingsClient implements ClientModInitializer {
+	@Override
+	public void onInitializeClient() {
+		name.modid.client.combat.DevLogSync.initialize();
+		GameplayVisionWatcher.initialize();
+        RatingPackSetup.initialize();
+		ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
+				dispatcher.register(ClientCommandManager.literal("aichessfeedback")
+						.then(ClientCommandManager.argument("rating", StringArgumentType.word())
+								.then(ClientCommandManager.argument("reason", StringArgumentType.greedyString())
+										.executes(context -> saveFeedback(
+												context.getSource(),
+												StringArgumentType.getString(context, "rating"),
+												StringArgumentType.getString(context, "reason")))))
+						.executes(context -> {
+							context.getSource().sendFeedback(Component.literal(
+									"Usage: /aichessfeedback <rating|none> <your short reason>"));
+							return 1;
+						})));
+	}
+
+	private static int saveFeedback(
+			net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource source,
+			String rating,
+			String reason) {
+		try {
+			Path savedExample = GameplayVisionWatcher.saveLatestFeedback(rating, reason);
+			source.sendFeedback(Component.literal("Saved local feedback example: " + savedExample.getFileName()));
+			return 1;
+		} catch (IllegalArgumentException exception) {
+			source.sendError(Component.literal(exception.getMessage()));
+		} catch (IOException exception) {
+			AiChessRatings.LOGGER.error("Could not save the local feedback example.", exception);
+			source.sendError(Component.literal("Could not save feedback. See latest.log for details."));
+		}
+		return 0;
+	}
+}

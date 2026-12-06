@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "ai-chess-ratings",
+	"version": "${version}",
+	"name": "AI PvP Ratings",
+	"description": "Local screenshot-based vision reviews for Minecraft player-vs-player gameplay.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ai-chess-ratings/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"name.modid.AiChessRatings"
+		],
+		"client": [
+			"name.modid.client.AiChessRatingsClient"
+		]
+	},
+	"mixins": [
+		"ai-chess-ratings.mixins.json",
+		{
+			"config": "ai-chess-ratings.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
