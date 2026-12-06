@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_spacing",
+      "tags": [
+        "spacing",
+        "pawsitive"
+      ],
+      "concept": "Maintaining effective attack distance while limiting retaliation is useful.",
+      "evaluation": "Require observed movement and exchange evidence."
+    }
+  ]
+}
