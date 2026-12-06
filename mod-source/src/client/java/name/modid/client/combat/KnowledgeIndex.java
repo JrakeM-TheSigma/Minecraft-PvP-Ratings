@@ -68,6 +68,9 @@ final class KnowledgeIndex {
         new Action("lunge", "Possible spear lunge:", "spear lunge pursuit hunger saturation"),
         new Action("recovery", "Local health recovered:", "healing recovery instant health lifesaving"),
         new Action("food", "Local food recovery:", "food saturation recovery"),
+        new Action("item-use", "Local item use changed:", "item use potion healing preparation shield food"),
+        new Action("effects", "Local active effects changed:", "potion effects duration timing"),
+        new Action("weapon-switch", "Local held item changed:", "weapon swap timing technique"),
         new Action("damage", "Local health decreased:", "damage defense overcommitment healing mistakes"));
     static String relevant(CombatTelemetry.Candidate c) {
         String telemetry=c.telemetry();
@@ -93,6 +96,7 @@ final class KnowledgeIndex {
                 selected.add(f); b.append(f.text).append('\n'); break;
             }
         }
+        DevLogSync.record("actions="+String.join(",",active.keySet())+" facts="+selected.size());
         AiChessRatings.LOGGER.info("Action retrieval {}: {} chars; selected {}",active.keySet(),b.length(),selected.stream().map(Fact::id).toList());
         return b.toString();
     }
