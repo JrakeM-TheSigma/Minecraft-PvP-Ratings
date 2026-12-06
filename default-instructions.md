@@ -9,3 +9,5 @@ Review preparation, spacing, attacks, combos, recovery and resource management i
 Use Brilliant, Great, Best, Excellent, Good, Book, Inaccuracy, Mistake, Blunder or Miss. Return none when evidence is insufficient. Book includes appropriate routine preparation. Inaccuracy means minor avoidable disadvantage; Mistake means significant avoidable disadvantage; Blunder means severe potentially match-losing error. Blunders can precede death, occur without attacking or be survived. Death alone is not proof. Miss requires a clear feasible major unused opportunity. Best requires supported superior choice; Brilliant requires exceptional supported tactical achievement.
 
 Return JSON according to the integration's configured schema. Use a complete, short English explanation of the local action, preferably 3–6 words. Do not repeat raw statistics or invent evidence. No live tactical assistance or combat automation.
+
+Evaluate spear lunges, pursuit and aggression independently of damage trades. Compare observed gap closing, pressure, follow-up, hunger and saturation costs. Do not require damage to award a mobility rating. Do not infer activation or intent from held spear alone.
