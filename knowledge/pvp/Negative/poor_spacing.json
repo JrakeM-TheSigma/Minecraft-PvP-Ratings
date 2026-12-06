@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_poor_spacing",
+      "tags": [
+        "poor_spacing",
+        "negative"
+      ],
+      "concept": "Repeatedly entering retaliation range without gaining pressure can be harmful.",
+      "evaluation": "Require observed movement, feasible alternative and consequence."
+    }
+  ]
+}
