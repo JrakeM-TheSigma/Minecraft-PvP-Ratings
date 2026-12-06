@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_bad_timing",
+      "tags": [
+        "bad_timing",
+        "negative"
+      ],
+      "concept": "Premature attacks without pressure benefit can waste damage potential.",
+      "evaluation": "70–80% charge can be good for combos; never penalize charge alone."
+    }
+  ]
+}
