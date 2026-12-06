@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_risk_reward",
+      "tags": [
+        "risk_reward",
+        "pawsitive"
+      ],
+      "concept": "Low-health aggression may be justified by control or a credible finishing opportunity.",
+      "evaluation": "Do not assume hidden enemy health."
+    }
+  ]
+}
