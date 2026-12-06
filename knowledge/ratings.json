@@ -1,15 +1,16 @@
 {
   "policy": "Compare feasible actions using information available at decision time; outcome is supporting evidence, not sole criterion.",
   "labels": {
-    "Brilliant": "Exceptional, well-supported tactical value with justified risk or difficult resource conversion.",
-    "Great": "Major tactical advantage or strong forced reaction at reasonable cost.",
-    "Best": "Strong evidence this was among the optimal feasible choices.",
-    "Excellent": "Clearly advantageous and well executed.",
-    "Good": "Reasonable choice with acceptable tradeoffs.",
-    "Inaccuracy": "Small avoidable loss with a credible better alternative.",
-    "Mistake": "Material avoidable loss with a credible better alternative.",
-    "Blunder": "Severe avoidable loss or decisive exposure with a credible better alternative.",
-    "Unrated": "Insufficient evidence, no decision, unknown perspective or unresolved context."
+    "Brilliant": "Rare exceptional creative tactical gain with justified sacrifice or risk.",
+    "Great": "Critical fight-changing decision with supported major reversal or advantage.",
+    "Best": "Strongest feasible decision supported by evidence, including life-saving Instant Health when appropriate.",
+    "Excellent": "High-quality tactical decision or justified sacrifice with substantial benefit; not routine competence.",
+    "Good": "Competent beneficial play, including normal combos and efficient potion timing.",
+    "Book": "Standard established appropriate strategy, including routine pre-fight potions and golden apples.",
+    "Inaccuracy": "Minor avoidable error.",
+    "Mistake": "Significant avoidable error.",
+    "Blunder": "Severe avoidable error.",
+    "Miss": "Clear major feasible opportunity wasted."
   },
   "dimensions": [
     "survival",
@@ -57,5 +58,6 @@
     "uncertain",
     "unrelated"
   ],
-  "deduplication": "One event ID per observed reaction; credit once across overlapping windows."
+  "deduplication": "One event ID per observed reaction; credit once across overlapping windows.",
+  "abstention": "Return none for insufficient evidence; do not display Unrated."
 }
