@@ -1,0 +1,51 @@
+{
+  "scope": "Client telemetry; desired evidence, not guaranteed available",
+  "entries": [
+    {
+      "id": "local_identity",
+      "tags": [
+        "local",
+        "health",
+        "identity"
+      ],
+      "fact": "Use explicit local player identity and local health; opponent health is separate and may be unknown."
+    },
+    {
+      "id": "action_evidence",
+      "tags": [
+        "attack",
+        "damage",
+        "trade",
+        "item",
+        "use"
+      ],
+      "fact": "Attack attempts and item use starts are not confirmed hits or consumption. Require damage evidence on both sides for trades."
+    },
+    {
+      "id": "match_context",
+      "tags": [
+        "death",
+        "match",
+        "preparation"
+      ],
+      "fact": "Review bounded action windows; reset stale context at reliable match boundaries. Preparation does not require hits."
+    }
+  ],
+  "recommended_fields": [
+    "timestamp",
+    "local_entity_id",
+    "local_health",
+    "local_absorption",
+    "hunger",
+    "saturation",
+    "held_items",
+    "item_use_events",
+    "attack_cooldown",
+    "target_entity_id",
+    "observed_damage",
+    "movement",
+    "effects",
+    "match_context"
+  ],
+  "unknown": "Omit unavailable values or mark unknown."
+}
