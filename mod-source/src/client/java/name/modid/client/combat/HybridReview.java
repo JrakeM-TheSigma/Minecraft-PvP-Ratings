@@ -107,20 +107,20 @@ public final class HybridReview {
             if(options.size()==1) { DevLogSync.record("candidate no eligible options"); candidate=null; continue; }
             DevLogSync.record("request options="+options.size()+" budget_ms="+ManagedAi.budgetMs());
             final var selectedOptions=options; final var review=next;
+            DevLogSync.detail("observed",review.telemetry());
             pending = CompletableFuture.supplyAsync(() -> {
-            JsonObject body = new JsonObject(); body.addProperty("model", "local"); body.addProperty("temperature", 0); body.addProperty("max_tokens", 48); body.addProperty("cache_prompt", true);
+            JsonObject body = new JsonObject(); body.addProperty("model", "local"); body.addProperty("temperature", 0); body.addProperty("max_tokens", 96); body.addProperty("cache_prompt", true);
             JsonArray messages = new JsonArray(); JsonObject msg = new JsonObject(); msg.addProperty("role", "system");
             msg.addProperty("content", "Review only the local player's observed action. Select one option ID and generate a concise explanation of the selected action and its consequence. Options describe evidence, not proven tactical quality. Choose none if no decision is supported. A phrase is evidence, not proof of quality; do not select a severe or exceptional rating without evidence of avoidability or exceptional outcome. Good is routine, Excellent strong, Best superior feasible choice, Great reversal, Brilliant exceptional comeback or sacrifice. Inaccuracy minor, Mistake substantial, Blunder severe avoidable error, Miss clear unused opportunity, Book standard preparation. Death or damage alone is not an error. Probable hits and possible lunges are uncertain. Reference knowledge is not an event. Never assume opponent damage or unused resources.\nGitHub review guidance:\n"+knowledge+"\nPersonal preferences:\n"+profile+"\nWrite explanation in "+language+" only. Use 3–6 words in spaced languages or a similarly short phrase in Japanese. Return empty explanation for none. Do not copy unrelated examples.");
             messages.add(msg); JsonObject event = new JsonObject(); event.addProperty("role", "user");
             StringBuilder menu=new StringBuilder(); JsonArray ids=new JsonArray();
-            selectedOptions.forEach((id,pair)->{ids.add(id); menu.append(id).append(": ").append(pair[0]).append(" - ").append(pair[1]).append("\n");});
+            selectedOptions.forEach((id,pair)->{ids.add(id); menu.append(id).append(": ").append(pair[0]).append("\n");});
             event.addProperty("content", "Observed:\n"+review.telemetry()+"\nReference only:\n"+KnowledgeIndex.relevant(review)+"\nChoose one ID:\n"+menu); messages.add(event); body.add("messages",messages);
             JsonObject format=JsonParser.parseString("""
                 {"type":"json_schema","json_schema":{"name":"pvp_choice","strict":true,"schema":{"type":"object","properties":{"choice":{"type":"string"},"explanation":{"type":"string"}},"required":["choice","explanation"],"additionalProperties":false}}}
                 """).getAsJsonObject();
             format.getAsJsonObject("json_schema").getAsJsonObject("schema").getAsJsonObject("properties").getAsJsonObject("choice").add("enum",ids); var explanationSchema=format.getAsJsonObject("json_schema").getAsJsonObject("schema").getAsJsonObject("properties").getAsJsonObject("explanation");
-            if(language.equalsIgnoreCase("English")) explanationSchema.addProperty("pattern","^(|[A-Za-z0-9'-]+( [A-Za-z0-9'-]+){2,5})$");
-            else explanationSchema.addProperty("maxLength",60);
+
             body.add("response_format",format);
             AiChessRatings.LOGGER.info("AI evidence options: {}",menu.toString().replace('\n',';'));
             try { return HTTP.send(HttpRequest.newBuilder(ENDPOINT).timeout(Duration.ofMillis(ManagedAi.budgetMs())).header("Content-Type", "application/json").POST(HttpRequest.BodyPublishers.ofString(body.toString())).build(), HttpResponse.BodyHandlers.ofString()); }
@@ -158,7 +158,9 @@ public final class HybridReview {
     private static LocalVisionRuntime.Observation reject(String reason) { DevLogSync.record("reject "+reason); AiChessRatings.LOGGER.info("AI rejection: {}",reason); return null; }
     private static LocalVisionRuntime.Observation parse(HttpResponse<String> response) {
         if(response.statusCode()!=200) return reject("http status");
-        var choice=JsonParser.parseString(response.body()).getAsJsonObject().getAsJsonArray("choices").get(0).getAsJsonObject();
+        var responseJson=JsonParser.parseString(response.body()).getAsJsonObject();
+        var choice=responseJson.getAsJsonArray("choices").get(0).getAsJsonObject();
+        DevLogSync.detail("generation", "finish="+choice.get("finish_reason")+" usage="+responseJson.get("usage"));
         String raw=choice.getAsJsonObject("message").get("content").getAsString().trim();
         AiChessRatings.LOGGER.info("AI raw response: {}",raw);
         if(!"stop".equals(choice.get("finish_reason").getAsString())) return reject("finish reason not stop");
@@ -176,6 +178,7 @@ public final class HybridReview {
                 if(words<3 || words>6 || !explanation.matches("[A-Za-z0-9 ,.!'’-]+")) return reject("English word count or character mismatch");
             }
         }
+        DevLogSync.detail("judgment",selected[0]+" "+explanation);
         return new LocalVisionRuntime.Observation(selected[0],selected[0].equals("none")?"":explanation,"none");
     }
 }
