@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_critical_hits",
+      "tags": [
+        "critical_hits",
+        "pawsitive"
+      ],
+      "concept": "Observed eligible falling attack with corroborated hit can indicate a critical.",
+      "evaluation": "Reward effective crit chains; airborne alone is insufficient."
+    }
+  ]
+}
