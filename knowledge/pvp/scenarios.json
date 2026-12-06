@@ -1,0 +1,77 @@
+{
+  "note": "Illustrative scenarios, not fixed ratings for all similar actions",
+  "entries": [
+    {
+      "id": "low_hp_pressure",
+      "observations": "Local health low; confirmed uninterrupted combo; opponent cannot heal; local secures elimination.",
+      "rating": "Excellent candidate",
+      "reason": "Pressure paid off with observed control; assess risk at decision time."
+    },
+    {
+      "id": "low_hp_overcommit",
+      "observations": "Local health low; opponent repeatedly lands hits; safe retreat available; local continues and dies.",
+      "rating": "Mistake or Blunder candidate",
+      "reason": "Avoidable exposure with feasible alternative."
+    },
+    {
+      "id": "low_hp_unknown",
+      "observations": "Local health low; attack attempt; opponent health unknown.",
+      "rating": "Unrated",
+      "reason": "Insufficient trade or control evidence."
+    },
+    {
+      "id": "saturation_recovery",
+      "observations": "Local disengages with hunger sufficient for natural regeneration and saturation available; health recovers.",
+      "rating": "Good candidate",
+      "reason": "Observed recovery without unnecessary exposure."
+    },
+    {
+      "id": "crit_chain",
+      "observations": "Several confirmed eligible critical hits with recovery and limited retaliation.",
+      "rating": "Excellent candidate",
+      "reason": "Sustained effective damage trade."
+    },
+    {
+      "id": "spam_crits_fail",
+      "observations": "Repeated early jump attacks; confirmed weak trade and avoidable retaliation.",
+      "rating": "Inaccuracy or Mistake candidate",
+      "reason": "Timing and exposure hurt trade, not jumping itself."
+    },
+    {
+      "id": "axe_sword",
+      "observations": "Confirmed axe shield disable followed by timely sword hit.",
+      "rating": "Excellent candidate",
+      "reason": "Exploited observed punish window."
+    },
+    {
+      "id": "attribute_swap_unknown",
+      "observations": "Rapid equipment changes without confirmed attribute or hit outcome.",
+      "rating": "Unrated",
+      "reason": "Do not assume swap mechanic worked."
+    },
+    {
+      "id": "spear_lunge",
+      "observations": "Confirmed lunge closes distance and enables effective follow-up; hunger cost acceptable.",
+      "rating": "Good or Excellent candidate",
+      "reason": "Mobility yielded net benefit."
+    },
+    {
+      "id": "reach_unknown",
+      "observations": "Opponent hurt after distant swing; geometry and attribution unavailable.",
+      "rating": "Unrated",
+      "reason": "No invented range or hit confirmation."
+    },
+    {
+      "id": "forced_turtle",
+      "observations": "Attributable pressure forces defensive Turtle Master use; local safely resets.",
+      "rating": "Good or Excellent candidate",
+      "reason": "Resource pressure with favorable trade."
+    },
+    {
+      "id": "totem_trade",
+      "observations": "Opponent pops totem but local loses more resources and becomes vulnerable.",
+      "rating": "Context dependent",
+      "reason": "Totem pop alone does not establish favorable trade."
+    }
+  ]
+}
