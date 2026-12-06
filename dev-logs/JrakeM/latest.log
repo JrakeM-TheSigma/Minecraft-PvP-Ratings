@@ -199,3 +199,31 @@
 2026-12-06T22:11:07.198642800Z request options=2 budget_ms=2000
 2026-12-06T22:11:08.149311900Z review rating=Mistake
 2026-12-06T22:11:13.253449800Z request options=3 budget_ms=2000
+2026-12-06T22:11:14.246091600Z reject English word count or character mismatch
+2026-12-06T22:11:14.246091600Z review rejected or failed
+2026-12-06T22:11:18.247266700Z request options=3 budget_ms=2000
+2026-12-06T22:11:19.296205900Z reject English word count or character mismatch
+2026-12-06T22:11:19.296205900Z review rejected or failed
+2026-12-06T22:11:23.296481Z request options=3 budget_ms=2000
+2026-12-06T22:11:24.495874700Z reject invalid explanation length
+2026-12-06T22:11:24.496883800Z review rejected or failed
+2026-12-06T22:11:28.496814700Z request options=2 budget_ms=2000
+2026-12-06T22:11:29.444660400Z reject English word count or character mismatch
+2026-12-06T22:11:29.444660400Z review rejected or failed
+2026-12-06T22:11:33.495893700Z request options=2 budget_ms=2000
+2026-12-06T22:11:34.646122800Z reject invalid explanation length
+2026-12-06T22:11:34.646122800Z review rejected or failed
+2026-12-06T22:11:38.650834500Z candidate no eligible options
+2026-12-06T22:11:38.650834500Z candidate no eligible options
+2026-12-06T22:11:38.650834500Z candidate no eligible options
+2026-12-06T22:11:38.650834500Z candidate no eligible options
+2026-12-06T22:11:41.496463100Z candidate no eligible options
+2026-12-06T22:11:44.496726200Z candidate no eligible options
+2026-12-06T22:11:47.548534300Z candidate no eligible options
+2026-12-06T22:11:50.550369300Z candidate no eligible options
+2026-12-06T22:11:53.550401700Z candidate no eligible options
+2026-12-06T22:11:56.598928900Z candidate no eligible options
+2026-12-06T22:12:03.548484900Z candidate no eligible options
+2026-12-06T22:12:06.597806200Z candidate no eligible options
+2026-12-06T22:12:09.598603Z candidate no eligible options
+2026-12-06T22:12:12.652381200Z candidate no eligible options
