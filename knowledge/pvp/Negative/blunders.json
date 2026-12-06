@@ -1,0 +1,104 @@
+{
+  "scope": "Modern Java PvP; retrospective local-player decisions",
+  "verification": "Project-owner approved illustrative examples; not replay validated",
+  "entries": [
+    {
+      "id": "blunder_low_health_aggression",
+      "tags": [
+        "blunder",
+        "low",
+        "health",
+        "aggression",
+        "heal"
+      ],
+      "rating": "Blunder",
+      "concept": "Continuing aggression at one heart despite a safe healing opportunity.",
+      "evaluation": "Blunder if the decision creates severe avoidable risk without justified benefit."
+    },
+    {
+      "id": "blunder_repeated_hits_escape",
+      "tags": [
+        "blunder",
+        "damage",
+        "hits",
+        "escape",
+        "spacing"
+      ],
+      "rating": "Blunder",
+      "concept": "Taking repeated hits while ignoring a feasible escape.",
+      "evaluation": "Blunder if continued exposure causes severe avoidable harm."
+    },
+    {
+      "id": "blunder_severe_losing_trade",
+      "tags": [
+        "blunder",
+        "damage",
+        "health",
+        "trade"
+      ],
+      "rating": "Blunder",
+      "concept": "Losing eight hearts while dealing almost no damage.",
+      "evaluation": "Blunder if reliable evidence shows severe avoidable loss; never assume enemy damage."
+    },
+    {
+      "id": "blunder_exposed_healing_death",
+      "tags": [
+        "blunder",
+        "heal",
+        "damage",
+        "death"
+      ],
+      "rating": "Blunder",
+      "concept": "Choosing an avoidably exposed healing moment that leads to death.",
+      "evaluation": "Blunder if safer timing was feasible and the decision contributed to death."
+    },
+    {
+      "id": "blunder_wasted_totem",
+      "tags": [
+        "blunder",
+        "totem",
+        "aggression",
+        "damage"
+      ],
+      "rating": "Blunder",
+      "concept": "Wasting a totem through unnecessary aggression.",
+      "evaluation": "Blunder if observed totem loss resulted from severe avoidable risk."
+    },
+    {
+      "id": "blunder_missed_lifesaving_heal",
+      "tags": [
+        "blunder",
+        "potion",
+        "heal",
+        "health"
+      ],
+      "rating": "Blunder",
+      "concept": "Ignoring a feasible lifesaving Instant Health potion.",
+      "evaluation": "Blunder if potion availability, opportunity and severe consequence are supported."
+    },
+    {
+      "id": "blunder_match_losing_error",
+      "tags": [
+        "blunder",
+        "death",
+        "health",
+        "mistake"
+      ],
+      "rating": "Blunder",
+      "concept": "Making a preventable mistake that costs the match.",
+      "evaluation": "Blunder for the supported decision preceding death, not death alone."
+    },
+    {
+      "id": "blunder_survived_blunder",
+      "tags": [
+        "blunder",
+        "damage",
+        "health",
+        "survival"
+      ],
+      "rating": "Blunder",
+      "concept": "Surviving a severe avoidable mistake.",
+      "evaluation": "Blunder can apply before death or without attacking; survival does not erase severe harm."
+    }
+  ]
+}
