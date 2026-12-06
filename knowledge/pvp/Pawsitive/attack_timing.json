@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_attack_timing",
+      "tags": [
+        "attack_timing",
+        "pawsitive"
+      ],
+      "concept": "70–100% charge can be effective, especially for combo pressure.",
+      "evaluation": "Charge alone does not establish quality."
+    }
+  ]
+}
