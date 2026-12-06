@@ -58,3 +58,40 @@
 2026-12-06T22:07:03.646969500Z request options=2 budget_ms=2000
 2026-12-06T22:07:04.747981100Z reject invalid explanation length
 2026-12-06T22:07:04.747981100Z review rejected or failed
+2026-12-06T22:07:08.795481100Z request options=3 budget_ms=2000
+2026-12-06T22:07:09.746219Z reject invalid explanation length
+2026-12-06T22:07:09.746219Z review rejected or failed
+2026-12-06T22:07:13.749603800Z request options=2 budget_ms=2000
+2026-12-06T22:07:14.695959700Z review rating=none
+2026-12-06T22:07:19.797480300Z request options=5 budget_ms=2000
+2026-12-06T22:07:20.996709900Z reject English word count or character mismatch
+2026-12-06T22:07:20.996709900Z review rejected or failed
+2026-12-06T22:07:24.998529900Z candidate no eligible options
+2026-12-06T22:07:24.998529900Z candidate no eligible options
+2026-12-06T22:07:24.998529900Z candidate no eligible options
+2026-12-06T22:07:24.998529900Z candidate no eligible options
+2026-12-06T22:07:27.648482700Z request options=3 budget_ms=2000
+2026-12-06T22:07:28.998356100Z reject invalid explanation length
+2026-12-06T22:07:28.998356100Z review rejected or failed
+2026-12-06T22:07:33.046956100Z request options=2 budget_ms=2000
+2026-12-06T22:07:33.999550Z review rating=Mistake
+2026-12-06T22:07:39.052234300Z request options=4 budget_ms=2000
+2026-12-06T22:07:40.297443Z reject invalid explanation length
+2026-12-06T22:07:40.297443Z review rejected or failed
+2026-12-06T22:07:44.300043600Z request options=4 budget_ms=2000
+2026-12-06T22:07:45.447163600Z reject English word count or character mismatch
+2026-12-06T22:07:45.447163600Z review rejected or failed
+2026-12-06T22:07:49.449492800Z request options=3 budget_ms=2000
+2026-12-06T22:07:50.551554900Z review rating=Good
+2026-12-06T22:07:55.498970700Z request options=3 budget_ms=2000
+2026-12-06T22:07:56.496183600Z reject invalid explanation length
+2026-12-06T22:07:56.497192600Z review rejected or failed
+2026-12-06T22:08:00.546553Z candidate no eligible options
+2026-12-06T22:08:00.546553Z candidate no eligible options
+2026-12-06T22:08:00.546553Z candidate no eligible options
+2026-12-06T22:08:00.546553Z candidate no eligible options
+2026-12-06T22:08:00.848374500Z request options=2 budget_ms=2000
+2026-12-06T22:08:01.699242700Z review rating=Mistake
+2026-12-06T22:08:06.897709200Z request options=4 budget_ms=2000
+2026-12-06T22:08:07.896527800Z reject English word count or character mismatch
+2026-12-06T22:08:07.896527800Z review rejected or failed
