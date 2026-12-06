@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_unfavorable_trades",
+      "tags": [
+        "unfavorable_trades",
+        "negative"
+      ],
+      "concept": "Repeated local resource losses without supported benefit may indicate a poor exchange.",
+      "evaluation": "Unknown enemy damage prevents exact trade comparison."
+    }
+  ]
+}
