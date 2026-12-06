@@ -8,12 +8,12 @@
     {
       "observed": "Opponent pops one totem while local pops three during the same exchange.",
       "rating": "Mistake",
-      "condition": "Only if a safer feasible alternative is evidenced; otherwise Unrated.",
+      "condition": "Only if a safer feasible alternative is evidenced; otherwise none.",
       "reason": "Potentially unfavorable resource trade."
     },
     {
       "observed": "Opponent drinks unidentified potion after local attack.",
-      "rating": "Unrated",
+      "rating": "none",
       "reason": "Potion identity and causal link unknown."
     },
     {
@@ -22,8 +22,8 @@
       "reason": "Defensive resource pressure converted into safe tempo."
     },
     {
-      "observed": "Single first-person screenshot of opponent holding sword.",
-      "rating": "Unrated",
+      "observed": "Opponent holds a sword; no local decision or combat event observed.",
+      "rating": "none",
       "reason": "No local decision established."
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "observed": "Opponent pops due to another attacker.",
-      "rating": "Unrated",
+      "rating": "none",
       "reason": "No credit to local player without causal contribution."
     },
     {
