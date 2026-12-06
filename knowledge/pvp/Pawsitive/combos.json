@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "pawsitive_combos",
+      "tags": [
+        "combos",
+        "pawsitive"
+      ],
+      "concept": "Consecutive attributable sword hits without retaliation can indicate combo control.",
+      "evaluation": "Reward sustained control, not merely attack count."
+    }
+  ]
+}
