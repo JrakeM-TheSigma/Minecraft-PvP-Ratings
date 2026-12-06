@@ -41,6 +41,10 @@ public final class CombatTelemetry {
     private static boolean lastSwing;
     private static String preparation="";
     private static long preparationAt;
+    private static String pendingUse="";
+    private static long useEndedAt;
+    private static float useStartHealth,useStartAbsorption,useStartSaturation;
+    private static String useStartEffects="";
     private static boolean lowTotem;
     private static long lastMobility;
     private static double prevX,prevZ,prevDistance=-1;
@@ -155,7 +159,7 @@ public final class CombatTelemetry {
         });
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (client.level != world || client.player == null) {
-                preparation=""; preparationAt=0; lowTotem=false; events.clear(); healthEvidence.clear(); opponents.clear(); targets.clear(); attempts.clear(); chains.clear(); lastAbsorption = -1; reviews.clear(); world = client.level; lastCombat = 0; lastSample = 0; lastItem = ""; lastHealth = -1; lastReview=0; dirty=false; lastUse="none"; lastEffects=""; lastSwing=false; positionReady=false; prevTarget=-1; prevDistance=-1; lastMobility=0; lastHunger=-1; lastSaturation=-1; hits=combo=crits=attacks=0; damage=0; startHealth=-1; focus=-1; mixedTargets=false; enemyStart=enemyEnd="Unknown"; incoming=0;
+                preparation=""; preparationAt=0; pendingUse=""; useEndedAt=0; lowTotem=false; events.clear(); healthEvidence.clear(); opponents.clear(); targets.clear(); attempts.clear(); chains.clear(); lastAbsorption = -1; reviews.clear(); world = client.level; lastCombat = 0; lastSample = 0; lastItem = ""; lastHealth = -1; lastReview=0; dirty=false; lastUse="none"; lastEffects=""; lastSwing=false; positionReady=false; prevTarget=-1; prevDistance=-1; lastMobility=0; lastHunger=-1; lastSaturation=-1; hits=combo=crits=attacks=0; damage=0; startHealth=-1; focus=-1; mixedTargets=false; enemyStart=enemyEnd="Unknown"; incoming=0;
             }
             if (client.player == null) return;
             var p = client.player;
@@ -172,10 +176,17 @@ public final class CombatTelemetry {
             String use=p.isUsingItem()?p.getUseItem().getItem().toString():"none";
             if(p.isUsingItem()) { var potion=p.getUseItem().get(DataComponents.POTION_CONTENTS); if(potion!=null) use += " potion="+potion; }
             if(!use.equals(lastUse)) {
+                if(lastUse.equals("none") && !use.equals("none")) { pendingUse=use; useEndedAt=0; useStartHealth=p.getHealth(); useStartAbsorption=p.getAbsorptionAmount(); useStartSaturation=p.getFoodData().getSaturationLevel(); useStartEffects=lastEffects; }
+                if(use.equals("none") && !pendingUse.isEmpty()) useEndedAt=now;
                 if(use.equals("none") && (lastUse.contains("golden_apple") || lastUse.startsWith("minecraft:potion") || lastUse.startsWith("potion")) && now-lastCombat>10000) { preparation=lastUse.contains("golden_apple")?"golden apple":"potion"; preparationAt=now; }
  add("Local item use changed: "+lastUse+" -> "+use+" (completion not confirmed)"); lastUse=use; dirty=true; }
             String effects=p.getActiveEffects().stream().map(e->e.getEffect().getRegisteredName()+" level "+(e.getAmplifier()+1)).sorted().collect(java.util.stream.Collectors.joining(", "));
             boolean effectsChanged=!effects.equals(lastEffects);
+            if(useEndedAt>0 && now-useEndedAt>=500 && !pendingUse.isEmpty()) {
+                boolean benefit=p.getHealth()>useStartHealth || p.getAbsorptionAmount()>useStartAbsorption || p.getFoodData().getSaturationLevel()>useStartSaturation || !effects.equals(useStartEffects);
+                if(benefit) add("Completed item use: "+pendingUse+"; HP "+useStartHealth+" -> "+p.getHealth()+"; absorption "+useStartAbsorption+" -> "+p.getAbsorptionAmount()+"; saturation "+useStartSaturation+" -> "+p.getFoodData().getSaturationLevel()+"; effects "+effects+"; benefit observed, attribution uncertain");
+                pendingUse=""; useEndedAt=0;
+            }
             if(effectsChanged) { add("Local active effects changed: "+effects); lastEffects=effects; dirty=true; }
             if(!preparation.isEmpty() && now-preparationAt<=1500 && (effectsChanged || p.getAbsorptionAmount()>lastAbsorption || p.getFoodData().getSaturationLevel()>lastSaturation)) { add("Preparation: "+preparation+" (use ended and benefit observed)"); preparation=""; dirty=true; }
             if(now-preparationAt>1500) preparation="";
@@ -234,7 +245,7 @@ public final class CombatTelemetry {
     }
     private static void add(String text) {
         // Independent action candidates are captured immediately, outside trade windows.
-        if(text.startsWith("Preparation:") || text.startsWith("Possible spear lunge:") || text.startsWith("Local health recovered:") || text.startsWith("Local food recovery:") || text.startsWith("Local active effects changed:") || text.startsWith("Local item use changed:") || text.startsWith("Local held item changed:")) {
+        if(text.startsWith("Preparation:") || text.startsWith("Possible spear lunge:") || text.startsWith("Completed item use:")) {
             var p=Minecraft.getInstance().player;
             if(p!=null && lastHealth>=0) {
                 long now=System.currentTimeMillis();
