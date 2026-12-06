@@ -30,6 +30,11 @@ public final class DevLogSync {
         EVENTS.addLast(Instant.now()+" "+event);
         while (EVENTS.size()>500) EVENTS.removeFirst();
     }
+    public static void detail(String category,String value) {
+        // Only callers supplying bounded gameplay evidence, knowledge IDs or AI judgment.
+        String clean=value.replaceAll("[^A-Za-z0-9 _=.,:;()/#+\\-]", " ").replaceAll(" +"," ");
+        for(int i=0;i<Math.min(clean.length(),1800);i+=160) record((category+" "+clean.substring(i,Math.min(i+160,clean.length()))).replaceAll("[^A-Za-z0-9 _=.,:-]"," "));
+    }
     private static HttpRequest.Builder request(String token) {
         return HttpRequest.newBuilder(TARGET).timeout(Duration.ofSeconds(20)).header("Authorization","Bearer "+token).header("Accept","application/vnd.github+json").header("X-GitHub-Api-Version","2022-11-28");
     }
