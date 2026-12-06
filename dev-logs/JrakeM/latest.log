@@ -130,3 +130,22 @@
 2026-12-06T22:31:00.266264400Z actions=weapon-switch facts=1
 2026-12-06T22:31:01.595767800Z reject finish reason not stop
 2026-12-06T22:31:01.596767500Z review rejected or failed
+2026-12-06T22:31:05.648412900Z request options=11 budget_ms=2000
+2026-12-06T22:31:05.666461100Z actions=weapon-switch facts=1
+2026-12-06T22:31:06.949224700Z reject finish reason not stop
+2026-12-06T22:31:06.949224700Z review rejected or failed
+2026-12-06T22:31:10.998551300Z request options=11 budget_ms=2000
+2026-12-06T22:31:11.027124Z actions=recovery facts=1
+2026-12-06T22:31:12.201289200Z reject finish reason not stop
+2026-12-06T22:31:12.201289200Z review rejected or failed
+2026-12-06T22:31:16.245510Z request options=11 budget_ms=2000
+2026-12-06T22:31:16.267613300Z actions=effects facts=1
+2026-12-06T22:31:18.248153Z review deadline exceeded
+2026-12-06T22:31:22.248567600Z request options=11 budget_ms=2000
+2026-12-06T22:31:22.283730200Z actions=recovery facts=1
+2026-12-06T22:31:24.148404800Z reject finish reason not stop
+2026-12-06T22:31:24.148404800Z review rejected or failed
+2026-12-06T22:31:28.148881700Z request options=11 budget_ms=2000
+2026-12-06T22:31:28.171983200Z actions=weapon-switch facts=1
+2026-12-06T22:31:29.550530900Z reject finish reason not stop
+2026-12-06T22:31:29.550530900Z review rejected or failed
