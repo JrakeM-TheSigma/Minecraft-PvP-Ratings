@@ -1,5 +1,3 @@
-2026-12-06T22:46:02.399634200Z review rejected or failed
-2026-12-06T22:46:06.445716700Z request options=11 budget_ms=2000
 2026-12-06T22:46:06.445716700Z observed Independent action: Completed item use: minecraft:shield  HP 14.351015 - 17.351015  absorption 0.19840002 - 0.19840002  saturation 12.200001 - 9.200001  effects
 2026-12-06T22:46:06.445716700Z observed  minecraft:absorption level 1, minecraft:fire_resistance level 1, minecraft:regeneration level 2, minecraft:speed level 1, minecraft:strength level 2  benefit o
 2026-12-06T22:46:06.445716700Z observed bserved, attribution uncertain Local HP 17.351015  recent combat true
@@ -498,3 +496,5 @@
 2026-12-06T22:49:46.696650500Z review rejected or failed
 2026-12-06T22:50:50.493608500Z profile refreshed language=English
 2026-12-06T22:50:55.606971900Z refresh completed
+2026-12-06T22:55:50.436880800Z profile refreshed language=English
+2026-12-06T22:55:54.656556300Z refresh completed
