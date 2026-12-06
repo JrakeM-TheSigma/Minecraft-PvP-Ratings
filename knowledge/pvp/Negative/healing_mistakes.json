@@ -1,0 +1,15 @@
+{
+  "scope": "Modern Java PvP; verify kit and server rules",
+  "verification": "Draft tactical heuristic; not replay validated",
+  "entries": [
+    {
+      "id": "negative_healing_mistakes",
+      "tags": [
+        "healing_mistakes",
+        "negative"
+      ],
+      "concept": "Starting a long heal in exposed range can invite punishment.",
+      "evaluation": "Require observed use, interruption or damage and safer feasible timing."
+    }
+  ]
+}
