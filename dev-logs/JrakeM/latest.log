@@ -64,3 +64,22 @@
 2026-12-07T03:09:50.556603300Z review rejected or failed
 2026-12-07T03:10:04.670293900Z benchmark_ms=419
 2026-12-07T03:10:12.845055600Z benchmark_ms=425
+2026-12-07T03:10:36.458635900Z benchmark_ms=485
+2026-12-07T03:11:03.014815300Z request options=11 budget_ms=2000
+2026-12-07T03:11:03.014815300Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:11:03.014815300Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:11:03.014815300Z observed ocal item use changed: none - shield  completion not confirmed  Local health 14.0  absorption 0.0  hunger 20  saturation 1.0  active effects: none
+2026-12-07T03:11:03.058047500Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-07T03:11:03.058047500Z actions=item-use facts=1
+2026-12-07T03:11:04.012779700Z generation finish= stop usage= completion_tokens :40, prompt_tokens :949, total_tokens :989, prompt_tokens_details : cached_tokens :807 
+2026-12-07T03:11:04.012779700Z reject invalid explanation length
+2026-12-07T03:11:04.012779700Z review rejected or failed
+2026-12-07T03:11:08.025280400Z request options=11 budget_ms=2000
+2026-12-07T03:11:08.025280400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:11:08.025280400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:11:08.025280400Z observed ocal item use changed: shield - none  completion not confirmed  Local health 14.0  absorption 0.0  hunger 20  saturation 1.0  active effects: none
+2026-12-07T03:11:08.071974400Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-07T03:11:08.072981600Z actions=item-use facts=1
+2026-12-07T03:11:08.962778600Z generation finish= stop usage= completion_tokens :40, prompt_tokens :949, total_tokens :989, prompt_tokens_details : cached_tokens :811 
+2026-12-07T03:11:08.962778600Z reject invalid explanation length
+2026-12-07T03:11:08.962778600Z review rejected or failed
