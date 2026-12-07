@@ -417,3 +417,40 @@
 2026-12-07T03:24:02.797782400Z generation finish= stop usage= completion_tokens :41, prompt_tokens :955, total_tokens :996, prompt_tokens_details : cached_tokens :812 
 2026-12-07T03:24:02.797782400Z reject invalid explanation length
 2026-12-07T03:24:02.797782400Z review rejected or failed
+2026-12-07T03:25:01.797212200Z request options=11 budget_ms=2000
+2026-12-07T03:25:01.798209Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:25:01.798209Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:25:01.798209Z observed ocal food recovery: hunger 18, saturation 0.0 Local health 14.0  absorption 0.0  hunger 18  saturation 0.0  active effects: none
+2026-12-07T03:25:01.823895600Z knowledge  knowledge pvp scenarios.json:saturation_recovery 
+2026-12-07T03:25:01.823895600Z actions=food facts=1
+2026-12-07T03:25:02.745623500Z generation finish= stop usage= completion_tokens :41, prompt_tokens :955, total_tokens :996, prompt_tokens_details : cached_tokens :813 
+2026-12-07T03:25:02.745623500Z reject invalid explanation length
+2026-12-07T03:25:02.745623500Z review rejected or failed
+2026-12-07T03:25:09.248917100Z request options=11 budget_ms=2000
+2026-12-07T03:25:09.248917100Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:25:09.248917100Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:25:09.248917100Z observed ocal item use changed: none - melon_slice  completion not confirmed  Local health 14.0  absorption 0.0  hunger 18  saturation 0.0  active effects: none
+2026-12-07T03:25:09.288596500Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-07T03:25:09.288596500Z actions=item-use facts=1
+2026-12-07T03:25:10.300583100Z generation finish= stop usage= completion_tokens :40, prompt_tokens :951, total_tokens :991, prompt_tokens_details : cached_tokens :807 
+2026-12-07T03:25:10.300583100Z reject invalid explanation length
+2026-12-07T03:25:10.300583100Z review rejected or failed
+2026-12-07T03:25:14.347517400Z request options=11 budget_ms=2000
+2026-12-07T03:25:14.347517400Z observed Independent action: Completed item use: minecraft:melon_slice  HP 14.0 - 14.0  absorption 0.0 - 0.0  saturation 0.0 - 1.2  effects   benefit observed, attributi
+2026-12-07T03:25:14.347517400Z observed on uncertain Local HP 14.0  recent combat false
+2026-12-07T03:25:14.347517400Z knowledge  
+2026-12-07T03:25:14.347517400Z actions= facts=0
+2026-12-07T03:25:15.995752200Z generation finish= length usage= completion_tokens :96, prompt_tokens :859, total_tokens :955, prompt_tokens_details : cached_tokens :722 
+2026-12-07T03:25:15.995752200Z reject finish reason not stop
+2026-12-07T03:25:15.995752200Z review rejected or failed
+2026-12-07T03:25:20.000996200Z request options=11 budget_ms=2000
+2026-12-07T03:25:20.000996200Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:25:20.000996200Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:25:20.000996200Z observed ocal item use changed: melon_slice - none  completion not confirmed  Local food recovery: hunger 20, saturation 1.2 Completed item use: melon_slice  HP 14.0 - 1
+2026-12-07T03:25:20.000996200Z observed 4.0  absorption 0.0 - 0.0  saturation 0.0 - 1.2  effects   benefit observed, attribution uncertain Local health 14.0  absorption 0.0  hunger 20  saturation 1.2 
+2026-12-07T03:25:20.000996200Z observed  active effects: none
+2026-12-07T03:25:20.067779800Z knowledge  knowledge pvp scenarios.json:saturation_recovery, knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-07T03:25:20.067779800Z actions=food,item-use facts=2
+2026-12-07T03:25:21.100318200Z generation finish= stop usage= completion_tokens :44, prompt_tokens :1051, total_tokens :1095, prompt_tokens_details : cached_tokens :722 
+2026-12-07T03:25:21.100318200Z reject invalid explanation length
+2026-12-07T03:25:21.100318200Z review rejected or failed
