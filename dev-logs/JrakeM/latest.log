@@ -1,1 +1,23 @@
 2026-12-07T18:46:00.189054700Z benchmark_ms=587
+2026-12-07T18:48:31.049925100Z profile refreshed language=English
+2026-12-07T18:48:31.456257900Z benchmark_ms=654
+2026-12-07T18:48:32.893440400Z refresh completed
+2026-12-07T18:48:42.794184900Z request options=11 budget_ms=2000
+2026-12-07T18:48:42.794184900Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 1.0, starting HP 20.0, ending HP 19.0. Incoming healt
+2026-12-07T18:48:42.794184900Z observed h loss events 1. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T18:48:42.794184900Z observed ocal health decreased: 20.0 - 19.0 Local health 19.0  absorption 0.0  hunger 20  saturation 5.0  active effects: none
+2026-12-07T18:48:42.866430400Z knowledge  knowledge pvp Negative healing_mistakes.json:negative_healing_mistakes 
+2026-12-07T18:48:42.867433200Z actions=damage facts=1
+2026-12-07T18:48:44.382464800Z generation finish= stop usage= completion_tokens :34, prompt_tokens :949, total_tokens :983, prompt_tokens_details : cached_tokens :3 
+2026-12-07T18:48:44.382464800Z reject English word count or character mismatch
+2026-12-07T18:48:44.383465500Z review rejected or failed
+2026-12-07T18:48:48.383815500Z request options=11 budget_ms=2000
+2026-12-07T18:48:48.383815500Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.2, starting HP 19.0, ending HP 20.0. Incoming healt
+2026-12-07T18:48:48.383815500Z observed h loss events 1. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T18:48:48.383815500Z observed ocal health decreased: 20.0 - 19.0 Local health decreased: 19.0 - 18.83 Local health recovered: 18.83 - 19.5 Local health recovered: 19.5 - 20.0 Local health 20
+2026-12-07T18:48:48.383815500Z observed .0  absorption 0.0  hunger 20  saturation 3.0  active effects: none
+2026-12-07T18:48:48.449073800Z knowledge  knowledge pvp Pawsitive approved_rating_examples.json:instant_health_survival, knowledge pvp Negative healing_mistakes.json:negative_healing_mistakes 
+2026-12-07T18:48:48.449073800Z actions=recovery,damage facts=2
+2026-12-07T18:48:49.385482600Z generation finish= stop usage= completion_tokens :46, prompt_tokens :1044, total_tokens :1090, prompt_tokens_details : cached_tokens :749 
+2026-12-07T18:48:49.386480Z reject invalid explanation length
+2026-12-07T18:48:49.386480Z review rejected or failed
