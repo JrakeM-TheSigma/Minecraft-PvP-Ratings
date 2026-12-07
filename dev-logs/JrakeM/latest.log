@@ -4,3 +4,14 @@
 2026-12-07T03:03:10.881477Z refresh completed
 2026-12-07T03:03:43.852548700Z benchmark_ms=4649
 2026-12-07T03:04:00.717593700Z benchmark_ms=4403
+2026-12-07T03:04:22.346478Z benchmark_ms=475
+2026-12-07T03:04:25.044202700Z request options=11 budget_ms=2000
+2026-12-07T03:04:25.044202700Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:04:25.044202700Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:04:25.044202700Z observed ocal held item changed: air Local swing observed  target and hit not established Local health 14.0  absorption 0.0  hunger 20  saturation 4.0  active effects: n
+2026-12-07T03:04:25.044202700Z observed one
+2026-12-07T03:04:25.092318600Z knowledge  knowledge pvp weapons.json:weapon_swap 
+2026-12-07T03:04:25.092318600Z actions=weapon-switch facts=1
+2026-12-07T03:04:26.148174400Z generation finish= stop usage= completion_tokens :41, prompt_tokens :962, total_tokens :1003, prompt_tokens_details : cached_tokens :722 
+2026-12-07T03:04:26.148174400Z reject invalid explanation length
+2026-12-07T03:04:26.148174400Z review rejected or failed
