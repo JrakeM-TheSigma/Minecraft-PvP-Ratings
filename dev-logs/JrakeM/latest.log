@@ -1,79 +1,3 @@
-2026-12-07T19:22:26.597289100Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
-2026-12-07T19:22:26.598294700Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
-2026-12-07T19:22:26.598294700Z observed ocal held item changed: cobblestone Local swing observed  target and hit not established Local held item changed: stone_pickaxe Local health 20.0  absorption 0.
-2026-12-07T19:22:26.598294700Z observed 0  hunger 20  saturation 6.0  active effects: none
-2026-12-07T19:22:26.622411600Z knowledge  knowledge pvp weapons.json:weapon_swap 
-2026-12-07T19:22:26.622411600Z actions=weapon-switch facts=1
-2026-12-07T19:22:27.447847900Z generation finish= stop usage= completion_tokens :41, prompt_tokens :879, total_tokens :920, prompt_tokens_details : cached_tokens :713 
-2026-12-07T19:22:27.447847900Z reject invalid explanation length
-2026-12-07T19:22:27.447847900Z review rejected or failed
-2026-12-07T19:22:31.498089400Z request options=11 budget_ms=2046
-2026-12-07T19:22:31.498089400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
-2026-12-07T19:22:31.498089400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
-2026-12-07T19:22:31.498089400Z observed ocal held item changed: cobblestone Local swing observed  target and hit not established Local held item changed: stone_pickaxe Local swing observed  target and
-2026-12-07T19:22:31.498089400Z observed  hit not established Local health 20.0  absorption 0.0  hunger 20  saturation 6.0  active effects: none
-2026-12-07T19:22:31.514648600Z knowledge  knowledge pvp weapons.json:weapon_swap 
-2026-12-07T19:22:31.514648600Z actions=weapon-switch facts=1
-2026-12-07T19:22:32.296789400Z generation finish= stop usage= completion_tokens :41, prompt_tokens :889, total_tokens :930, prompt_tokens_details : cached_tokens :741 
-2026-12-07T19:22:32.296789400Z reject invalid explanation length
-2026-12-07T19:22:32.297790300Z review rejected or failed
-2026-12-07T19:22:36.297478300Z request options=11 budget_ms=2046
-2026-12-07T19:22:36.297478300Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
-2026-12-07T19:22:36.297478300Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
-2026-12-07T19:22:36.297478300Z observed ocal held item changed: cobblestone Local health 20.0  absorption 0.0  hunger 20  saturation 6.0  active effects: none
-2026-12-07T19:22:36.316526700Z knowledge  knowledge pvp weapons.json:weapon_swap 
-2026-12-07T19:22:36.316526700Z actions=weapon-switch facts=1
-2026-12-07T19:22:37.093602300Z generation finish= stop usage= completion_tokens :41, prompt_tokens :860, total_tokens :901, prompt_tokens_details : cached_tokens :722 
-2026-12-07T19:22:37.093602300Z reject invalid explanation length
-2026-12-07T19:22:37.093602300Z review rejected or failed
-2026-12-07T19:22:41.098410400Z request options=11 budget_ms=2046
-2026-12-07T19:22:41.098410400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
-2026-12-07T19:22:41.098410400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
-2026-12-07T19:22:41.098410400Z observed ocal swing observed  target and hit not established Local swing observed  target and hit not established Local held item changed: stone_pickaxe Local swing obse
-2026-12-07T19:22:41.098410400Z observed rved  target and hit not established Local health 20.0  absorption 0.0  hunger 20  saturation 6.0  active effects: none
-2026-12-07T19:22:41.124011600Z knowledge  knowledge pvp weapons.json:weapon_swap 
-2026-12-07T19:22:41.124011600Z actions=weapon-switch facts=1
-2026-12-07T19:22:41.913962500Z generation finish= stop usage= completion_tokens :41, prompt_tokens :890, total_tokens :931, prompt_tokens_details : cached_tokens :713 
-2026-12-07T19:22:41.913962500Z reject invalid explanation length
-2026-12-07T19:22:41.913962500Z review rejected or failed
-2026-12-07T19:22:45.947329800Z request options=11 budget_ms=2046
-2026-12-07T19:22:45.947329800Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
-2026-12-07T19:22:45.947329800Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
-2026-12-07T19:22:45.947329800Z observed ocal held item changed: cobblestone Local swing observed  target and hit not established Local swing observed  target and hit not established Local health 20.0 
-2026-12-07T19:22:45.947329800Z observed  absorption 0.0  hunger 20  saturation 6.0  active effects: none
-2026-12-07T19:22:45.963888700Z knowledge  knowledge pvp weapons.json:weapon_swap 
-2026-12-07T19:22:45.963888700Z actions=weapon-switch facts=1
-2026-12-07T19:22:46.796911500Z generation finish= stop usage= completion_tokens :41, prompt_tokens :880, total_tokens :921, prompt_tokens_details : cached_tokens :713 
-2026-12-07T19:22:46.796911500Z reject invalid explanation length
-2026-12-07T19:22:46.797912Z review rejected or failed
-2026-12-07T19:22:50.797884Z request options=11 budget_ms=2046
-2026-12-07T19:22:50.797884Z observed Window: attempts 1, probable hits 1, longest combo 0, possible falling crit chain 0, local damage received 7.1, starting HP 20.0, ending HP 13.9. Incoming healt
-2026-12-07T19:22:50.797884Z observed h loss events 2. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - High. Observed inventory: mixed or unknown. Loca
-2026-12-07T19:22:50.797884Z observed l attack attempt against opponent   held=cobblestone  100 charged Local swing observed  target and hit not established Local held item changed: stone_pickaxe Op
-2026-12-07T19:22:50.797884Z observed ponent health evidence band  provisional : High Opponent hurt animation  source unknown Local weapon attack: 100 charged  opponent hurt afterward, source unconf
-2026-12-07T19:22:50.797884Z observed irmed. Local HP 18.2 20.0, absorption 0.0, hunger 20, saturation 6.0. Distance 0.7 blocks at observation. Local health recovered: 18.17 - 19.17 Local health dec
-2026-12-07T19:22:50.797884Z observed reased: 19.17 - 13.91 Local health 13.9  absorption 0.0  hunger 20  saturation 4.0  active effects: none
-2026-12-07T19:22:50.906216900Z knowledge  knowledge pvp Pawsitive approved_rating_examples.json:instant_health_survival, knowledge pvp weapons.json:weapon_swap, knowledge pvp Negative healing_mistakes.
-2026-12-07T19:22:50.906216900Z knowledge json:negative_healing_mistakes, knowledge pvp Pawsitive attack_timing.json:pawsitive_attack_timing 
-2026-12-07T19:22:50.906216900Z actions=recovery,weapon-switch,damage,hits facts=4
-2026-12-07T19:22:52.097786400Z generation finish= stop usage= completion_tokens :33, prompt_tokens :1105, total_tokens :1138, prompt_tokens_details : cached_tokens :632 
-2026-12-07T19:22:52.097786400Z reject English word count or character mismatch
-2026-12-07T19:22:52.097786400Z review rejected or failed
-2026-12-07T19:22:54.866684900Z refresh completed
-2026-12-07T19:22:56.146904900Z request options=11 budget_ms=2046
-2026-12-07T19:22:56.146904900Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 0.0, ending HP 20.0. Incoming health
-2026-12-07T19:22:56.147914700Z observed  loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. Op
-2026-12-07T19:22:56.147914700Z observed ponent held=iron_pickaxe offhand=totem_of_undying Local health recovered: 0.0 - 20.0 Local food recovery: hunger 20, saturation 5.0 Local health 20.0  absorptio
-2026-12-07T19:22:56.147914700Z observed n 0.0  hunger 20  saturation 5.0  active effects: none
-2026-12-07T19:22:56.188007400Z knowledge  knowledge pvp Pawsitive approved_rating_examples.json:instant_health_survival, knowledge pvp scenarios.json:saturation_recovery 
-2026-12-07T19:22:56.188007400Z actions=recovery,food facts=2
-2026-12-07T19:22:57.096727100Z generation finish= stop usage= completion_tokens :33, prompt_tokens :938, total_tokens :971, prompt_tokens_details : cached_tokens :632 
-2026-12-07T19:22:57.097733800Z reject English word count or character mismatch
-2026-12-07T19:22:57.097733800Z review rejected or failed
-2026-12-07T19:23:01.147426100Z request options=11 budget_ms=2046
-2026-12-07T19:23:01.147426100Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
-2026-12-07T19:23:01.147426100Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
-2026-12-07T19:23:01.147426100Z observed ocal swing observed  target and hit not established Local health 20.0  absorption 0.0  hunger 20  saturation 5.0  active effects: none
 2026-12-07T19:23:01.147426100Z knowledge  
 2026-12-07T19:23:01.147426100Z actions= facts=0
 2026-12-07T19:23:02.047385300Z generation finish= stop usage= completion_tokens :53, prompt_tokens :822, total_tokens :875, prompt_tokens_details : cached_tokens :662 
@@ -498,3 +422,79 @@
 2026-12-07T21:19:43.113358Z generation finish= stop usage= completion_tokens :40, prompt_tokens :943, total_tokens :983, prompt_tokens_details : cached_tokens :756 
 2026-12-07T21:19:43.113358Z reject invalid explanation length
 2026-12-07T21:19:43.113358Z review rejected or failed
+2026-12-07T21:20:23.447002Z request options=11 budget_ms=2000
+2026-12-07T21:20:23.447002Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:20:23.447002Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:20:23.447002Z observed ocal swing observed  target and hit not established Local health 20.0  absorption 0.0  hunger 20  saturation 11.8  active effects: none
+2026-12-07T21:20:23.447002Z knowledge  
+2026-12-07T21:20:23.447002Z actions= facts=0
+2026-12-07T21:20:24.296042800Z generation finish= stop usage= completion_tokens :54, prompt_tokens :917, total_tokens :971, prompt_tokens_details : cached_tokens :807 
+2026-12-07T21:20:24.296042800Z reject invalid explanation length
+2026-12-07T21:20:24.296042800Z review rejected or failed
+2026-12-07T21:20:28.348954100Z request options=11 budget_ms=2000
+2026-12-07T21:20:28.348954100Z observed Window: attempts 1, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:20:28.348954100Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:20:28.348954100Z observed ocal attack attempt against opponent   held=book  100 charged Local swing observed  target and hit not established Local health 20.0  absorption 0.0  hunger 20 
+2026-12-07T21:20:28.348954100Z observed  saturation 10.8  active effects: none
+2026-12-07T21:20:28.377071600Z knowledge  knowledge pvp Negative missed_attacks.json:negative_missed_attacks 
+2026-12-07T21:20:28.377071600Z actions=unconfirmed-attacks facts=1
+2026-12-07T21:20:29.298416500Z generation finish= stop usage= completion_tokens :45, prompt_tokens :963, total_tokens :1008, prompt_tokens_details : cached_tokens :726 
+2026-12-07T21:20:29.298416500Z reject invalid explanation length
+2026-12-07T21:20:29.298416500Z review rejected or failed
+2026-12-07T21:20:40.851092200Z request options=11 budget_ms=2000
+2026-12-07T21:20:40.851092200Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:20:40.851092200Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:20:40.851092200Z observed ocal held item changed: pink_wool Local food recovery: hunger 20, saturation 12.8 Local health 20.0  absorption 0.0  hunger 20  saturation 12.8  active effects:
+2026-12-07T21:20:40.851092200Z observed  none
+2026-12-07T21:20:40.934904500Z knowledge  knowledge pvp scenarios.json:saturation_recovery, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T21:20:40.934904500Z actions=food,weapon-switch facts=2
+2026-12-07T21:20:41.797161300Z generation finish= stop usage= completion_tokens :41, prompt_tokens :1005, total_tokens :1046, prompt_tokens_details : cached_tokens :726 
+2026-12-07T21:20:41.797161300Z reject invalid explanation length
+2026-12-07T21:20:41.797161300Z review rejected or failed
+2026-12-07T21:20:51.847851400Z request options=11 budget_ms=2000
+2026-12-07T21:20:51.847851400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:20:51.847851400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:20:51.847851400Z observed ocal held item changed: cyan_wool Local active effects changed: speed level 4 Local health 20.0  absorption 0.0  hunger 20  saturation 11.8  active effects: min
+2026-12-07T21:20:51.847851400Z observed ecraft:speed level 4
+2026-12-07T21:20:51.905016100Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T21:20:51.905016100Z actions=effects,weapon-switch facts=2
+2026-12-07T21:20:52.747259Z generation finish= stop usage= completion_tokens :41, prompt_tokens :1000, total_tokens :1041, prompt_tokens_details : cached_tokens :811 
+2026-12-07T21:20:52.747259Z reject invalid explanation length
+2026-12-07T21:20:52.747259Z review rejected or failed
+2026-12-07T21:20:59.795842400Z request options=11 budget_ms=2000
+2026-12-07T21:20:59.795842400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:20:59.795842400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:20:59.795842400Z observed ocal active effects changed: Local health 20.0  absorption 0.0  hunger 20  saturation 11.8  active effects: none
+2026-12-07T21:20:59.814896500Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-07T21:20:59.814896500Z actions=effects facts=1
+2026-12-07T21:21:00.551192500Z generation finish= stop usage= completion_tokens :40, prompt_tokens :943, total_tokens :983, prompt_tokens_details : cached_tokens :807 
+2026-12-07T21:21:00.551192500Z reject invalid explanation length
+2026-12-07T21:21:00.551192500Z review rejected or failed
+2026-12-07T21:21:04.595488300Z request options=11 budget_ms=2000
+2026-12-07T21:21:04.595488300Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:21:04.595488300Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:21:04.595488300Z observed ocal held item changed: lime_wool Local active effects changed: speed level 4 Local health 20.0  absorption 0.0  hunger 20  saturation 11.8  active effects: min
+2026-12-07T21:21:04.595488300Z observed ecraft:speed level 4
+2026-12-07T21:21:04.631089900Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T21:21:04.631089900Z actions=effects,weapon-switch facts=2
+2026-12-07T21:21:05.445588600Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1000, total_tokens :1040, prompt_tokens_details : cached_tokens :807 
+2026-12-07T21:21:05.445588600Z reject invalid explanation length
+2026-12-07T21:21:05.445588600Z review rejected or failed
+2026-12-07T21:21:09.445121600Z request options=11 budget_ms=2000
+2026-12-07T21:21:09.445121600Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:21:09.445121600Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:21:09.445121600Z observed ocal swing observed  target and hit not established Local health 20.0  absorption 0.0  hunger 20  saturation 11.8  active effects: minecraft:speed level 4
+2026-12-07T21:21:09.446127100Z knowledge  
+2026-12-07T21:21:09.446127100Z actions= facts=0
+2026-12-07T21:21:10.295990800Z generation finish= stop usage= completion_tokens :59, prompt_tokens :922, total_tokens :981, prompt_tokens_details : cached_tokens :807 
+2026-12-07T21:21:10.295990800Z reject invalid explanation length
+2026-12-07T21:21:10.295990800Z review rejected or failed
+2026-12-07T21:21:14.297316600Z request options=11 budget_ms=2000
+2026-12-07T21:21:14.297316600Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-07T21:21:14.297316600Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T21:21:14.297316600Z observed ocal active effects changed: Local health 20.0  absorption 0.0  hunger 20  saturation 11.8  active effects: none
+2026-12-07T21:21:14.322387800Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-07T21:21:14.322387800Z actions=effects facts=1
+2026-12-07T21:21:15.095697600Z generation finish= stop usage= completion_tokens :40, prompt_tokens :943, total_tokens :983, prompt_tokens_details : cached_tokens :807 
+2026-12-07T21:21:15.095697600Z reject invalid explanation length
+2026-12-07T21:21:15.095697600Z review rejected or failed
