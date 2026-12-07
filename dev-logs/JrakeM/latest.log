@@ -1,4 +1,3 @@
-2026-12-07T19:21:34.648121500Z reject invalid explanation length
 2026-12-07T19:21:34.648121500Z review rejected or failed
 2026-12-07T19:21:38.647984Z request options=11 budget_ms=2046
 2026-12-07T19:21:38.647984Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
@@ -498,3 +497,4 @@
 2026-12-07T19:28:25.013671600Z benchmark_ms=529
 2026-12-07T19:29:56.675283400Z profile refreshed language=English
 2026-12-07T19:30:01.558738700Z refresh completed
+2026-12-07T19:31:17.772373Z benchmark_ms=517
