@@ -364,3 +364,34 @@
 2026-12-07T03:18:11.451523Z benchmark_ms=568
 2026-12-07T03:18:13.708043Z refresh completed
 2026-12-07T03:19:41.956049500Z benchmark_ms=559
+2026-12-07T03:20:51.351544900Z request options=11 budget_ms=2000
+2026-12-07T03:20:51.351544900Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:20:51.352549900Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:20:51.352549900Z observed ocal held item changed: air Local active effects changed: slowness level 2 Local health 14.0  absorption 0.0  hunger 20  saturation 3.0  active effects: minecra
+2026-12-07T03:20:51.352549900Z observed ft:slowness level 2
+2026-12-07T03:20:51.423886500Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T03:20:51.423886500Z actions=effects,weapon-switch facts=2
+2026-12-07T03:20:52.447350700Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1001, total_tokens :1041, prompt_tokens_details : cached_tokens :749 
+2026-12-07T03:20:52.447350700Z reject invalid explanation length
+2026-12-07T03:20:52.447350700Z review rejected or failed
+2026-12-07T03:20:56.449167500Z request options=11 budget_ms=2000
+2026-12-07T03:20:56.449167500Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:20:56.449167500Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:20:56.449167500Z observed ocal held item changed: diamond Local active effects changed: Local held item changed: air Local active effects changed: slowness level 2 Local health 14.0  abs
+2026-12-07T03:20:56.449167500Z observed orption 0.0  hunger 20  saturation 3.0  active effects: minecraft:slowness level 2
+2026-12-07T03:20:56.511394600Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T03:20:56.511394600Z actions=effects,weapon-switch facts=2
+2026-12-07T03:20:57.449010700Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1014, total_tokens :1054, prompt_tokens_details : cached_tokens :811 
+2026-12-07T03:20:57.449010700Z reject invalid explanation length
+2026-12-07T03:20:57.449010700Z review rejected or failed
+2026-12-07T03:21:01.496007500Z request options=11 budget_ms=2000
+2026-12-07T03:21:01.496007500Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 14.0, ending HP 14.0. Incoming healt
+2026-12-07T03:21:01.496007500Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:21:01.496007500Z observed ocal held item changed: diamond Local held item changed: air Local held item changed: diamond Local active effects changed: Local held item changed: air Local h
+2026-12-07T03:21:01.496007500Z observed ealth 14.0  absorption 0.0  hunger 20  saturation 3.0  active effects: none
+2026-12-07T03:21:01.594131700Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T03:21:01.594131700Z actions=effects,weapon-switch facts=2
+2026-12-07T03:21:02.896777200Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1009, total_tokens :1049, prompt_tokens_details : cached_tokens :814 
+2026-12-07T03:21:02.897775900Z reject invalid explanation length
+2026-12-07T03:21:02.897775900Z review rejected or failed
+2026-12-07T03:21:06.355171300Z benchmark_ms=778
