@@ -140,3 +140,5 @@
 2026-12-07T03:12:07.802901700Z generation finish= stop usage= completion_tokens :40, prompt_tokens :942, total_tokens :982, prompt_tokens_details : cached_tokens :811 
 2026-12-07T03:12:07.802901700Z reject invalid explanation length
 2026-12-07T03:12:07.802901700Z review rejected or failed
+2026-12-07T03:13:09.512955Z profile refreshed language=English
+2026-12-07T03:13:15.025622500Z refresh completed
