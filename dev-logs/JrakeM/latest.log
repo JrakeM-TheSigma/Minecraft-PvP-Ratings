@@ -250,3 +250,22 @@
 2026-12-07T03:15:24.797462200Z generation finish= stop usage= completion_tokens :40, prompt_tokens :975, total_tokens :1015, prompt_tokens_details : cached_tokens :833 
 2026-12-07T03:15:24.797462200Z reject invalid explanation length
 2026-12-07T03:15:24.797462200Z review rejected or failed
+2026-12-07T03:16:17.701176500Z request options=11 budget_ms=3870
+2026-12-07T03:16:17.701176500Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 1.8, starting HP 13.5, ending HP 11.6. Incoming healt
+2026-12-07T03:16:17.701176500Z observed h loss events 1. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:16:17.701176500Z observed ocal health decreased: 13.45 - 11.61 Local health 11.6  absorption 0.0  hunger 7  saturation 0.0  active effects: none
+2026-12-07T03:16:17.748942300Z knowledge  knowledge pvp Negative healing_mistakes.json:negative_healing_mistakes 
+2026-12-07T03:16:17.748942300Z actions=damage facts=1
+2026-12-07T03:16:19.004049600Z generation finish= stop usage= completion_tokens :34, prompt_tokens :950, total_tokens :984, prompt_tokens_details : cached_tokens :749 
+2026-12-07T03:16:19.004049600Z reject English word count or character mismatch
+2026-12-07T03:16:19.004049600Z review rejected or failed
+2026-12-07T03:16:23.005799700Z request options=11 budget_ms=3870
+2026-12-07T03:16:23.005799700Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 11.6, ending HP 11.6. Incoming healt
+2026-12-07T03:16:23.005799700Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-07T03:16:23.005799700Z observed ocal held item changed: paper Local held item changed: bread Local item use changed: none - bread  completion not confirmed  Local food recovery: hunger 11, sat
+2026-12-07T03:16:23.005799700Z observed uration 6.0 Local health 11.6  absorption 0.0  hunger 11  saturation 6.0  active effects: none
+2026-12-07T03:16:23.144723200Z knowledge  knowledge pvp scenarios.json:saturation_recovery, knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-07T03:16:23.144723200Z actions=food,item-use,weapon-switch facts=3
+2026-12-07T03:16:24.296777800Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1051, total_tokens :1091, prompt_tokens_details : cached_tokens :749 
+2026-12-07T03:16:24.296777800Z reject invalid explanation length
+2026-12-07T03:16:24.296777800Z review rejected or failed
