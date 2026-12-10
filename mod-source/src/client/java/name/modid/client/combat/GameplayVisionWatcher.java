@@ -54,9 +54,7 @@ public final class GameplayVisionWatcher {
 	}
 
 	public static void initialize() {
-		HybridReview.initialize();
 		CombatTelemetry.initialize();
-        net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.END_CLIENT_TICK.register(client -> { if(client.level!=null && client.player!=null) HybridReview.tick(client.level, observation -> onObservation(observation, List.of())); });
 		HudElementRegistry.addLast(AiChessRatings.id("gameplay_vision"), GameplayVisionWatcher::render);
 	}
 
@@ -77,20 +75,6 @@ public final class GameplayVisionWatcher {
 
 		int x = 10;
 		int y = 10;
-		String status = ManagedAi.status();
-		if (status != null) {
-			List<FormattedCharSequence> statusLines = client.font.split(
-					Component.literal(status), PANEL_WIDTH - 18);
-			int panelHeight = 24 + statusLines.size() * 10;
-			drawPanel(graphics, x, y, panelHeight, 0xFF55B7E8);
-			graphics.drawString(client.font, "Local PvP AI", x + 10, y + 6, 0xFF55B7E8, true);
-			int lineY = y + 18;
-			for (FormattedCharSequence line : statusLines) {
-				graphics.drawString(client.font, line, x + 10, lineY, 0xFFE6EAF0);
-				lineY += 10;
-			}
-			y += panelHeight + 6;
-		}
 
 		for (ReviewCard card : CARDS) {
 			String shortText=card.description;
