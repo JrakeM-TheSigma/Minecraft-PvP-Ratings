@@ -1,9 +1,7 @@
-# Vertex sword replay review
+# Vertex fight review
 
-Use Java 25 with the original Vertex beta and Gson JARs to export one completed sword-and-armor replay. In PowerShell, pass the paths to your own files.
+The Fabric 1.21.11 mod records nearby player fights automatically after joining. Use `/vertex record` for status, `/vertex record off` to stop, and `/vertex record on` to resume. The recorder saves completed fights locally to `vertex-replays`. Use `/vertex review` to revisit the most recent recording. Sword-and-armor fights with empty offhands are supported by the pretrained review model.
 
-```powershell
-java --class-path 'vertex.jar;gson.jar' tools/ExportVertexSword.java fight.vpr 'config/ai-chess-ratings/vertex-sword-insights.json'
-```
+The recorder and analysis core are adapted from Vertex 1.0.0-beta.1 by Diffract under the bundled MIT license. This port includes fight capture, replay files, and chat review. It does not include Vertex's separate 3D replay viewer.
 
-The output belongs under the Minecraft instance's config folder. Run `/chessreview` in game to rank up to three distinct corrections. The existing Qwen reviewer no longer runs. The Vertex model prioritizes detected corrections from the replay and supplies no chess-style severity. The model and license are from Vertex 1.0.0-beta.1 by Diffract.
+The older `/chessreview` command can still read a previously exported sword insight file.

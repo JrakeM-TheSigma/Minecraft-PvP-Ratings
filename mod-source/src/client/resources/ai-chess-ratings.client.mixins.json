@@ -3,7 +3,7 @@
 	"package": "name.modid.client.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"ExampleClientMixin", "OpponentEventMixin"
+		"ExampleClientMixin", "OpponentEventMixin", "VertexPacketMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

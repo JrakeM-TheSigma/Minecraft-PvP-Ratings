@@ -16,6 +16,7 @@ public class AiChessRatingsClient implements ClientModInitializer {
 	public void onInitializeClient() {
 		name.modid.client.combat.DevLogSync.initialize();
 		GameplayVisionWatcher.initialize();
+		name.modid.client.combat.VertexRecording.initialize();
         RatingPackSetup.initialize();
         net.fabricmc.fabric.api.client.screen.v1.ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
             if(screen instanceof net.minecraft.client.gui.screens.TitleScreen) {
