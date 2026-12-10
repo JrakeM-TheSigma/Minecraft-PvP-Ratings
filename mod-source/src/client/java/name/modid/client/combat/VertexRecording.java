@@ -5,6 +5,7 @@ import com.vertexpvp.vertex.core.coach.Coach;
 import com.vertexpvp.vertex.core.coach.Insight;
 import com.vertexpvp.vertex.core.coach.PatternMiner;
 import com.vertexpvp.vertex.core.explain.RuleBasedExplainer;
+import com.vertexpvp.vertex.core.trace.CombatEvent;
 import com.vertexpvp.vertex.core.trace.ParticipantFrame;
 import com.vertexpvp.vertex.record.CombatPackets;
 import com.vertexpvp.vertex.record.DuelRecorder;
@@ -89,8 +90,13 @@ public final class VertexRecording {
     static List<String> review(ReplayDocument replay) {
         var trace = replay.trace();
         if (trace.participants().size() != 2 || trace.participants().stream().anyMatch(player -> !player.player())) return List.of();
+        // Respawn items in the recording's tail are outside the completed duel.
+        int deathTick = trace.events().stream()
+                .filter(event -> event.type() == CombatEvent.Type.DEATH)
+                .mapToInt(CombatEvent::tick).min().orElse(Integer.MAX_VALUE);
         boolean[] usedSword = new boolean[2];
         for (var tick : trace.frames()) {
+            if (tick.tick() > deathTick) break;
             for (int index = 0; index < 2; index++) {
                 ParticipantFrame frame = tick.of(index);
                 if (!empty(frame.offHand()) || (!empty(frame.mainHand()) && !frame.mainHand().endsWith("_sword"))) return List.of();
