@@ -3,3 +3,122 @@
 2026-12-10T01:05:39.695347Z benchmark_ms=500
 2026-12-10T01:05:42.411539Z refresh completed
 2026-12-10T01:05:44.725060500Z benchmark_ms=1546
+2026-12-10T01:05:51.128855Z request options=11 budget_ms=3592
+2026-12-10T01:05:51.129853600Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-10T01:05:51.129853600Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-10T01:05:51.129853600Z observed ocal held item changed: diamond_sword Local held item changed: paper Local held item changed: air Local held item changed: splash_potion Local active effects ch
+2026-12-10T01:05:51.129853600Z observed anged: Local health 20.0  absorption 0.0  hunger 20  saturation 5.0  active effects: none
+2026-12-10T01:05:51.285385100Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-10T01:05:51.285385100Z actions=effects,weapon-switch facts=2
+2026-12-10T01:05:53.227551200Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1013, total_tokens :1053, prompt_tokens_details : cached_tokens :3 
+2026-12-10T01:05:53.227551200Z reject invalid explanation length
+2026-12-10T01:05:53.228560100Z review rejected or failed
+2026-12-10T01:05:57.252796800Z request options=11 budget_ms=3592
+2026-12-10T01:05:57.252796800Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-10T01:05:57.252796800Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-10T01:05:57.252796800Z observed ocal held item changed: golden_apple Local item use changed: none - golden_apple  completion not confirmed  Local absorption changed: 0.0 - 4.0 Local active eff
+2026-12-10T01:05:57.252796800Z observed ects changed: absorption level 1, regeneration level 2 Local food recovery: hunger 20, saturation 14.6 Local health 20.0  absorption 4.0  hunger 20  saturation 
+2026-12-10T01:05:57.254303900Z observed 14.6  active effects: minecraft:absorption level 1, minecraft:regeneration level 2
+2026-12-10T01:05:57.425778900Z knowledge  knowledge pvp scenarios.json:saturation_recovery, knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp Negative approved_rating_
+2026-12-10T01:05:57.425778900Z knowledge examples.json:potion_duration_waste, knowledge pvp weapons.json:weapon_swap 
+2026-12-10T01:05:57.425778900Z actions=food,item-use,effects,weapon-switch facts=4
+2026-12-10T01:05:58.710301500Z generation finish= stop usage= completion_tokens :68, prompt_tokens :1122, total_tokens :1190, prompt_tokens_details : cached_tokens :811 
+2026-12-10T01:05:58.710301500Z reject invalid explanation length
+2026-12-10T01:05:58.710301500Z review rejected or failed
+2026-12-10T01:06:02.744509900Z request options=11 budget_ms=3592
+2026-12-10T01:06:02.744509900Z observed Independent action: Preparation: golden apple  use ended and benefit observed  Local HP 20.0  recent combat true
+2026-12-10T01:06:02.756050700Z knowledge  knowledge pvp Pawsitive preparation_examples.json:pregap_book 
+2026-12-10T01:06:02.756050700Z actions=pre-gap facts=1
+2026-12-10T01:06:03.503750800Z generation finish= stop usage= completion_tokens :32, prompt_tokens :843, total_tokens :875, prompt_tokens_details : cached_tokens :722 
+2026-12-10T01:06:03.503750800Z reject invalid explanation length
+2026-12-10T01:06:03.503750800Z review rejected or failed
+2026-12-10T01:06:07.545730500Z request options=11 budget_ms=3592
+2026-12-10T01:06:07.545730500Z observed Independent action: Completed item use: minecraft:golden_apple  HP 20.0 - 20.0  absorption 0.0 - 4.0  saturation 5.0 - 20.0  effects minecraft:absorption level 
+2026-12-10T01:06:07.545730500Z observed 1, minecraft:regeneration level 2, minecraft:strength level 2  benefit observed, attribution uncertain Local HP 20.0  recent combat true
+2026-12-10T01:06:07.545730500Z knowledge  
+2026-12-10T01:06:07.545730500Z actions= facts=0
+2026-12-10T01:06:08.705052900Z generation finish= stop usage= completion_tokens :76, prompt_tokens :883, total_tokens :959, prompt_tokens_details : cached_tokens :725 
+2026-12-10T01:06:08.705052900Z reject invalid explanation length
+2026-12-10T01:06:08.705052900Z review rejected or failed
+2026-12-10T01:06:12.707450200Z request options=11 budget_ms=3592
+2026-12-10T01:06:12.707450200Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-10T01:06:12.708456700Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-10T01:06:12.708456700Z observed ocal swing observed  target and hit not established Local active effects changed: absorption level 1, fire_resistance level 1, regeneration level 2, speed level
+2026-12-10T01:06:12.708456700Z observed  1, strength level 2 Local held item changed: splash_potion Local held item changed: air Local held item changed: splash_potion Local held item changed: air Loc
+2026-12-10T01:06:12.708456700Z observed al held item changed: splash_potion Local held item changed: wind_charge Local health 20.0  absorption 4.0  hunger 20  saturation 20.0  active effects: minecraf
+2026-12-10T01:06:12.708456700Z observed t:absorption level 1, minecraft:fire_resistance level 1, minecraft:regeneration level 2, minecraft:speed level 1, minecraft:strength level 2
+2026-12-10T01:06:12.748634200Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-10T01:06:12.748634200Z actions=effects,weapon-switch facts=2
+2026-12-10T01:06:13.844249Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1104, total_tokens :1144, prompt_tokens_details : cached_tokens :722 
+2026-12-10T01:06:13.844249Z reject invalid explanation length
+2026-12-10T01:06:13.844249Z review rejected or failed
+2026-12-10T01:06:17.844647400Z request options=11 budget_ms=3592
+2026-12-10T01:06:17.844647400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-10T01:06:17.844647400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-10T01:06:17.844647400Z observed ocal active effects changed: absorption level 1, fire_resistance level 1, speed level 1, strength level 2 Local health 20.0  absorption 4.0  hunger 20  saturati
+2026-12-10T01:06:17.844647400Z observed on 20.0  active effects: minecraft:absorption level 1, minecraft:fire_resistance level 1, minecraft:speed level 1, minecraft:strength level 2
+2026-12-10T01:06:17.898823500Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good 
+2026-12-10T01:06:17.898823500Z actions=effects facts=1
+2026-12-10T01:06:19.152031Z generation finish= stop usage= completion_tokens :40, prompt_tokens :993, total_tokens :1033, prompt_tokens_details : cached_tokens :807 
+2026-12-10T01:06:19.153031300Z reject invalid explanation length
+2026-12-10T01:06:19.153031300Z review rejected or failed
+2026-12-10T01:06:23.196079900Z request options=11 budget_ms=3592
+2026-12-10T01:06:23.196079900Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 0.0, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-10T01:06:23.196079900Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-10T01:06:23.196079900Z observed ocal held item changed: golden_apple Local swing observed  target and hit not established Local held item changed: netherite_spear Local held item changed: gold
+2026-12-10T01:06:23.196079900Z observed en_apple Local held item changed: wind_charge Local swing observed  target and hit not established Local held item changed: golden_apple Local held item changed
+2026-12-10T01:06:23.196079900Z observed : wind_charge Local health 20.0  absorption 4.0  hunger 20  saturation 20.0  active effects: minecraft:absorption level 1, minecraft:fire_resistance level 1, mi
+2026-12-10T01:06:23.196079900Z observed necraft:speed level 1, minecraft:strength level 2
+2026-12-10T01:06:23.227703400Z knowledge  knowledge pvp weapons.json:weapon_swap 
+2026-12-10T01:06:23.227703400Z actions=weapon-switch facts=1
+2026-12-10T01:06:24.554538900Z generation finish= length usage= completion_tokens :96, prompt_tokens :1049, total_tokens :1145, prompt_tokens_details : cached_tokens :807 
+2026-12-10T01:06:24.554538900Z reject finish reason not stop
+2026-12-10T01:06:24.554538900Z review rejected or failed
+2026-12-10T01:06:28.555446400Z request options=11 budget_ms=3592
+2026-12-10T01:06:28.555446400Z observed Window: attempts 0, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 2.7, starting HP 20.0, ending HP 20.0. Incoming healt
+2026-12-10T01:06:28.555446400Z observed h loss events 0. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. L
+2026-12-10T01:06:28.555446400Z observed ocal held item changed: netherite_sword Local absorption changed: 3.2 - 2.80 Local swing observed  target and hit not established Local item use changed: none -
+2026-12-10T01:06:28.555446400Z observed  shield  completion not confirmed  Local absorption changed: 2.80 - 0.53 Local item use changed: shield - none  completion not confirmed  Local swing observed  
+2026-12-10T01:06:28.555446400Z observed target and hit not established Local item use changed: none - shield  completion not confirmed  Local health 20.0  absorption 0.5  hunger 20  saturation 19.0  a
+2026-12-10T01:06:28.555446400Z observed ctive effects: minecraft:absorption level 1, minecraft:fire_resistance level 1, minecraft:speed level 1, minecraft:strength level 2
+2026-12-10T01:06:28.622976500Z knowledge  knowledge pvp Pawsitive preparation_examples.json:potion_timing_good, knowledge pvp weapons.json:weapon_swap 
+2026-12-10T01:06:28.622976500Z actions=item-use,weapon-switch facts=2
+2026-12-10T01:06:29.748286900Z generation finish= stop usage= completion_tokens :40, prompt_tokens :1106, total_tokens :1146, prompt_tokens_details : cached_tokens :749 
+2026-12-10T01:06:29.748286900Z reject invalid explanation length
+2026-12-10T01:06:29.748286900Z review rejected or failed
+2026-12-10T01:06:33.795485700Z request options=11 budget_ms=3592
+2026-12-10T01:06:33.795485700Z observed Independent action: Completed item use: minecraft:shield  HP 16.1984 - 17.919558  absorption 0.0 - 0.0  saturation 16.0 - 13.0  effects minecraft:fire_resistanc
+2026-12-10T01:06:33.795485700Z observed e level 1, minecraft:speed level 1, minecraft:strength level 2  benefit observed, attribution uncertain Local HP 17.919558  recent combat true
+2026-12-10T01:06:33.795485700Z knowledge  
+2026-12-10T01:06:33.795485700Z actions= facts=0
+2026-12-10T01:06:34.953041500Z generation finish= length usage= completion_tokens :96, prompt_tokens :895, total_tokens :991, prompt_tokens_details : cached_tokens :722 
+2026-12-10T01:06:34.953041500Z reject finish reason not stop
+2026-12-10T01:06:34.953041500Z review rejected or failed
+2026-12-10T01:06:38.957418600Z request options=11 budget_ms=3592
+2026-12-10T01:06:38.957418600Z observed Window: attempts 4, probable hits 0, longest combo 0, possible falling crit chain 0, local damage received 1.9, starting HP 18.7, ending HP 18.1. Incoming healt
+2026-12-10T01:06:38.957418600Z observed h loss events 1. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. O
+2026-12-10T01:06:38.957418600Z observed pponent using shield Opponent held=netherite_sword offhand=shield Local attack attempt against opponent   held=netherite_sword  100 charged Local swing observed
+2026-12-10T01:06:38.957418600Z observed   target and hit not established Local attack attempt against opponent   held=netherite_sword  48 charged Local health decreased: 20.0 - 18.10 Opponent hurt ani
+2026-12-10T01:06:38.957418600Z observed mation  source unknown Local sword attack: 48 charged  opponent hurt afterward, source unconfirmed. Multiple attempts  attribution ambiguous. Local HP 18.1 20.0
+2026-12-10T01:06:38.957418600Z observed , absorption 0.0, hunger 20, saturation 5.0. Distance 3.2 blocks at observation. Local health 18.1  absorption 0.0  hunger 20  saturation 5.0  active effects: m
+2026-12-10T01:06:38.957418600Z observed inecraft:fire_resistance level 1, minecraft:speed level 1, minecraft:strength level 2
+2026-12-10T01:06:39.003536400Z knowledge  knowledge pvp Negative healing_mistakes.json:negative_healing_mistakes, knowledge pvp Negative missed_attacks.json:negative_missed_attacks 
+2026-12-10T01:06:39.003536400Z actions=damage,unconfirmed-attacks facts=2
+2026-12-10T01:06:40.300357200Z generation finish= stop usage= completion_tokens :72, prompt_tokens :1141, total_tokens :1213, prompt_tokens_details : cached_tokens :722 
+2026-12-10T01:06:40.300863700Z reject invalid explanation length
+2026-12-10T01:06:40.300863700Z review rejected or failed
+2026-12-10T01:06:44.348291600Z request options=11 budget_ms=3592
+2026-12-10T01:06:44.348291600Z observed Independent action: Completed item use: minecraft:shield  HP 14.012226 - 15.012226  absorption 0.0 - 0.0  saturation 0.0 - 0.0  effects minecraft:fire_resistanc
+2026-12-10T01:06:44.348291600Z observed e level 1, minecraft:speed level 1, minecraft:strength level 2  benefit observed, attribution uncertain Local HP 15.012226  recent combat true
+2026-12-10T01:06:44.348291600Z knowledge  
+2026-12-10T01:06:44.348291600Z actions= facts=0
+2026-12-10T01:06:45.607773700Z generation finish= stop usage= completion_tokens :83, prompt_tokens :895, total_tokens :978, prompt_tokens_details : cached_tokens :722 
+2026-12-10T01:06:45.607773700Z reject invalid explanation length
+2026-12-10T01:06:45.607773700Z review rejected or failed
+2026-12-10T01:06:49.642683300Z request options=11 budget_ms=3592
+2026-12-10T01:06:49.642683300Z observed Window: attempts 1, probable hits 1, longest combo 0, possible falling crit chain 0, local damage received 5.4, starting HP 8.3, ending HP 13.7. Incoming health
+2026-12-10T01:06:49.642683300Z observed  loss events 1. Outgoing damage unknown. Opponent health bands  provisional, unknown if unreliable : Unknown - Unknown. Observed inventory: mixed or unknown. Lo
+2026-12-10T01:06:49.642683300Z observed cal item use changed: none - shield  completion not confirmed  Local health recovered: 12.28 - 13.28 Opponent held=cobweb offhand=shield Local health recovered:
+2026-12-10T01:06:49.642683300Z observed  13.28 - 13.71 Local item use changed: shield - none  completion not confirmed  Local item use changed: none - shield  completion not confirmed  Local item use 
+2026-12-10T01:06:49.642683300Z observed changed: shield - none  completion not confirmed  Local item use changed: none - shield  completion not confirmed  Local health 13.7  absorption 0.0  hunger 20 
+2026-12-10T01:06:49.642683300Z observed  saturation 1.6  active effects: minecraft:fire_resistance level 1, minecraft:regeneration level 2, minecraft:speed level 1, minecraft:strength level 2
