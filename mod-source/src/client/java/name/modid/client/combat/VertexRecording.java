@@ -94,13 +94,19 @@ public final class VertexRecording {
         int deathTick = trace.events().stream()
                 .filter(event -> event.type() == CombatEvent.Type.DEATH)
                 .mapToInt(CombatEvent::tick).min().orElse(Integer.MAX_VALUE);
+        int lastCombatEvent = trace.events().stream().mapToInt(CombatEvent::tick).max().orElse(Integer.MAX_VALUE);
         boolean[] usedSword = new boolean[2];
         for (var tick : trace.frames()) {
             if (tick.tick() > deathTick) break;
             for (int index = 0; index < 2; index++) {
                 ParticipantFrame frame = tick.of(index);
-                if (!empty(frame.offHand()) || (!empty(frame.mainHand()) && !frame.mainHand().endsWith("_sword"))) return List.of();
-                if (!empty(frame.mainHand())) usedSword[index] = true;
+                if (!empty(frame.offHand())) return List.of();
+                String mainHand = frame.mainHand();
+                if (empty(mainHand)) continue;
+                // Some servers hand out menu paper before the opponent entity disappears.
+                if (tick.tick() > lastCombatEvent && "minecraft:paper".equals(mainHand)) continue;
+                if (mainHand == null || !mainHand.endsWith("_sword")) return List.of();
+                usedSword[index] = true;
             }
         }
         if (!usedSword[0] || !usedSword[1]) return List.of();
